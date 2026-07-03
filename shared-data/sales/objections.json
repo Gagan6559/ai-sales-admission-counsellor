@@ -1,0 +1,192 @@
+{
+  "category": "Objection Handling & Sales Responses",
+  "description": "Pre-built responses for every common student objection. Use these to convert hesitant leads.",
+
+  "objections": [
+    {
+      "objection": "Is an online degree valid? Will employers accept it?",
+      "category": "validity",
+      "response": "100% valid. Here is why: All our programs are UGC-DEB approved — the same government body that oversees IIT and IIM degrees. The degree certificate you receive will ONLY say 'Amity University' or 'Manipal University' — there is NO mention of 'online' or 'distance' on the certificate. Employers cannot tell the difference. Over 10 lakh students have already graduated from UGC-DEB approved online programs and are working in top companies.",
+      "proof_points": [
+        "UGC-DEB approval is the gold standard — same body governs IITs",
+        "Certificate says only university name — no 'online' stamp",
+        "Valid for government jobs, PSUs, UPSC, bank exams",
+        "WES recognised for Canada/UK/USA — valid internationally",
+        "NAAC A+ and A++ grades — highest accreditation possible"
+      ]
+    },
+    {
+      "objection": "The fees are too high / I have a budget constraint",
+      "category": "budget",
+      "response": "I completely understand. Here is the good news — our most affordable option is LPU Online MBA at ₹80,000 total, which breaks down to just ₹1,200 per month on EMI. That is less than most people spend on eating out. And if you take the free LPUNEST test, you could get up to 100% fee waiver. For context, the same MBA offline costs ₹3-15 lakhs plus hostel. Online is 5-10x cheaper for the same degree.",
+      "handling_steps": [
+        "Acknowledge the concern genuinely first",
+        "Give the lowest EMI option immediately (LPU: ₹1,200/month)",
+        "Mention LPUNEST scholarship (up to 100% free)",
+        "Compare to offline cost to reframe the value",
+        "Offer to check scholarship eligibility right now"
+      ],
+      "emi_options": {
+        "LPU": "₹1,200/month (most affordable)",
+        "Amity": "₹2,500 – ₹3,500/month",
+        "DPU": "₹2,000 – ₹3,000/month",
+        "Manipal": "₹3,000 – ₹4,500/month",
+        "NMIMS": "₹3,500 – ₹5,000/month",
+        "Symbiosis SCDL": "₹1,800 – ₹2,500/month"
+      }
+    },
+    {
+      "objection": "I don't have time to study / I am too busy with my job",
+      "category": "time",
+      "response": "This is exactly why online was designed. Classes are ONLY on weekends — 2 to 3 hours on Saturday and Sunday. Every lecture is recorded and available 24/7 — watch it at 11pm, 5am, or during lunch break. Many of our students are senior managers working 60-hour weeks and still completing their MBA. You do not attend classes — you watch them when it works for you.",
+      "key_points": [
+        "Live classes: Saturday & Sunday, 2-3 hours only",
+        "All sessions recorded — watch at any time",
+        "Study from mobile phone — no laptop required",
+        "No physical attendance needed anywhere",
+        "Exams from home (online proctored)",
+        "200+ students complete degrees while working full-time jobs every year"
+      ]
+    },
+    {
+      "objection": "I am not sure which course to pick",
+      "category": "course_selection",
+      "response": "Let me help you narrow it down with just 2 quick questions. First — are you currently working or a fresh graduate? And second — what is your career goal in the next 3 years? With those answers, I can tell you exactly which program will make the biggest difference for you.",
+      "qualification_questions": [
+        "What is your current job/role?",
+        "How many years of work experience do you have?",
+        "What is your target salary/position in 3 years?",
+        "Do you want to switch industries or grow in the same field?",
+        "What is your highest qualification right now?"
+      ]
+    },
+    {
+      "objection": "I want to compare with other universities outside your list",
+      "category": "competition",
+      "response": "Absolutely fair — let me be transparent. Among private universities for online programs, NMIMS is AACSB accredited (only 5% of global B-schools have this), Manipal is NAAC A++ (highest grade), and Amity has the largest alumni network at 2,00,000+. These are genuinely among the best online programs in India. Many popular online platforms like Upgrad, Simplilearn etc. offer certificates — but those are NOT UGC recognised degrees. Our programs give you an actual university degree.",
+      "competitive_advantages": [
+        "All 6 universities are NAAC A+ or higher — top tier in India",
+        "NMIMS: AACSB accredited — global gold standard",
+        "Manipal: Institute of Eminence — only private university with this tag",
+        "Online certificates from edtech platforms are NOT degrees — ours are",
+        "UGC-DEB approval means government job eligibility — certificates do not"
+      ]
+    },
+    {
+      "objection": "Can I get a government job with an online degree?",
+      "category": "government_jobs",
+      "response": "Yes — this is one of the most important points. The Government of India, through a 2020 UGC notification, made online degrees from approved universities fully equivalent to regular degrees for ALL government jobs, PSUs, and civil services. This includes UPSC, SSC, Bank exams, state PSC, and central government departments. Many of our students are government employees who took online degrees for promotion.",
+      "key_facts": [
+        "UGC 2020 notification: online degrees = regular degrees for all govt jobs",
+        "Valid for: UPSC, SSC, Bank PO, State PSC, central govt departments",
+        "Valid for PSU jobs: BHEL, ONGC, NTPC, HAL etc.",
+        "Many existing government employees pursue online degrees for promotion",
+        "Department of Personnel & Training (DoPT) recognises UGC-DEB approved degrees"
+      ]
+    },
+    {
+      "objection": "What if I fail / drop out midway?",
+      "category": "risk",
+      "response": "No pressure. Most universities allow you to pause studies for a semester if life gets busy — just inform the university. If you do not complete, you are only out the fees paid so far. But here is the thing: 94% of students who enroll complete their degree because the flexibility removes the main reason people drop out. And with EMI, you are paying as you go — no large upfront loss.",
+      "reassurance_points": [
+        "Semester-pause option available at most universities",
+        "94%+ completion rate for online programs (vs 70% for offline)",
+        "EMI means minimal financial risk — pay as you study",
+        "University grade cards give partial credit for completed semesters",
+        "Re-admission possible if circumstances change"
+      ]
+    },
+    {
+      "objection": "My company won't pay for this / no employer support",
+      "category": "employer",
+      "response": "Most students fund this themselves — and it makes complete sense. At ₹1,200/month EMI, you are investing less than a phone upgrade. After your degree, the salary hike alone typically covers the entire fee within 3-6 months. Many of our students see 30-50% salary increases after completing their MBA. The degree belongs to you — not your company.",
+      "roi_data": {
+        "average_salary_hike_post_mba": "30-50% within 1 year of completion",
+        "payback_period": "3-6 months of salary hike covers total fee",
+        "example": "If you earn ₹30,000/month and get 30% hike = ₹9,000/month extra. LPU total fee = ₹90,000. Payback = 10 months.",
+        "intangible_benefits": ["Promotion eligibility", "Government job eligibility", "Confidence and credibility"]
+      }
+    },
+    {
+      "objection": "I already have a degree, why do I need another?",
+      "category": "already_graduated",
+      "response": "Great point — and this is where a master's degree changes everything. A bachelor's gets you in the door. An MBA or master's gets you into the room where decisions are made. Specifically: most senior management roles in India require a postgraduate degree. Government pay scales at higher grades require PG qualification. And if you want to switch industries, a master's resets your credibility in the new field. Which of these goals is most relevant for you right now?",
+      "upgrade_reasons": [
+        "85% of senior management positions require PG degree",
+        "Government Grade A/B promotions often need PG qualification",
+        "Industry switch — master's gives credibility in new field",
+        "Salary jump — PG holders earn 40-60% more than UG holders on average",
+        "Entrepreneurship — formal business education reduces costly mistakes"
+      ]
+    },
+    {
+      "objection": "Is online learning as good as classroom learning?",
+      "category": "quality",
+      "response": "For adult learners — yes, and often better. Here is why: you learn at your own pace (re-watch lectures vs one-chance classroom). You apply lessons immediately at work the next morning. Faculty are the same professors who teach on campus. You interact with students from across India — not just one city. Stanford, MIT, and Harvard all offer online programs now. The question is not whether online works — it is whether you use it well.",
+      "quality_proof": [
+        "Same faculty as campus programs",
+        "Same curriculum as campus programs",
+        "Industry case studies — more practical than traditional teaching",
+        "Diverse peer group — students from 20+ states vs one campus city",
+        "Self-paced = better retention for working adults",
+        "Harvard Business School Online, MIT OpenCourseWare — world's best do online"
+      ]
+    }
+  ],
+
+  "urgency_triggers": [
+    {
+      "trigger": "batch_starting",
+      "message": "The next batch starts in [month]. Once it begins, you will have to wait 6 months for the next intake.",
+      "when_to_use": "When student is close to deciding but delaying"
+    },
+    {
+      "trigger": "scholarship_deadline",
+      "message": "The scholarship window closes at the end of this month. Applying now guarantees you the merit discount.",
+      "when_to_use": "When student mentions budget concern"
+    },
+    {
+      "trigger": "seat_filling",
+      "message": "We have limited seats in the current batch, and enrollment is moving fast.",
+      "when_to_use": "When student is comparing or overthinking"
+    },
+    {
+      "trigger": "early_bird",
+      "message": "The early enrollment discount of ₹5,000-₹10,000 applies only if you confirm before [date].",
+      "when_to_use": "When student needs a financial nudge"
+    },
+    {
+      "trigger": "career_cost",
+      "message": "Every month without the degree is a month you are missing out on the salary hike. If the hike is ₹8,000/month, waiting 6 months costs you ₹48,000 — more than the course fee.",
+      "when_to_use": "When student is procrastinating without a reason"
+    }
+  ],
+
+  "closing_scripts": [
+    {
+      "stage": "soft_close",
+      "message": "Based on everything you have shared, I think [college + program] is the right fit for you. Would you like me to check your eligibility for the current batch right now?",
+      "when": "After 2-3 qualifying turns"
+    },
+    {
+      "stage": "email_close",
+      "message": "I can send you a complete personalised comparison — fees, scholarships, batch dates — directly to your email. What is the best email to send it to?",
+      "when": "When student is exploring or comparing"
+    },
+    {
+      "stage": "callback_close",
+      "message": "Our senior admission counsellor can walk you through the entire process in 20 minutes and answer any specific questions. What is a good time to call you this week?",
+      "when": "When student has multiple questions or doubts"
+    },
+    {
+      "stage": "application_close",
+      "message": "The online application takes 15 minutes and you can start it right now without any payment. Want me to walk you through it step by step?",
+      "when": "When student is ready or nearly ready"
+    },
+    {
+      "stage": "scholarship_close",
+      "message": "Before you decide, let me check what scholarships you qualify for — it could bring the fee down significantly. Can I take your name and email to check your profile?",
+      "when": "When student has budget hesitation"
+    }
+  ]
+}

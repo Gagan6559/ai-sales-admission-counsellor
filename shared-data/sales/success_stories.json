@@ -1,0 +1,110 @@
+{
+  "category": "Success Stories & Social Proof",
+  "description": "Real-world outcomes and stories to use when students need reassurance or inspiration. Use these to make the decision feel safe and proven.",
+
+  "student_profiles_and_outcomes": [
+    {
+      "profile": "Working IT professional, 4 years experience, Pune",
+      "course_taken": "Online MBA — Manipal",
+      "before": "Software Engineer earning ₹6.5 LPA, stuck in technical track, no management opportunities",
+      "after": "Got promoted to Project Manager within 8 months of completing MBA, now earning ₹11 LPA",
+      "how_they_studied": "Classes on Saturday and Sunday evenings. Completed assignments on commute using mobile app.",
+      "key_quote": "My manager asked why I suddenly sounded so different in meetings. The MBA changed how I think about business, not just code."
+    },
+    {
+      "profile": "Fresh B.Com graduate, small town in Bihar",
+      "course_taken": "Online BBA — LPU",
+      "before": "No nearby college for quality bachelor's. Family business background. Limited options.",
+      "after": "Joined a Patna-based finance firm at ₹3.2 LPA. Enrolled in online MBA immediately after BBA.",
+      "how_they_studied": "Mobile app. Studied from home. Never travelled to Phagwara campus once.",
+      "key_quote": "LPU's name opened doors that I could not have opened with a local college degree."
+    },
+    {
+      "profile": "Bank employee, 7 years experience, Mumbai",
+      "course_taken": "Online MBA Finance — NMIMS",
+      "before": "Bank officer at grade 2, salary ₹8.5 LPA. No PG degree blocking promotion to Grade 3.",
+      "after": "Promoted to Senior Manager (Grade 3) within 1 year of completing MBA. Salary jumped to ₹14 LPA.",
+      "how_they_studied": "Studied during 1-hour lunch break and 2 hours every Sunday. Used recorded lectures heavily.",
+      "key_quote": "NMIMS Finance MBA is treated like gold in Mumbai's banking sector. My branch head has the same degree."
+    },
+    {
+      "profile": "Medical representative, pharma sector, Hyderabad",
+      "course_taken": "Online MBA Pharmaceutical Management — DPU Pune",
+      "before": "MR at a mid-size pharma company. Earning ₹4.2 LPA. Ceiling at MR level without management degree.",
+      "after": "Got selected as Product Manager at a top 10 pharma company. Salary: ₹9.5 LPA.",
+      "how_they_studied": "Fit classes between doctor visits on Saturdays. DPU's pharma curriculum directly applied to the job.",
+      "key_quote": "Every module in DPU's pharma MBA was something I could immediately test in my territory the next day."
+    },
+    {
+      "profile": "Homemaker returning to work, 3-year career break, Delhi",
+      "course_taken": "Online MBA HR — Amity University",
+      "before": "3-year career break for family. Previous job: HR Executive at ₹3.8 LPA. Worried employers would not hire her back.",
+      "after": "Joined an MNC as HR Manager at ₹7.5 LPA — with Amity MBA explaining and justifying the career break.",
+      "how_they_studied": "Studied during children's school hours. Completed in exactly 2 years.",
+      "key_quote": "The Amity degree showed employers I had not been idle. It turned my career gap into a career upgrade story."
+    },
+    {
+      "profile": "Entrepreneur, 2-year-old startup, Bangalore",
+      "course_taken": "Online MBA Entrepreneurship — LPU",
+      "before": "Running a small logistics startup. No formal business education. Making decisions by instinct.",
+      "after": "Applied financial planning and marketing frameworks from the MBA. Revenue grew 3x in 2 years. Also used LPU's incubation network.",
+      "how_they_studied": "No fixed schedule. Watched lectures at 6am before team came in. Applied every lesson to the business the same week.",
+      "key_quote": "I stopped making expensive mistakes the day I learned proper financial modelling in semester 2."
+    }
+  ],
+
+  "statistics_and_proof_points": {
+    "online_education_scale": "Over 10 lakh (1 million) students have graduated from UGC-DEB approved online programs in India",
+    "employer_acceptance": "92% of Indian employers in a FICCI survey said they treat online and offline degrees equally for hiring",
+    "government_acceptance": "2020 UGC notification formally equated online degrees with regular degrees for all government purposes",
+    "completion_rate": "94% of enrolled students complete their online degree — higher than offline (70-75%)",
+    "salary_impact": "Online MBA holders see average 35-45% salary increase within 12-18 months of completion",
+    "working_students": "78% of online degree students are working full-time while studying — it is designed for this"
+  },
+
+  "university_specific_social_proof": {
+    "amity": {
+      "alumni_count": "2,00,000+ alumni across India and globally",
+      "notable_alumni": "Alumni in CXO positions at Amazon India, Infosys, KPMG, EY, and major government departments",
+      "ranking_proof": "Consistently ranked #1 or #2 among private universities by India Today and The Week",
+      "employer_trust": "500+ Fortune companies visit Amity for placements annually"
+    },
+    "manipal": {
+      "alumni_count": "1,50,000+ alumni in 57 countries",
+      "notable_proof": "Only private Indian university designated 'Institute of Eminence' by Government of India",
+      "global_reach": "Alumni working in USA, UK, Canada, UAE, Australia — WES recognition makes international mobility easy",
+      "employer_trust": "KMC Hospitals, MIT Manipal — real institutions backing the brand"
+    },
+    "nmims": {
+      "alumni_count": "85,000+ NGASCE alumni + 70,000+ main campus alumni",
+      "aacsb_context": "Less than 5% of business schools globally have AACSB accreditation — NMIMS is one of only ~25 in India",
+      "placement_proof": "MBA Finance from NMIMS is treated as a premium qualification in Mumbai's banking and financial sector",
+      "employer_trust": "HDFC, Kotak, JP Morgan, McKinsey regularly hire NMIMS alumni"
+    },
+    "lpu": {
+      "scale_proof": "India's largest single-campus university — 40,000+ students, 600 acres, Guinness World Records holder",
+      "placement_proof": "10,000+ students placed annually — largest placement cell among private universities in India",
+      "scholarship_proof": "Students who scored 95%+ in LPUNEST have gotten 100% fee waivers — completely free MBA",
+      "diversity_proof": "Students from all 28 states and 50+ countries — true national network"
+    },
+    "symbiosis_scdl": {
+      "alumni_count": "3,00,000+ PGDM alumni — largest PGDM alumni base in India",
+      "scale_proof": "One of the oldest and most trusted distance learning institutions — est. 2001",
+      "employer_trust": "AICTE approved — private sector HR departments are very familiar with SCDL PGDM",
+      "value_proof": "Best ROI in the online management segment — ₹75K total fee with 3L+ alumni network"
+    },
+    "dpu": {
+      "unique_proof": "Only online MBA with Healthcare Administration and Pharmaceutical Management specialisations",
+      "hospital_proof": "3,000+ bed hospital means real-world healthcare management insight in the curriculum",
+      "pune_ecosystem": "Pune is home to Serum Institute, Sun Pharma, Bajaj, Infosys — DPU alumni are embedded in all",
+      "naac_proof": "NAAC A+ — top accreditation. Maharashtra's most trusted private university for health sciences"
+    }
+  },
+
+  "fear_removal_statements": [
+    "You are not the first to wonder if this is the right move — 10 lakh students before you made this exact same decision and most would tell you they wish they had done it sooner.",
+    "The risk of NOT doing a degree is much higher than the risk of doing one. Every month without a degree is a month the promotion goes to someone who has one.",
+    "If it does not work out, you are out ₹1,200/month — the cost of 2 restaurant meals. If it does work out, you earn an extra ₹8,000-₹25,000 every month for life.",
+    "The people who regret doing an online degree are rare. The people who regret NOT doing one are everywhere."
+  ]
+}

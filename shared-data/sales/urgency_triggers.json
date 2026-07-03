@@ -1,0 +1,210 @@
+{
+  "category": "Urgency Triggers & Enrollment Timing",
+  "description": "Specific urgency messages, batch timelines, scholarship deadlines, and compelling reasons to enroll now rather than later. Use these to move hesitant students toward a decision.",
+
+  "batch_calendars": [
+    {
+      "college": "Amity University Online",
+      "short_name": "amity",
+      "batches_per_year": 2,
+      "intake_months": ["January", "July"],
+      "application_deadline_before_batch": "4-6 weeks before intake",
+      "urgency_message": "Amity Online runs only 2 batches a year — January and July. Missing the current intake means waiting 6 months. Seats in the current batch are filling as we speak.",
+      "seat_capacity": "Limited per batch — first-come, first-enrolled",
+      "early_application_benefit": "Early applicants get first preference in specialisation selection"
+    },
+    {
+      "college": "Manipal Online",
+      "short_name": "manipal",
+      "batches_per_year": 2,
+      "intake_months": ["January", "July"],
+      "application_deadline_before_batch": "3-4 weeks before intake",
+      "urgency_message": "Manipal Online has only 2 intakes per year. As an Institute of Eminence, demand is very high — especially for MBA and MCA programs. Waiting means a guaranteed 6-month delay.",
+      "waitlist_exists": true,
+      "waitlist_message": "If seats fill, your application goes to a waitlist. Applying now avoids this risk."
+    },
+    {
+      "college": "NMIMS Global Access",
+      "short_name": "nmims",
+      "batches_per_year": 2,
+      "intake_months": ["January", "July"],
+      "application_deadline_before_batch": "3-5 weeks before intake",
+      "urgency_message": "NMIMS is AACSB accredited — the highest business school recognition globally. Demand for their online MBA is exceptionally high. Both their Finance and Marketing MBA seats fill up very quickly.",
+      "specific_pressure": "NMIMS MBA Finance and Pharma Management programs are particularly high-demand — apply immediately for these"
+    },
+    {
+      "college": "Symbiosis SCDL",
+      "short_name": "symbiosis",
+      "batches_per_year": 2,
+      "intake_months": ["January", "July"],
+      "application_deadline_before_batch": "2-3 weeks before intake",
+      "urgency_message": "SCDL accepts students on a rolling basis but locks study material dispatch 3 weeks before semester start. Apply now to ensure you receive your study kit on time for the current batch.",
+      "flexible_note": "SCDL is slightly more flexible on intake — but early enrollment still secures your spot"
+    },
+    {
+      "college": "LPU Online",
+      "short_name": "lpu",
+      "batches_per_year": 2,
+      "intake_months": ["January", "July"],
+      "application_deadline_before_batch": "2-4 weeks before intake",
+      "urgency_message": "LPU Online — the most affordable option — also has the highest demand. With students from all 28 states, seats move fast. The LPUNEST scholarship deadline is separate and closes earlier.",
+      "lpunest_deadline_urgency": "LPUNEST scholarship applications close 6 weeks before batch start. This scholarship gives up to 100% fee waiver — it must be attempted BEFORE applying for admission. Do not miss this window.",
+      "scholarship_window": "LPUNEST scholarship window closes earlier than the admission deadline — act on the scholarship first"
+    },
+    {
+      "college": "DPU Online Pune",
+      "short_name": "dpu",
+      "batches_per_year": 2,
+      "intake_months": ["January", "July"],
+      "application_deadline_before_batch": "3-4 weeks before intake",
+      "urgency_message": "DPU Online's Healthcare and Pharma MBA programs have very limited seats — these specialisations are unique in India's online segment and fill up much faster than general management programs.",
+      "specific_pressure": "Healthcare Administration and Pharmaceutical Management specialisations at DPU are rare — limited seats, high demand from the pharma and hospital workforce"
+    }
+  ],
+
+  "scholarship_deadlines": [
+    {
+      "college": "LPU Online",
+      "scholarship_name": "LPUNEST (LPU National Entrance & Scholarship Test)",
+      "test_cost": "Free — no fee to attempt LPUNEST",
+      "deadline_note": "LPUNEST can be attempted anytime but scholarship eligibility is tied to the batch you apply for",
+      "urgency": "Students who delay LPUNEST miss the scholarship window for the current batch and pay full fees unnecessarily",
+      "max_saving": "Up to 100% tuition fee waiver — potentially saving ₹80,000-₹1,10,000",
+      "message": "Every student should attempt the free LPUNEST before paying any fee. It takes 2 hours and could save you your entire tuition. Do not pay full fees before taking this test."
+    },
+    {
+      "college": "Amity University Online",
+      "scholarship_name": "Amity Merit Scholarship + Early Bird Discount",
+      "early_bird_saving": "₹5,000 – ₹10,000 discount for enrollments before batch start",
+      "merit_scholarship": "15-25% fee waiver for students with 75%+ in qualifying exam",
+      "urgency": "Early bird discount has a hard cutoff — it expires when the batch enrollment closes",
+      "message": "Amity's early bird discount expires when the batch fills. Applying this week guarantees you this saving. Next week it may not be available."
+    },
+    {
+      "college": "Manipal Online",
+      "scholarship_name": "Manipal Academic Excellence Scholarship",
+      "max_saving": "Up to 30% fee waiver (₹40,500 off on MBA)",
+      "requirement": "80%+ in qualifying exam",
+      "urgency": "Scholarship seats are limited — first-eligible, first-served",
+      "message": "Manipal's scholarship is not automatic — you must apply and slots are limited. Students who apply first get scholarship consideration first."
+    },
+    {
+      "college": "NMIMS Global Access",
+      "scholarship_name": "NMIMS Merit Scholarship + Women in Management Award",
+      "women_scholarship": "15% off for female candidates (applies automatically on application)",
+      "merit_scholarship": "20% off for 80%+ in graduation",
+      "urgency": "Women in Management discount applies only to the first 50 female applicants per batch",
+      "message": "If you are a female candidate, the NMIMS women's scholarship applies automatically but is limited to the first 50 applicants per batch. Apply immediately."
+    }
+  ],
+
+  "cost_of_delay_arguments": [
+    {
+      "argument": "Every month of delay = 1 month of lower salary",
+      "calculation": {
+        "assumption": "Online MBA leads to ₹8,000/month salary hike",
+        "delay_of_6_months": "₹48,000 in lost salary hike",
+        "delay_of_1_year": "₹96,000 in lost salary hike",
+        "comparison": "LPU MBA fee is ₹90,000 — a 1-year delay costs more than the entire course fee"
+      },
+      "message": "Waiting 6 months to enroll costs you ₹48,000 in missed salary hike — more than the EMI you were worried about. Starting today is cheaper than waiting."
+    },
+    {
+      "argument": "Career years are not renewable",
+      "message": "You have a finite number of working years. An MBA at 25 gives you 35 years of higher salary. An MBA at 35 gives you 25 years. Every year you wait is a year of compounded higher salary you permanently lose.",
+      "example": "₹8,000/month hike × 12 months × 35 years = ₹33.6 lakhs lifetime gain starting at 25. Starting at 30 = ₹28.8 lakhs. The 5-year delay costs ₹4.8 lakhs in lifetime earnings."
+    },
+    {
+      "argument": "Promotion windows close",
+      "message": "Most companies promote from Executive to Manager between age 27-32. After that, the window narrows significantly. A candidate at 35 without a PG degree gets passed over for someone younger with one. The MBA is most powerful when done before 32.",
+      "urgency_level": "High for anyone aged 27-35"
+    },
+    {
+      "argument": "Government exam age limits",
+      "message": "Many government jobs and promotions have upper age limits (typically 30-35). If you are planning a government career or promotion, the degree must be completed while you are within the age window. There is no benefit in waiting.",
+      "target": "Students considering government sector careers"
+    },
+    {
+      "argument": "Inflation makes fees higher each year",
+      "message": "University fees increase by 8-12% annually. The online MBA that costs ₹1.2 lakhs today will cost ₹1.3-₹1.35 lakhs next year. Enrolling now locks in today's fees.",
+      "specific": "Amity and Manipal typically revise fees each July intake"
+    },
+    {
+      "argument": "The sooner you start, the sooner you finish",
+      "message": "An MBA takes 2 years. Starting this July means you graduate by July of the year after next. Starting next January means finishing 6 months later — and 6 fewer months of post-MBA salary. The degree does not get easier to start — start now.",
+      "visual": "Start now → Graduate July 2026 → Salary hike from August 2026. Wait 6 months → Graduate January 2027 → Salary hike from February 2027. Difference: 6 months × salary hike = significant loss."
+    }
+  ],
+
+  "why_now_objection_handling": [
+    {
+      "student_says": "I will think about it / I will decide later",
+      "response": "Completely understandable. But let me ask — what specifically do you need to think about? If it is fees, I can show you the scholarship and EMI options that make this very manageable. If it is timing, the next batch starts in [X weeks] and seats are limited. What is the one thing holding you back?",
+      "goal": "Surface the real objection behind the delay"
+    },
+    {
+      "student_says": "I am not ready yet",
+      "response": "The beauty of online education is that you never need to feel 'ready' in the traditional sense. You do not quit your job, you do not relocate, you do not sit in a classroom. You start studying on a Saturday morning with a coffee in your hand. The 'readiness' people feel is for offline college — online is different. What would make you feel ready?",
+      "goal": "Reframe what 'ready' means for online learning"
+    },
+    {
+      "student_says": "Maybe next batch / next year",
+      "response": "I hear that a lot — and I understand the appeal of 'later'. But I want to share something: 78% of people who say 'next batch' never actually enroll. Life gets busier, not easier. The batch after this one has the same content, the same degree, but costs more (fees go up annually) and you miss 6-12 months of post-degree salary hike. The best time to start was 2 years ago. The second best time is now.",
+      "goal": "Create mild social proof around delay being a trap"
+    },
+    {
+      "student_says": "I want to save money first",
+      "response": "This is where the EMI option changes everything. You do not need savings to start. LPU's online MBA starts at ₹1,200/month — that is ₹40 per day. Less than two cups of chai. You can literally start your MBA tomorrow without a single rupee of savings. The EMI is paid from your salary — the same salary the MBA will soon increase.",
+      "goal": "Remove the savings barrier with EMI framing"
+    }
+  ],
+
+  "seasonal_urgency_patterns": {
+    "january_batch": {
+      "application_window": "October – December",
+      "peak_enrollment": "November",
+      "urgency_in_november": "January batch is 6-8 weeks away. Document processing takes 2-3 weeks. Apply this week to comfortably make the batch.",
+      "urgency_in_december": "January batch closes in 2-3 weeks. This is the final window."
+    },
+    "july_batch": {
+      "application_window": "April – June",
+      "peak_enrollment": "May",
+      "urgency_in_may": "July batch is 6-8 weeks away. Peak season — maximum scholarship and seat competition.",
+      "urgency_in_june": "July batch closes in 2-3 weeks. Last call for July enrollment."
+    },
+    "why_july_is_more_competitive": "July batch aligns with academic year — more fresh graduates and working professionals apply simultaneously. January batch has fewer competitors and sometimes more scholarship availability."
+  },
+
+  "seat_scarcity_by_program": [
+    {
+      "program": "Online MBA — Finance (NMIMS)",
+      "scarcity_level": "Very High",
+      "reason": "Only AACSB + NAAC A+ finance MBA in India's online segment. Mumbai banking ecosystem demand is huge.",
+      "message": "NMIMS Finance MBA is the most in-demand online management program in our portfolio. Apply immediately — this program fills fastest."
+    },
+    {
+      "program": "Online MBA — Healthcare (DPU)",
+      "scarcity_level": "High",
+      "reason": "Only online Healthcare Administration MBA in India with hospital-connected faculty.",
+      "message": "DPU Healthcare MBA has a small batch size by design — for quality. Very limited seats per batch."
+    },
+    {
+      "program": "Online MBA — Pharma (NMIMS and DPU)",
+      "scarcity_level": "High",
+      "reason": "Pharma sector is growing rapidly post-COVID. Every MR, QC executive and regulatory professional is targeting this program.",
+      "message": "Pharma MBA is the fastest-growing specialisation in our portfolio. Both NMIMS and DPU have limited seats — and multiple applicants for each seat."
+    },
+    {
+      "program": "Online B.Tech CSE (LPU)",
+      "scarcity_level": "High",
+      "reason": "Unique offering — very few universities offer online B.Tech. Diploma holders from all industries target this for degree upgrade.",
+      "message": "LPU's online B.Tech is one of a kind in India. It consistently has more applicants than seats in its online cohort."
+    }
+  ],
+
+  "counsellor_slot_urgency": {
+    "message_template": "We have only [X] free 1-on-1 counselling slots available this week with our senior admission expert. These are 30-minute personalised sessions where we map your background to the exact right program and scholarship. Can I book one for you?",
+    "follow_up_if_hesitant": "It is completely free and there is no obligation to enroll. Many students find that one conversation gives them complete clarity — the kind that weeks of Google searching cannot give.",
+    "goal": "Create urgency around the counsellor appointment as a limited resource"
+  }
+}

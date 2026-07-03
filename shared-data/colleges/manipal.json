@@ -1,0 +1,863 @@
+{
+  "college": "Online Manipal",
+  "short_name": "manipal",
+  "brand": "Manipal University",
+  "mode_focus": "online",
+  "established": 2021,
+  "type": "UGC-entitled online degrees — equivalent to on-campus programs. Backed by Manipal Academy of Higher Education (MAHE), Manipal University Jaipur, and Sikkim Manipal University.",
+  "accreditation": ["NAAC A++", "NAAC A+", "UGC-DEB Approved", "WES Recognised", "AICTE"],
+  "description": "Online Manipal is the digital learning platform for Manipal Academy of Higher Education (NAAC A++), Manipal University Jaipur, and Sikkim Manipal University (NAAC A+). These universities provide UGC-entitled online degrees that hold the same value as traditional on-campus programs. Launched in 2021, Online Manipal has helped more than 100,000 learners achieve their academic and career goals through accessible, affordable, and industry-focused online degree programs. No entrance exam. Weekend live classes on Saturday and Sunday. Same Manipal degree certificate — no mention of online. Recognised by WES Canada and valid for government jobs, PSUs, and UPSC.",
+
+  "campuses": [
+    "Manipal Academy of Higher Education (MAHE) — Manipal, Karnataka",
+    "Manipal University Jaipur — Jaipur, Rajasthan",
+    "Sikkim Manipal University — Gangtok, Sikkim"
+  ],
+
+  "unique_selling_points": [
+    "Same Manipal degree certificate as on-campus — no mention of 'online' on the certificate",
+    "NAAC A++ rated MAHE — one of India's top-ranked private universities",
+    "WES Canada recognised — valid for immigration and international jobs",
+    "UGC-DEB approved — fully valid for government jobs, PSUs, and UPSC",
+    "No entrance exam — direct admission based on graduation marks",
+    "Weekend-only live classes — zero career break or income loss",
+    "100,000+ learners enrolled since 2021",
+    "Industry mentorship included with MBA program",
+    "40+ student nationalities — truly global online cohort",
+    "Affordable EMI from ₹2,500/month — lowest in premium segment"
+  ],
+
+  "documents_required": [
+    "Class 10 mark sheet and certificate",
+    "Class 12 mark sheet and certificate",
+    "All semester/year-wise graduation mark sheets",
+    "Graduation degree or provisional certificate",
+    "Government-issued photo ID proof (Aadhaar / PAN / Passport / Voter ID)",
+    "Recent passport-size photograph",
+    "Caste/category certificate (if applicable, for reserved category fee concession)",
+    "Disability certificate (if applicable, for Divyang concession)",
+    "Service ID or appointment letter (for government employee scholarship)",
+    "AIU equivalence certificate (for international/SAARC graduates only)"
+  ],
+
+  "online_courses": {
+    "masters": [
+      {
+        "name": "MBA (Master of Business Administration)",
+        "duration": "2 years (4 semesters)",
+        "fee_total": "₹1,80,000",
+        "fee_per_sem": "₹45,000 per semester",
+        "emi_options": "₹7,500 per month",
+        "emi_available": true,
+        "specialisations": [
+          "Marketing",
+          "Finance",
+          "Human Resources",
+          "Operations Management",
+          "Analytics and Data Science",
+          "International Business",
+          "Digital Marketing",
+          "Project Management",
+          "Supply Chain Management",
+          "BFSI",
+          "IT & Fintech",
+          "Information System Management",
+          "Retail Management"
+        ],
+        "specialisation_wise_fees": {
+          "Marketing": {
+            "fee_total": "₹1,80,000",
+            "fee_per_sem": "₹45,000 per semester",
+            "fee_one_time_payment": "₹1,71,000"
+          },
+          "Finance": {
+            "fee_total": "₹1,80,000",
+            "fee_per_sem": "₹45,000 per semester",
+            "fee_one_time_payment": "₹1,71,000"
+          },
+          "Human Resources": {
+            "fee_total": "₹1,80,000",
+            "fee_per_sem": "₹45,000 per semester",
+            "fee_one_time_payment": "₹1,71,000"
+          },
+          "Operations Management": {
+            "fee_total": "₹1,80,000",
+            "fee_per_sem": "₹45,000 per semester",
+            "fee_one_time_payment": "₹1,71,000"
+          },
+          "Analytics and Data Science": {
+            "fee_total": "₹1,80,000",
+            "fee_per_sem": "₹45,000 per semester",
+            "fee_one_time_payment": "₹1,71,000"
+          },
+          "International Business": {
+            "fee_total": "₹1,80,000",
+            "fee_per_sem": "₹45,000 per semester",
+            "fee_one_time_payment": "₹1,71,000"
+          },
+          "Digital Marketing": {
+            "fee_total": "₹1,80,000",
+            "fee_per_sem": "₹45,000 per semester",
+            "fee_one_time_payment": "₹1,71,000"
+          },
+          "Project Management": {
+            "fee_total": "₹1,80,000",
+            "fee_per_sem": "₹45,000 per semester",
+            "fee_one_time_payment": "₹1,71,000"
+          },
+          "Supply Chain Management": {
+            "fee_total": "₹1,80,000",
+            "fee_per_sem": "₹45,000 per semester",
+            "fee_one_time_payment": "₹1,71,000"
+          },
+          "BFSI": {
+            "fee_total": "₹1,80,000",
+            "fee_per_sem": "₹45,000 per semester",
+            "fee_one_time_payment": "₹1,71,000"
+          },
+          "IT & Fintech": {
+            "fee_total": "₹1,80,000",
+            "fee_per_sem": "₹45,000 per semester",
+            "fee_one_time_payment": "₹1,71,000"
+          },
+          "Information System Management": {
+            "fee_total": "₹1,80,000",
+            "fee_per_sem": "₹45,000 per semester",
+            "fee_one_time_payment": "₹1,71,000"
+          },
+          "Retail Management": {
+            "fee_total": "₹1,80,000",
+            "fee_per_sem": "₹45,000 per semester",
+            "fee_one_time_payment": "₹1,71,000"
+          }
+        },
+        "collaborated_programs": [
+          "MBA with Industry Mentorship Program — live sessions with senior industry leaders",
+          "MBA Analytics and Data Science — practical tools like Python, R, and Tableau",
+          "MBA BFSI — tailored for banking, financial services, and insurance professionals"
+        ],
+        "eligibility": {
+          "indian_students": "Must possess a 10+2+3 bachelor's degree from a recognized university. Minimum 50% aggregate marks in graduation. Reserved category candidates require a minimum of 45% marks.",
+          "foreign_students": "Must hold a 10+2+3 bachelor's degree from a recognized university or AIU-approved equivalent. Applicants who completed 10+2 or graduation outside India must provide an AIU equivalence certificate. Minimum 50% aggregate in graduation. NRI/PIO candidates are charged international fees and must submit CV, address proof, valid visa, PR card, and passport copy."
+        },
+        "entrance_exam": "None — Direct admission based on graduation marks",
+        "ideal_for": [
+          "Working professionals and career pivoters at all experience levels",
+          "Managers seeking a formal postgraduate qualification",
+          "Entrepreneurs wanting structured business education",
+          "Professionals in healthcare, banking, logistics, and IT wanting a domain-specific MBA",
+          "International students wanting an India-recognised, WES-approved MBA"
+        ],
+        "highlights": [
+          "No entrance exam — direct admission",
+          "Weekend live classes on Saturday and Sunday",
+          "Same degree as regular MBA — certificate does not mention online",
+          "Industry mentorship program included",
+          "40+ student nationalities enrolled",
+          "Placement assistance included",
+          "WES Canada recognised — valid internationally",
+          "UGC-DEB approved — valid for government jobs and UPSC"
+        ],
+        "careers": [
+          "Brand Manager",
+          "Product Manager",
+          "Supply Chain Manager",
+          "HR Manager",
+          "Performance Marketer",
+          "Portfolio Manager"
+        ],
+        "curriculum": {
+          "semester_1": [
+            "Entrepreneurial Practice",
+            "Business Communication (WAC)",
+            "Managerial Economics",
+            "Financial Accounting",
+            "Data Visualisation (Excel/Tableau)",
+            "Organizational Behaviour",
+            "Marketing Management"
+          ],
+          "semester_2": [
+            "Business Research Methods (R/Python)",
+            "Operation Management",
+            "Human Resource Management",
+            "Management Accounting",
+            "Financial Management",
+            "Legal Aspects of Business",
+            "Business Communication (VAC)"
+          ],
+          "semester_3": [
+            "Strategic Management",
+            "Term Paper",
+            "4 Elective Modules as per chosen specialisation"
+          ],
+          "semester_4": [
+            "International Business Management",
+            "Project",
+            "4 Elective Modules as per chosen specialisation"
+          ]
+        }
+      },
+      {
+        "name": "MCA (Master of Computer Applications)",
+        "duration": "2 years (4 semesters)",
+        "fee_total": "₹1,58,000",
+        "fee_per_sem": "₹39,500 per semester",
+        "emi_options": "₹6,583 per month",
+        "emi_available": true,
+        "specialisations": [
+          "Cloud Computing",
+          "Comprehensive Emerging Technologies",
+          "AI & ML",
+          "AI & Data Science",
+          "Cybersecurity",
+          "Artificial Intelligence & ML"
+        ],
+        "specialisation_wise_fees": {
+          "Cloud Computing": {
+            "fee_total": "₹1,58,000",
+            "fee_per_sem": "₹39,500 per semester",
+            "fee_one_time_payment": "₹1,50,100"
+          },
+          "Comprehensive Emerging Technologies": {
+            "fee_total": "₹1,58,000",
+            "fee_per_sem": "₹39,500 per semester",
+            "fee_one_time_payment": "₹1,50,100"
+          },
+          "AI & ML": {
+            "fee_total": "₹1,58,000",
+            "fee_per_sem": "₹39,500 per semester",
+            "fee_one_time_payment": "₹1,50,100"
+          },
+          "AI & Data Science": {
+            "fee_total": "₹1,58,000",
+            "fee_per_sem": "₹39,500 per semester",
+            "fee_one_time_payment": "₹1,50,100"
+          },
+          "Cybersecurity": {
+            "fee_total": "₹1,58,000",
+            "fee_per_sem": "₹39,500 per semester",
+            "fee_one_time_payment": "₹1,50,100"
+          },
+          "Artificial Intelligence & ML": {
+            "fee_total": "₹1,58,000",
+            "fee_per_sem": "₹39,500 per semester",
+            "fee_one_time_payment": "₹1,50,100"
+          }
+        },
+        "collaborated_programs": [
+          "MCA AI & ML — hands-on projects with Python, TensorFlow, and real datasets",
+          "MCA Cybersecurity — industry-aligned certification preparation included"
+        ],
+        "eligibility": {
+          "indian_students": "Must have completed a 10+2+3 bachelor's degree in Computer Applications, Computer Science, or Information Technology from a recognized university. Candidates from Science, Commerce, Arts, and other streams are also eligible but must complete a bridge course in computer and IT fundamentals during Semester 1. Candidates without Mathematics in 10+2 or graduation must also complete a bridge course in Mathematics. Minimum 50% aggregate in graduation (45% for reserved categories).",
+          "foreign_students": "Must hold a 10+2+3 bachelor's degree in Computer Applications, Computer Science, or IT from a recognized university or AIU-equivalent. Minimum 50% aggregate in graduation required. NRI/PIO candidates must submit CV, address proof, valid visa, PR card, and passport copy."
+        },
+        "entrance_exam": "None",
+        "ideal_for": [
+          "Working professionals and tech graduates wanting to advance into IT leadership roles",
+          "Software testers and support engineers wanting a postgraduate degree",
+          "Non-CS graduates moving into technology careers"
+        ],
+        "highlights": [
+          "No entrance exam — direct admission",
+          "Bridge course available for non-CS graduates",
+          "Covers emerging tech: AI, ML, Cloud, Cybersecurity",
+          "Weekend live classes — zero career break",
+          "UGC-DEB approved degree"
+        ],
+        "careers": [
+          "Fullstack Developer",
+          "Software Engineer",
+          "Data Analytics Engineer",
+          "Database Engineer",
+          "Cloud Engineer",
+          "AI Engineer",
+          "Software Consultant"
+        ],
+        "curriculum": {
+          "semester_1": [
+            "Fundamentals of Computers and IT",
+            "Fundamentals of Mathematics",
+            "Discrete Mathematics and Graph Theory",
+            "Python Programming",
+            "Programming and Problem Solving in C",
+            "Relational Database Management System",
+            "Data Visualisation",
+            "RDBMS - Lab",
+            "Programming and Problem Solving in C - Lab",
+            "Python Programming - Lab"
+          ],
+          "semester_2": [
+            "Computer Networks and Protocols",
+            "Object-Oriented Programming using Java",
+            "Operating System",
+            "Data Structure and Algorithms",
+            "Computer Architecture",
+            "Object-Oriented Programming using Java - Lab",
+            "Data Structure and Algorithms - Lab",
+            "Elective-I"
+          ],
+          "semester_3": [
+            "Unix and Shell Programming",
+            "Web Technology",
+            "Software Engineering and Project Management",
+            "Unix and Shell Programming - Lab",
+            "Web Technology - Lab",
+            "Elective-II",
+            "Elective-III"
+          ],
+          "semester_4": [
+            "Mobile Application Development",
+            "Project Work",
+            "Elective-IV"
+          ]
+        }
+      },
+      {
+        "name": "M.Com (Master of Commerce)",
+        "duration": "2 years (4 semesters)",
+        "fee_total": "₹1,08,000",
+        "fee_per_sem": "₹27,000 per semester",
+        "emi_options": "₹4,500 per month",
+        "emi_available": true,
+        "specialisations": [
+          "Accounting & Finance",
+          "Taxation",
+          "Banking & Insurance"
+        ],
+        "specialisation_wise_fees": {
+          "Accounting & Finance": {
+            "fee_total": "₹1,08,000",
+            "fee_per_sem": "₹27,000 per semester",
+            "fee_one_time_payment": "₹1,02,600"
+          },
+          "Taxation": {
+            "fee_total": "₹1,08,000",
+            "fee_per_sem": "₹27,000 per semester",
+            "fee_one_time_payment": "₹1,02,600"
+          },
+          "Banking & Insurance": {
+            "fee_total": "₹1,08,000",
+            "fee_per_sem": "₹27,000 per semester",
+            "fee_one_time_payment": "₹1,02,600"
+          }
+        },
+        "collaborated_programs": [
+          "M.Com Taxation — practical focus on GST, income tax, and corporate taxation"
+        ],
+        "eligibility": {
+          "indian_students": "Must hold a 10+2+3 bachelor's degree from a recognized university or AIU-approved equivalent. Minimum 50% aggregate marks in graduation.",
+          "foreign_students": "Must have completed a 10+2+3 bachelor's degree from a recognized university or AIU-approved equivalent. Applicants who completed 10+2 or graduation outside India must submit an AIU equivalence certificate. NRI/PIO candidates charged international fees and must submit required documents."
+        },
+        "entrance_exam": "None",
+        "ideal_for": [
+          "Commerce graduates wanting a postgraduate qualification",
+          "CA and CMA aspirants wanting a parallel degree",
+          "Accountants and banking professionals",
+          "Finance professionals seeking formal PG credentials"
+        ],
+        "highlights": [
+          "No entrance exam — direct admission",
+          "Weekend live classes",
+          "Most affordable Manipal master's program",
+          "UGC-DEB approved degree"
+        ],
+        "careers": [
+          "Finance Manager",
+          "Cost Manager",
+          "Asset Manager",
+          "Risk Manager"
+        ]
+      },
+      {
+        "name": "MA (Master of Arts)",
+        "duration": "2 years (4 semesters)",
+        "fee_total": "₹80,000",
+        "fee_per_sem": "₹20,000 per semester",
+        "emi_options": "₹3,333 per month",
+        "emi_available": true,
+        "specialisations": [
+          "Economics",
+          "Journalism & Mass Communication"
+        ],
+        "specialisation_wise_fees": {
+          "Economics": {
+            "fee_total": "₹80,000",
+            "fee_per_sem": "₹20,000 per semester",
+            "fee_one_time_payment": "₹76,000"
+          },
+          "Journalism & Mass Communication": {
+            "fee_total": "₹80,000",
+            "fee_per_sem": "₹20,000 per semester",
+            "fee_one_time_payment": "₹76,000"
+          }
+        },
+        "collaborated_programs": [
+          "MA Journalism & Mass Communication — practical media projects and digital journalism tools"
+        ],
+        "eligibility": {
+          "indian_students": "Must hold a 10+2+3 bachelor's degree from a recognized university or AIU-approved equivalent. No specific stream restriction.",
+          "foreign_students": "Must have completed a 10+2+3 bachelor's degree from a recognized university or AIU-approved equivalent. Applicants who completed 10+2 or graduation outside India must submit an AIU equivalence certificate. NRI/PIO candidates charged international fees and must submit required documents."
+        },
+        "entrance_exam": "None",
+        "ideal_for": [
+          "Working professionals unable to attend physical classes due to time or geographic constraints",
+          "Recent graduates in humanities, social sciences, or media",
+          "Aspiring journalists, editors, content creators, and economists"
+        ],
+        "highlights": [
+          "No entrance exam — direct admission",
+          "Most affordable Manipal master's program",
+          "Weekend live classes",
+          "Journalism & Mass Communication specialisation for media careers",
+          "UGC-DEB approved degree"
+        ],
+        "careers": [
+          "News Editor",
+          "Film Director",
+          "Social Media Manager",
+          "Screenwriter",
+          "Content Manager",
+          "Columnist"
+        ]
+      },
+      {
+        "name": "M.Sc (Mathematics)",
+        "duration": "2 years (4 semesters)",
+        "fee_total": "₹80,000",
+        "fee_per_sem": "₹20,000 per semester",
+        "emi_options": "₹3,333 per month",
+        "emi_available": true,
+        "specialisations": [
+          "Mathematics"
+        ],
+        "specialisation_wise_fees": {
+          "Mathematics": {
+            "fee_total": "₹80,000",
+            "fee_per_sem": "₹20,000 per semester",
+            "fee_one_time_payment": "₹76,000"
+          }
+        },
+        "eligibility": {
+          "indian_students": "Must possess a B.Sc. degree or equivalent bachelor's degree under the 10+2+3/4 system, with Mathematics as a compulsory subject, from a university or institution recognized by AIU or any competent authority.",
+          "foreign_students": "Must possess a B.Sc. degree or equivalent bachelor's degree under the 10+2+3/4 system, with Mathematics as a mandatory subject, from a university recognized by AIU or an authorized body. Must submit AIU equivalence certificate if studied outside India. NRI/PIO candidates charged international fees."
+        },
+        "entrance_exam": "None",
+        "ideal_for": [
+          "Anyone looking to advance their career or transition into data or research fields while working",
+          "Individuals who cannot attend physical classes due to time or personal constraints",
+          "Graduates wanting to specialize in Data Science, Computational Science, or Econometrics electives"
+        ],
+        "highlights": [
+          "No entrance exam — direct admission",
+          "Electives in Data Science, Computational Science, and Econometrics",
+          "Weekend live classes",
+          "UGC-DEB approved degree"
+        ],
+        "careers": [
+          "Data Scientist",
+          "Research Analyst",
+          "Quantitative Analyst",
+          "Operations Research Analyst"
+        ]
+      }
+    ],
+    "bachelors": [
+      {
+        "name": "BBA (Bachelor of Business Administration)",
+        "duration": "3 years (6 semesters)",
+        "fee_total": "₹1,39,500",
+        "fee_per_sem": "₹23,250 per semester",
+        "emi_options": "₹3,875 per month",
+        "emi_available": true,
+        "specialisations": [
+          "Marketing",
+          "Finance & Accounting",
+          "Human Resources",
+          "Entrepreneurship Management & Family Business",
+          "Data Analytics",
+          "Retail & Ecommerce",
+          "Digital Marketing"
+        ],
+        "specialisation_wise_fees": {
+          "Marketing": {
+            "fee_total": "₹1,39,500",
+            "fee_per_sem": "₹23,250 per semester",
+            "fee_one_time_payment": "₹1,32,525"
+          },
+          "Finance & Accounting": {
+            "fee_total": "₹1,39,500",
+            "fee_per_sem": "₹23,250 per semester",
+            "fee_one_time_payment": "₹1,32,525"
+          },
+          "Human Resources": {
+            "fee_total": "₹1,39,500",
+            "fee_per_sem": "₹23,250 per semester",
+            "fee_one_time_payment": "₹1,32,525"
+          },
+          "Entrepreneurship Management & Family Business": {
+            "fee_total": "₹1,39,500",
+            "fee_per_sem": "₹23,250 per semester",
+            "fee_one_time_payment": "₹1,32,525"
+          },
+          "Data Analytics": {
+            "fee_total": "₹1,39,500",
+            "fee_per_sem": "₹23,250 per semester",
+            "fee_one_time_payment": "₹1,32,525"
+          },
+          "Retail & Ecommerce": {
+            "fee_total": "₹1,39,500",
+            "fee_per_sem": "₹23,250 per semester",
+            "fee_one_time_payment": "₹1,32,525"
+          },
+          "Digital Marketing": {
+            "fee_total": "₹1,39,500",
+            "fee_per_sem": "₹23,250 per semester",
+            "fee_one_time_payment": "₹1,32,525"
+          }
+        },
+        "collaborated_programs": [
+          "BBA Data Analytics — hands-on training with Excel, SQL, and Power BI",
+          "BBA Digital Marketing — practical campaigns using Google Ads, SEO, and social media tools"
+        ],
+        "eligibility": {
+          "indian_students": "Must have completed 10+2 from a recognized national or state board, or a 10+3 diploma from a recognized national or state institution. Minimum 40% aggregate marks (35% for reserved categories).",
+          "foreign_students": "Must have completed 10+2, Intermediate, or Senior Secondary education from a recognized board or AIU-equivalent in any discipline. Minimum 40% aggregate marks required. AIU equivalence certificate required if studied outside India. NRI/PIO candidates charged international fees and must submit required documents."
+        },
+        "entrance_exam": "None — Direct admission",
+        "ideal_for": [
+          "Fresh 12th pass students looking for a flexible degree",
+          "Young professionals in family businesses wanting formal education",
+          "Early-career workers wanting a recognized brand-name degree",
+          "Students from Tier 2 and Tier 3 cities"
+        ],
+        "highlights": [
+          "No entrance exam — direct admission",
+          "7 specialisations including Data Analytics and Digital Marketing",
+          "Weekend live classes",
+          "UGC-DEB approved degree",
+          "Same Manipal degree — certificate does not mention online"
+        ],
+        "careers": [
+          "Business Analyst",
+          "Data Analyst",
+          "Financial Analyst",
+          "Operations Analyst",
+          "HR Analyst",
+          "Supply Chain Analyst",
+          "Digital Marketing Manager"
+        ]
+      },
+      {
+        "name": "BCA (Bachelor of Computer Applications)",
+        "duration": "3 years (6 semesters)",
+        "fee_total": "₹1,39,500",
+        "fee_per_sem": "₹23,250 per semester",
+        "emi_options": "₹3,875 per month",
+        "emi_available": true,
+        "specialisations": [
+          "Cloud Computing",
+          "Cybersecurity",
+          "Data Science & Analytics"
+        ],
+        "specialisation_wise_fees": {
+          "Cloud Computing": {
+            "fee_total": "₹1,39,500",
+            "fee_per_sem": "₹23,250 per semester",
+            "fee_one_time_payment": "₹1,32,525"
+          },
+          "Cybersecurity": {
+            "fee_total": "₹1,39,500",
+            "fee_per_sem": "₹23,250 per semester",
+            "fee_one_time_payment": "₹1,32,525"
+          },
+          "Data Science & Analytics": {
+            "fee_total": "₹1,39,500",
+            "fee_per_sem": "₹23,250 per semester",
+            "fee_one_time_payment": "₹1,32,525"
+          }
+        },
+        "collaborated_programs": [
+          "BCA Cloud Computing — AWS and Azure fundamentals included",
+          "BCA Cybersecurity — ethical hacking and network security practicals"
+        ],
+        "eligibility": {
+          "indian_students": "Must have completed 10+2 from a recognized national or state board, or a 10+3 diploma from a recognized institution. Minimum 40% aggregate marks (35% for reserved categories).",
+          "foreign_students": "Must have completed 10+2, Intermediate, or Senior Secondary education from a recognized board or AIU-equivalent in any discipline. Minimum 40% aggregate marks required. AIU equivalence certificate required if studied outside India. NRI/PIO candidates charged international fees and must submit required documents."
+        },
+        "entrance_exam": "None",
+        "ideal_for": [
+          "Fresh graduates seeking a flexible IT degree without a 4-year engineering commitment",
+          "Working professionals in IT support wanting to build or advance their career",
+          "Students interested in Cloud, Cybersecurity, or Data Science"
+        ],
+        "highlights": [
+          "No entrance exam — direct admission",
+          "Specialisations in Cloud Computing, Cybersecurity, and Data Science",
+          "Weekend live classes",
+          "UGC-DEB approved degree"
+        ],
+        "careers": [
+          "Fullstack Developer",
+          "Cloud Engineer",
+          "Cybersecurity Analyst",
+          "Data Scientist",
+          "Software Engineer",
+          "AI Engineer",
+          "ML Engineer"
+        ]
+      },
+      {
+        "name": "B.Com (Bachelor of Commerce)",
+        "duration": "3 years (6 semesters)",
+        "fee_total": "₹99,000",
+        "fee_per_sem": "₹16,500 per semester",
+        "emi_options": "₹2,750 per month",
+        "emi_available": true,
+        "specialisations": [
+          "Banking & FinTech",
+          "Accounting with AI",
+          "Business Analytics",
+          "E-Commerce",
+          "Business Accounting & Taxation",
+          "Economics",
+          "Financial Analytics",
+          "Digital Marketing with AI"
+        ],
+        "specialisation_wise_fees": {
+          "Banking & FinTech": {
+            "fee_total": "₹99,000",
+            "fee_per_sem": "₹16,500 per semester",
+            "fee_one_time_payment": "₹94,050"
+          },
+          "Accounting with AI": {
+            "fee_total": "₹99,000",
+            "fee_per_sem": "₹16,500 per semester",
+            "fee_one_time_payment": "₹94,050"
+          },
+          "Business Analytics": {
+            "fee_total": "₹99,000",
+            "fee_per_sem": "₹16,500 per semester",
+            "fee_one_time_payment": "₹94,050"
+          },
+          "E-Commerce": {
+            "fee_total": "₹99,000",
+            "fee_per_sem": "₹16,500 per semester",
+            "fee_one_time_payment": "₹94,050"
+          },
+          "Business Accounting & Taxation": {
+            "fee_total": "₹99,000",
+            "fee_per_sem": "₹16,500 per semester",
+            "fee_one_time_payment": "₹94,050"
+          },
+          "Economics": {
+            "fee_total": "₹99,000",
+            "fee_per_sem": "₹16,500 per semester",
+            "fee_one_time_payment": "₹94,050"
+          },
+          "Financial Analytics": {
+            "fee_total": "₹99,000",
+            "fee_per_sem": "₹16,500 per semester",
+            "fee_one_time_payment": "₹94,050"
+          },
+          "Digital Marketing with AI": {
+            "fee_total": "₹99,000",
+            "fee_per_sem": "₹16,500 per semester",
+            "fee_one_time_payment": "₹94,050"
+          }
+        },
+        "collaborated_programs": [
+          "B.Com Accounting with AI — practical Tally, SAP, and AI-powered accounting tools"
+        ],
+        "eligibility": {
+          "indian_students": "Must have completed 10+2 from a recognized national or state education board, or a 10+3 diploma from a recognized institution. Minimum 40% aggregate marks (35% for reserved categories).",
+          "foreign_students": "Must have completed 10+2, Intermediate, or Senior Secondary education from a recognized board or AIU-equivalent in any discipline. Minimum 40% aggregate marks required. AIU equivalence certificate required if studied outside India. NRI/PIO candidates charged international fees and must submit required documents."
+        },
+        "entrance_exam": "None",
+        "ideal_for": [
+          "Fresh graduates seeking a flexible commerce education",
+          "Working professionals wanting formal commerce or accounting credentials",
+          "CA foundation students wanting a parallel degree",
+          "Accounts department employees wanting a recognized degree"
+        ],
+        "highlights": [
+          "No entrance exam — direct admission",
+          "8 modern specialisations including AI-integrated accounting and digital marketing",
+          "Most affordable Manipal bachelor's program",
+          "Weekend live classes",
+          "UGC-DEB approved degree"
+        ],
+        "careers": [
+          "Accountant",
+          "Finance Analyst",
+          "Tax Consultant",
+          "Banking Professional",
+          "E-Commerce Manager",
+          "Financial Planner"
+        ]
+      }
+    ]
+  },
+
+  "offline_courses_brief": {
+    "note": "Offline courses are listed for comparison only. We strongly recommend the online program for working professionals — it saves ₹5–₹20 lakhs and requires no relocation or entrance exams.",
+    "MBA_offline": "₹6,00,000 – ₹20,00,000/year | 2 years | Requires CAT/XAT/MAT/CMAT score + GD/PI | Campus: Jaipur, Bangalore, Sikkim",
+    "MCA_offline": "₹1,50,000 – ₹5,00,000/year | 2 years | Merit-based qualifying marks + GD/PI | Campus: Jaipur, Bangalore, Sikkim",
+    "MSC_offline": "₹1,09,000 – ₹4,00,000/year | 2 years | MET (Manipal Entrance Test) + GD/PI | Campus: Jaipur, Bangalore, Sikkim",
+    "MA_offline": "₹1,14,000 – ₹3,10,000/year | 2 years | Merit-based qualifying marks + GD/PI | Campus: Jaipur, Bangalore, Sikkim",
+    "BBA_offline": "₹1,00,000 – ₹4,00,000/year | 3 years | Merit-based qualifying marks + GD/PI | Campus: Jaipur, Bangalore, Sikkim",
+    "BCA_offline": "₹1,00,000 – ₹3,00,000/year | 3 years | Merit-based qualifying marks + GD/PI | Campus: Jaipur, Bangalore, Sikkim",
+    "BCOM_offline": "₹81,000 – ₹3,09,000/year | 3 years | Merit-based qualifying marks + GD/PI | Campus: Jaipur, Bangalore, Sikkim"
+  },
+
+  "online_vs_offline_comparison": {
+    "online_clear_advantages": [
+      "Save ₹5 – ₹20 lakhs vs offline — no hostel, no relocation, no travel costs",
+      "No entrance exam — direct admission with your existing qualifications",
+      "Keep your job and salary while studying — zero career break or income gap",
+      "Study from anywhere in India — no relocation needed",
+      "Same Manipal University degree — certificate does NOT say online",
+      "UGC-DEB approved — fully valid for government jobs, PSUs, and UPSC",
+      "WES recognised — valid for foreign jobs and international immigration",
+      "Weekend-only live classes — study in your free time",
+      "Complete your degree in the same 2–3 years as offline"
+    ],
+    "when_offline_might_suit": "Offline is only recommended for freshers with no work experience who specifically want full-time campus life, hostel experience, and can afford the significantly higher fees and opportunity cost."
+  },
+
+  "placement_support": {
+    "online_placement": "Manipal University Online Career Services: Campus immersion programs, 100% placement assistance, resume workshops, mock interviews, 500+ hiring partners, 20,000+ job opportunities created for students.",
+    "avg_salary_after_online_mba": "₹4 – ₹8 LPA (varies by prior experience and specialisation)",
+    "top_recruiters": [
+      "Infosys", "Allstate", "IBM", "Goldman Sachs", "LTI Mindtree",
+      "Lenskart", "NoBroker", "Sutherland", "Accenture", "CarDekho",
+      "EY", "Fincare", "HP", "TCS", "Wipro",
+      "Deloitte", "KPMG", "HDFC Bank", "Axis Bank", "Cognizant"
+    ]
+  },
+
+  "recognition_validity": {
+    "ugc_deb_approved": true,
+    "valid_for_government_jobs": true,
+    "valid_for_upsc_civil_services": true,
+    "valid_for_psu_jobs": true,
+    "wes_recognised": true,
+    "equivalent_to_regular_degree": true,
+    "naac_grade": "A++ (MAHE — Manipal Academy of Higher Education) and A+ (Manipal University Jaipur, Sikkim Manipal University)"
+  },
+
+  "learning_experience": {
+    "platform": "Manipal Online LMS (Learning Management System) — accessible on mobile app and web portal",
+    "class_schedule": "Live sessions on weekends (Saturday & Sunday, 2–3 hours per day) + all lectures recorded for flexible replay at your convenience",
+    "faculty": "Same Manipal faculty who teach on-campus programs",
+    "study_material": "E-books, video lectures, case studies, and assignments — all provided digitally",
+    "interaction": "Interactive boards for doubt-clearing, peer collaboration, and connecting with professors",
+    "exams": "Remote proctored online exams from home, or computer-based tests at designated exam centres",
+    "exam_centres": "Approximately 82 cities across India for computer-based test centres, or remote proctored mode from home"
+  },
+
+  "admission_process_online": [
+    "Step 1: Complete the online application form with personal, educational, and work experience details and pay the application fee to register",
+    "Step 2: Pay the admission fee for the first semester, full year, or full program as applicable",
+    "Step 3: Upload required supporting documents digitally — no physical visit to any campus needed",
+    "Step 4: The university reviews and verifies submitted documents to confirm your admission",
+    "Step 5: Receive your welcome kit and LMS access within 3 working days of confirmation"
+  ],
+
+  "scholarships": [
+    "Merit scholarship: 10% fee waiver for students with 80% or more marks in the qualifying examination",
+    "Defence and ex-servicemen ward concession: 20% discount for serving or retired armed forces personnel and their wards",
+    "Divyang concession: 20% fee discount for persons with disabilities",
+    "Government employees scholarship: 10% fee discount for government employees",
+    "Early admission discount: ₹8,000 – ₹12,000 off for early enrollment before batch deadline"
+  ],
+
+  "emi_and_loan": {
+    "emi_available": true,
+    "monthly_range": "₹2,500 – ₹8,000 per month depending on program",
+    "zero_interest": "0% EMI available for 6-month plans through partner institutions",
+    "loan_partners": ["Avanse", "InCred", "Auxilo", "ICICI Bank", "Fibe"],
+    "no_collateral": "Education loans up to ₹1,50,000 without collateral for online programs"
+  },
+
+  "target_profiles": [
+    "Working professional at any experience level wanting an MBA or Master's degree without a career break",
+    "Fresh graduate from a Tier 2 or Tier 3 city wanting a premium Manipal brand-name degree",
+    "Homemaker or woman returning to the workforce needing updated professional qualifications",
+    "Career switcher wanting to transition fields while continuing to earn",
+    "Entrepreneur or business owner wanting formal business or management education",
+    "CA or CS student wanting a parallel management or commerce degree",
+    "IT professional wanting MCA or M.Sc for a career upgrade",
+    "Mid-career professional with 3–12 years experience seeking MBA or Masters",
+    "NRI or international Indian wanting an India-recognised, WES-approved degree"
+  ],
+
+  "faqs_college_specific": [
+    {
+      "q": "Is the Online Manipal degree the same as a regular Manipal degree?",
+      "a": "Yes. The degree certificate issued by Manipal (MAHE, MUJ, or SMU) for online programs is identical to the one issued for on-campus programs. There is no mention of 'online' or 'distance' on the certificate. It carries the same Manipal University brand and is UGC-DEB approved."
+    },
+    {
+      "q": "Is Online Manipal degree valid for government jobs and UPSC?",
+      "a": "Yes. Online Manipal programs are UGC-DEB approved, which means the degree is fully valid for government jobs, PSU recruitment, UPSC civil services, and state public service commission exams. The certificate does not say 'online', so there is no disadvantage in government job applications."
+    },
+    {
+      "q": "Is Online Manipal degree recognised in Canada, USA, or abroad?",
+      "a": "Yes. Online Manipal degrees from MAHE are recognised by WES (World Education Services) Canada. This makes the degree valid for immigration applications, international job applications, and higher studies abroad. This is a significant advantage over most other Indian online universities."
+    },
+    {
+      "q": "Do I need to attend any classes physically at Manipal campus?",
+      "a": "No. Online Manipal is a fully online program. All classes are conducted live on weekends (Saturday and Sunday) via the online LMS, and all sessions are recorded for replay. Exams can be taken from home via remote proctoring or at exam centres across 82 Indian cities. No campus visit is required."
+    },
+    {
+      "q": "What is the admission process for Online Manipal?",
+      "a": "The process has 5 steps: (1) Fill and submit the online application form and pay the registration fee. (2) Pay semester or full-program fee. (3) Upload documents digitally — no campus visit needed. (4) University verifies and confirms admission. (5) Receive welcome kit and LMS access within 3 working days."
+    },
+    {
+      "q": "Can I do Online Manipal MBA while working full time?",
+      "a": "Yes. The Online Manipal MBA is specifically designed for working professionals. Live classes are held only on Saturday and Sunday (2–3 hours per day), and all sessions are recorded so you can watch them at your convenience. There are no weekday classes, so you can continue your job without interruption."
+    },
+    {
+      "q": "What is the total fee for Online Manipal MBA?",
+      "a": "The total fee for Online Manipal MBA is ₹1,80,000 for all specialisations, payable as ₹45,000 per semester over 4 semesters. EMI option is available at ₹7,500 per month. A one-time payment option of ₹1,71,000 is also available with a small discount."
+    },
+    {
+      "q": "What scholarships are available at Online Manipal?",
+      "a": "Online Manipal offers: (1) Merit scholarship — 10% fee waiver for 80%+ marks in qualifying exam. (2) Defence/ex-servicemen ward concession — 20% discount. (3) Divyang concession — 20% discount for persons with disabilities. (4) Government employee scholarship — 10% discount. (5) Early admission discount — ₹8,000–₹12,000 off for early enrollment."
+    },
+    {
+      "q": "Is there a bridge course for non-CS students in MCA?",
+      "a": "Yes. Online Manipal MCA offers a bridge course in computer and IT fundamentals for non-CS graduates (Science, Commerce, Arts) during Semester 1. Students without Mathematics in 10+2 or graduation also need to complete a bridge course in Mathematics. This ensures all students are at the same level before the core curriculum begins."
+    },
+    {
+      "q": "Which companies recruit from Online Manipal?",
+      "a": "Online Manipal has 500+ hiring partners. Top recruiters include Infosys, IBM, TCS, Wipro, Accenture, Goldman Sachs, EY, Deloitte, KPMG, HDFC Bank, Axis Bank, Cognizant, LTI Mindtree, HP, Allstate, Lenskart, NoBroker, Sutherland, CarDekho, and Fincare."
+    },
+    {
+      "q": "What is the EMI option for Online Manipal programs?",
+      "a": "EMI options vary by program: MBA — ₹7,500/month; MCA — ₹6,583/month; M.Com — ₹4,500/month; MA — ₹3,333/month; M.Sc — ₹3,333/month; BBA — ₹3,875/month; BCA — ₹3,875/month; B.Com — ₹2,750/month. Zero-interest EMI is available for 6-month plans. Education loans up to ₹1,50,000 without collateral are available through Avanse, InCred, Auxilo, ICICI Bank, and Fibe."
+    },
+    {
+      "q": "Is Online Manipal MBA better than offline MBA from a lesser-known college?",
+      "a": "For working professionals, Online Manipal MBA from MAHE (NAAC A++) offers significantly better value than offline MBA from an average B-school. The Manipal brand is far stronger, the fee is comparable or lower, there is no career break, and the WES recognition makes it valid internationally. For most working professionals, it is the smarter choice."
+    },
+    {
+      "q": "How many specialisations does Online Manipal MBA offer?",
+      "a": "Online Manipal MBA offers 13 specialisations: Marketing, Finance, Human Resources, Operations Management, Analytics and Data Science, International Business, Digital Marketing, Project Management, Supply Chain Management, BFSI, IT & Fintech, Information System Management, and Retail Management."
+    },
+    {
+      "q": "What is the eligibility for Online Manipal BBA?",
+      "a": "For BBA, you need 10+2 from a recognized board or a 10+3 diploma, with minimum 40% aggregate (35% for reserved categories). There is no entrance exam — admission is direct based on your 12th marks."
+    },
+    {
+      "q": "Can I take an education loan for Online Manipal programs?",
+      "a": "Yes. Education loans are available through Avanse, InCred, Auxilo, ICICI Bank, and Fibe. Loans up to ₹1,50,000 are available without collateral for online programs. The 0% EMI option is also available for 6-month payment plans."
+    }
+  ],
+
+  "contact": {
+    "phone": "+91-7304-000-444",
+    "website": "https://www.onlinemanipal.com",
+    "email": "info@muj.onlinemanipal.com"
+  }
+}

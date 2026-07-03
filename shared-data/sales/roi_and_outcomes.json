@@ -1,0 +1,237 @@
+{
+  "category": "ROI & Career Outcomes",
+  "description": "Detailed return-on-investment data, salary outcomes, career paths, and financial justification for online degrees. Use these facts to justify the investment to cost-sensitive students.",
+
+  "mba_roi": {
+    "course": "Online MBA",
+    "investment": {
+      "average_fee_range": "₹80,000 – ₹1,75,000 total",
+      "lowest_option": "LPU Online MBA at ₹80,000 total (₹1,200/month EMI)",
+      "highest_option": "NMIMS Online MBA at ₹1,75,000 total (₹4,500/month EMI)",
+      "opportunity_cost_offline": "Offline MBA additionally costs 2 years of lost salary (₹5-20 lakhs depending on current income)"
+    },
+    "returns": {
+      "average_salary_hike": "35-45% within 12-18 months of completion",
+      "median_salary_before_mba": "₹4.5 LPA (average student profile)",
+      "median_salary_after_mba": "₹7.2 LPA (18 months post-completion)",
+      "senior_professionals_hike": "25-35% for those earning ₹8-15 LPA before MBA",
+      "fresher_entry_salary": "₹4-6 LPA for fresh graduates with online MBA"
+    },
+    "payback_period_by_college": [
+      {
+        "college": "LPU Online",
+        "fee": "₹90,000",
+        "avg_monthly_hike": "₹6,000 – ₹10,000",
+        "payback_months": "9 – 15 months",
+        "10_year_gain": "₹7.2 – ₹12 lakhs extra salary over 10 years"
+      },
+      {
+        "college": "DPU Online",
+        "fee": "₹1,10,000",
+        "avg_monthly_hike": "₹7,000 – ₹12,000",
+        "payback_months": "9 – 16 months",
+        "10_year_gain": "₹8.4 – ₹14.4 lakhs extra over 10 years"
+      },
+      {
+        "college": "Amity Online",
+        "fee": "₹1,37,500",
+        "avg_monthly_hike": "₹8,000 – ₹14,000",
+        "payback_months": "10 – 17 months",
+        "10_year_gain": "₹9.6 – ₹16.8 lakhs extra over 10 years"
+      },
+      {
+        "college": "Manipal Online",
+        "fee": "₹1,50,000",
+        "avg_monthly_hike": "₹10,000 – ₹18,000",
+        "payback_months": "8 – 15 months",
+        "10_year_gain": "₹12 – ₹21.6 lakhs extra over 10 years"
+      },
+      {
+        "college": "NMIMS Online",
+        "fee": "₹1,57,500",
+        "avg_monthly_hike": "₹12,000 – ₹22,000",
+        "payback_months": "7 – 13 months",
+        "10_year_gain": "₹14.4 – ₹26.4 lakhs extra over 10 years"
+      },
+      {
+        "college": "Symbiosis SCDL PGDM",
+        "fee": "₹87,500",
+        "avg_monthly_hike": "₹5,000 – ₹9,000",
+        "payback_months": "10 – 18 months",
+        "10_year_gain": "₹6 – ₹10.8 lakhs extra over 10 years"
+      }
+    ],
+    "roi_by_specialisation": [
+      {
+        "specialisation": "Finance / Banking",
+        "colleges_offering": ["NMIMS", "Manipal", "Amity", "DPU"],
+        "pre_mba_avg": "₹5 LPA",
+        "post_mba_avg": "₹9.5 LPA",
+        "top_roles": ["Financial Analyst", "Investment Manager", "Credit Manager", "CFO track"],
+        "top_hiring_companies": ["HDFC Bank", "Kotak", "Goldman Sachs", "JP Morgan", "Bajaj Finance"]
+      },
+      {
+        "specialisation": "Marketing / Digital Marketing",
+        "colleges_offering": ["Amity", "NMIMS", "LPU", "Manipal"],
+        "pre_mba_avg": "₹4.5 LPA",
+        "post_mba_avg": "₹8.2 LPA",
+        "top_roles": ["Brand Manager", "Product Manager", "Growth Manager", "CMO track"],
+        "top_hiring_companies": ["HUL", "ITC", "P&G", "Amazon", "Flipkart", "Swiggy", "D2C brands"]
+      },
+      {
+        "specialisation": "Healthcare / Hospital Administration",
+        "colleges_offering": ["DPU", "Manipal"],
+        "pre_mba_avg": "₹4 LPA",
+        "post_mba_avg": "₹8.5 LPA",
+        "top_roles": ["Hospital Administrator", "Health Insurance Manager", "Clinical Operations Head"],
+        "top_hiring_companies": ["Apollo Hospitals", "Fortis", "Manipal Hospitals", "Star Health Insurance", "Niva Bupa"]
+      },
+      {
+        "specialisation": "Pharmaceutical Management",
+        "colleges_offering": ["NMIMS", "DPU"],
+        "pre_mba_avg": "₹4.2 LPA (as MR)",
+        "post_mba_avg": "₹9 LPA (as Product Manager)",
+        "top_roles": ["Product Manager", "Medical Affairs Manager", "Regulatory Affairs Head"],
+        "top_hiring_companies": ["Sun Pharma", "Cipla", "Lupin", "Dr. Reddy's", "Abbott", "Pfizer India"]
+      },
+      {
+        "specialisation": "Business Analytics / Data",
+        "colleges_offering": ["NMIMS", "Manipal", "Amity", "LPU"],
+        "pre_mba_avg": "₹5.5 LPA",
+        "post_mba_avg": "₹10.5 LPA",
+        "top_roles": ["Analytics Manager", "Data Science Manager", "BI Head", "Product Analyst Lead"],
+        "top_hiring_companies": ["TCS", "Infosys", "Amazon", "Flipkart", "Zomato", "PhonePe", "Mu Sigma"]
+      },
+      {
+        "specialisation": "Entrepreneurship",
+        "colleges_offering": ["LPU", "Amity"],
+        "pre_mba_avg": "Variable (startup income)",
+        "post_mba_value": "Frameworks to scale revenue 2-5x, access to incubators and investor networks",
+        "unique_outcome": "LPU Incubation Centre has funded 200+ student startups",
+        "top_roles": ["Founder/Co-founder", "Business Development Head", "Strategy Director"]
+      }
+    ]
+  },
+
+  "bba_roi": {
+    "course": "Online BBA",
+    "investment": {
+      "average_fee_range": "₹55,000 – ₹1,30,000 total (3 years)",
+      "lowest_option": "LPU Online BBA at ₹55,000 total (₹1,200/month EMI approximately)",
+      "highest_option": "NMIMS Online BBA at ₹1,30,000 total"
+    },
+    "returns": {
+      "entry_salary_with_bba": "₹2.5 – ₹4.5 LPA",
+      "salary_without_bba": "₹1.2 – ₹2.5 LPA (unskilled/semi-skilled jobs)",
+      "3_year_projection": "₹4 – ₹7 LPA with 2-3 years experience post-BBA",
+      "mba_pathway_value": "BBA → Online MBA = ₹7-12 LPA within 5-6 years of starting"
+    },
+    "payback_examples": [
+      {
+        "scenario": "Fresh 12th pass student, currently earning ₹10,000/month in family shop",
+        "after_bba": "Gets entry-level job at ₹25,000/month",
+        "monthly_gain": "₹15,000/month",
+        "payback_period": "LPU BBA fee (₹55K) paid back in less than 4 months of new salary"
+      },
+      {
+        "scenario": "IT support staff earning ₹18,000/month without degree",
+        "after_bca_or_bba": "Gets formal promotion to Executive at ₹28,000/month",
+        "monthly_gain": "₹10,000/month",
+        "payback_period": "Course fee paid back in 6-9 months"
+      }
+    ]
+  },
+
+  "mca_roi": {
+    "course": "Online MCA",
+    "investment": "₹75,000 – ₹1,45,000 total (2 years)",
+    "target_profile": "IT professionals with BCA/B.Sc wanting PG qualification for senior roles",
+    "returns": {
+      "avg_salary_before_mca": "₹4.5 LPA (with BCA + 2 years experience)",
+      "avg_salary_after_mca": "₹8 LPA (12-18 months post-completion)",
+      "senior_role_access": "Tech Lead, Project Manager, Architect roles require PG degree at most companies",
+      "government_it_jobs": "NIC, CDAC, ISRO IT roles require MCA or equivalent PG — UG not accepted"
+    },
+    "payback_period": "LPU MCA (₹87,500) paid back in 8-10 months of post-MCA salary hike"
+  },
+
+  "online_vs_offline_financial_proof": {
+    "title": "Online vs Offline: The Real Financial Comparison",
+    "mba_comparison": {
+      "offline_mba_true_cost": {
+        "tuition": "₹5,00,000 – ₹25,00,000 total",
+        "hostel_2_years": "₹1,60,000 – ₹4,00,000",
+        "living_expenses": "₹2,40,000 – ₹6,00,000",
+        "lost_salary_2_years": "₹6,00,000 – ₹30,00,000 (if currently earning ₹3-15 LPA)",
+        "total_true_cost": "₹14,00,000 – ₹65,00,000"
+      },
+      "online_mba_true_cost": {
+        "tuition": "₹80,000 – ₹1,75,000 total",
+        "lost_salary": "₹0 (you keep your job)",
+        "total_true_cost": "₹80,000 – ₹1,75,000"
+      },
+      "savings": "Online saves ₹13 lakhs to ₹63 lakhs compared to offline — while giving the same degree"
+    }
+  },
+
+  "government_job_financial_upgrade": {
+    "context": "Government employees who upgrade their qualification with a PG degree get pay scale upgrades",
+    "examples": [
+      {
+        "department": "Central Government / State Government offices",
+        "before_pg": "Grade Pay ₹4200 (₹35,000-₹45,000/month)",
+        "after_pg": "Grade Pay ₹4600-₹4800 (₹40,000-₹55,000/month)",
+        "monthly_hike": "₹5,000 – ₹10,000",
+        "course_fee": "₹80,000 – ₹1,50,000",
+        "payback": "8 – 15 months"
+      },
+      {
+        "department": "PSUs (BHEL, NTPC, ONGC etc.)",
+        "impact": "E1 to E2 promotion requires PG degree at most PSUs — salary jump of ₹10,000-₹20,000/month",
+        "course_fee": "₹80,000 – ₹1,75,000",
+        "payback": "4 – 10 months"
+      },
+      {
+        "department": "Banking sector (PO to Manager)",
+        "before": "Bank PO Scale I: ₹36,000 – ₹43,000/month",
+        "after": "Bank Manager Scale II: ₹48,000 – ₹58,000/month",
+        "requirement": "PG degree + 2-3 years experience required for Scale II promotion",
+        "impact": "Online MBA directly enables this promotion"
+      }
+    ]
+  },
+
+  "emi_affordability_proof": {
+    "title": "Making the Investment Affordable",
+    "monthly_comparison": [
+      {"college": "LPU Online MBA", "emi": "₹1,200/month", "compared_to": "Less than a monthly OTT subscription (Netflix + Prime + Hotstar = ₹1,500/month)"},
+      {"college": "Symbiosis SCDL PGDM", "emi": "₹1,800/month", "compared_to": "Less than a monthly grocery run for one person"},
+      {"college": "DPU Online MBA", "emi": "₹2,200/month", "compared_to": "Two restaurant meals for two people"},
+      {"college": "Amity Online MBA", "emi": "₹2,800/month", "compared_to": "One month's mobile bill + internet bill for most families"},
+      {"college": "Manipal Online MBA", "emi": "₹3,500/month", "compared_to": "Monthly petrol cost for a car owner in a metro city"},
+      {"college": "NMIMS Online MBA", "emi": "₹4,200/month", "compared_to": "Monthly gym membership at a premium club in tier-1 city"}
+    ],
+    "key_message": "The cheapest online MBA EMI (₹1,200/month at LPU) costs less than most people spend on snacks and entertainment. It is not an expense — it is the best investment you can make in yourself."
+  },
+
+  "scholarship_financial_impact": {
+    "lpu_lpunest": {
+      "test_cost": "Free — no fee to attempt",
+      "max_scholarship": "100% tuition fee waiver",
+      "average_scholarship": "25-50% for most students",
+      "example": "Student scoring 70%+ in LPUNEST gets 50% off → MBA at ₹45,000 total instead of ₹90,000"
+    },
+    "manipal_merit": {
+      "max_scholarship": "30% fee waiver for 80%+ in qualifying exam",
+      "example": "₹1,50,000 MBA becomes ₹1,05,000 after scholarship"
+    },
+    "amity_early_bird": {
+      "saving": "₹5,000 – ₹10,000 off on early enrollment",
+      "deadline": "Applies to students who enroll before batch start date"
+    },
+    "nmims_women": {
+      "scholarship": "15% off for female MBA candidates",
+      "example": "₹1,57,500 MBA becomes ₹1,33,875 after scholarship"
+    }
+  }
+}

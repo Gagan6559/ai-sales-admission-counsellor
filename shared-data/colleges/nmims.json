@@ -1,0 +1,1177 @@
+{
+  "college": "NMIMS CDOE (Centre for Distance and Online Education)",
+  "short_name": "nmims",
+  "brand": "NMIMS University",
+  "mode_focus": "online",
+  "established": 1994,
+  "type": "Deemed to be University — NAAC A++ accredited online programs",
+  "accreditation": [
+    "NAAC A++",
+    "UGC-DEB"
+  ],
+  "description": "NMIMS CDOE (Centre for Distance and Online Education), the online and distance education division of SVKM's NMIMS, offers UGC-entitled programs backed by a NAAC A++ accreditation. Designed with working professionals in mind, it provides flexible, industry-relevant degree and diploma programs, comprehensive career and placement assistance, and an advanced digital learning environment that supports learning anytime, anywhere.",
+  "campuses": [
+    "NMIMS Mumbai — Main Campus, Vile Parle West, Mumbai",
+    "NMIMS Navi Mumbai — Kharghar Campus",
+    "NMIMS Shirpur Campus — Maharashtra",
+    "NMIMS Bengaluru Campus — Karnataka"
+  ],
+  "unique_selling_points": [
+    "NAAC A++ rated — one of India's highest-rated private universities, matching IITs and IIMs in accreditation grade",
+    "UGC-DEB approved — all online degrees fully valid for government jobs, PSUs, and UPSC civil services",
+    "Same NMIMS degree certificate as on-campus — no mention of 'online' on the certificate",
+    "No entrance exam — direct admission based on graduation marks for all online programs",
+    "Weekend-only live classes — study on Saturday and Sunday with zero weekday disruption",
+    "MBA Working Executive — India's premium online MBA for experienced professionals with 3+ years experience",
+    "30+ programs designed exclusively for working professionals",
+    "Industry-relevant curriculum updated regularly in collaboration with industry practitioners",
+    "6 months' access to job portals and personalised career coaching included with all programs",
+    "20% merit scholarship available — significant fee savings for high-scoring candidates"
+  ],
+  "documents_required": [
+    "Class 10 mark sheet and passing certificate",
+    "Class 12 (HSC) mark sheet and passing certificate",
+    "All graduation semester/year-wise mark sheets",
+    "Graduation degree certificate or provisional certificate",
+    "Government-issued photo ID proof (Aadhaar / PAN / Passport / Voter ID)",
+    "Recent passport-size photograph",
+    "Gazette attested photocopies of all academic documents",
+    "Caste/category certificate (if applicable for SC/ST/OBC/PwD concession)",
+    "Service ID or appointment letter (for defence/paramilitary personnel scholarship)",
+    "Work experience certificate (mandatory for Executive MBA — minimum 3 years)"
+  ],
+  "online_courses": {
+    "masters": [
+      {
+        "name": "MBA (Master of Business Administration)",
+        "duration": "2 years (4 semesters)",
+        "fee_total": "₹1,96,000",
+        "fee_per_sem": "₹55,000 per semester",
+        "fee_annual": "₹1,05,000",
+        "fee_one_time_payment": "₹1,86,200",
+        "emi_available": true,
+        "emi_options": "₹8,167/month",
+        "specialisations": [
+          "Marketing Management",
+          "Business Management",
+          "Financial Management",
+          "Human Resources Management",
+          "Operations and Data Science Management",
+          "Business Analytics",
+          "Information Technology"
+        ],
+        "specialisation_wise_fees": {
+          "Marketing Management": {
+            "fee_total": "₹1,96,000",
+            "fee_per_sem": "₹55,000 per semester",
+            "fee_one_time_payment": "₹1,86,200"
+          },
+          "Business Management": {
+            "fee_total": "₹1,96,000",
+            "fee_per_sem": "₹55,000 per semester",
+            "fee_one_time_payment": "₹1,86,200"
+          },
+          "Financial Management": {
+            "fee_total": "₹1,96,000",
+            "fee_per_sem": "₹55,000 per semester",
+            "fee_one_time_payment": "₹1,86,200"
+          },
+          "Human Resources Management": {
+            "fee_total": "₹1,96,000",
+            "fee_per_sem": "₹55,000 per semester",
+            "fee_one_time_payment": "₹1,86,200"
+          },
+          "Operations and Data Science Management": {
+            "fee_total": "₹1,96,000",
+            "fee_per_sem": "₹55,000 per semester",
+            "fee_one_time_payment": "₹1,86,200"
+          },
+          "Business Analytics": {
+            "fee_total": "₹1,96,000",
+            "fee_per_sem": "₹55,000 per semester",
+            "fee_one_time_payment": "₹1,86,200"
+          },
+          "Information Technology": {
+            "fee_total": "₹1,96,000",
+            "fee_per_sem": "₹55,000 per semester",
+            "fee_one_time_payment": "₹1,86,200"
+          }
+        },
+        "dual_specialisations": [
+          "Marketing Management + Business Analytics",
+          "Financial Management + Business Analytics",
+          "Human Resources Management + Business Analytics",
+          "Operations and Data Science + Business Analytics",
+          "Marketing Management + Financial Management"
+        ],
+        "dual_specialisations_wise_fees": {
+          "Marketing Management + Business Analytics": "₹2,50,000",
+          "Financial Management + Business Analytics": "₹2,50,000",
+          "Human Resources Management + Business Analytics": "₹2,50,000",
+          "Operations and Data Science + Business Analytics": "₹2,50,000",
+          "Marketing Management + Financial Management": "₹2,50,000"
+        },
+        "dual_specialisations_fees": "₹2,50,000",
+        "dual_specialisations_fees_per_semester": "₹62,500 per semester",
+        "dual_specialisations_fees_emi_option": "₹10,417/month",
+        "collaborated_programs": [
+          "MBA Business Analytics in collaboration with industry data science practitioners",
+          "MBA Operations and Data Science Management — integrated analytics curriculum",
+          "MBA Information Technology — industry-aligned IT management program"
+        ],
+        "curriculum": {
+          "semester_1": [
+            "Managerial Economics",
+            "Business Statistics",
+            "Organisational Behaviour",
+            "Financial Accounting",
+            "Marketing Management",
+            "Communication Skills"
+          ],
+          "semester_2": [
+            "Corporate Finance",
+            "Human Resource Management",
+            "Operations Management",
+            "Business Research Methods",
+            "Management Information Systems",
+            "Legal Aspects of Business"
+          ],
+          "semester_3": [
+            "Strategic Management",
+            "Business Ethics and Corporate Governance",
+            "Elective 1 — Specialisation",
+            "Elective 2 — Specialisation",
+            "Elective 3 — Specialisation",
+            "Minor Project"
+          ],
+          "semester_4": [
+            "International Business Management",
+            "Elective 4 — Specialisation",
+            "Elective 5 — Specialisation",
+            "Major Project / Dissertation"
+          ]
+        },
+        "eligibility": {
+          "indian_students": "Candidates must hold a bachelor's degree (10+2+3) in any discipline from a recognised university with a minimum of 50% marks. SC/ST/OBC/PwD candidates are eligible with 45% marks.",
+          "foreign_students": "Candidates must hold a bachelor's degree from a recognised university or an equivalent qualification recognised by the Association of Indian Universities (AIU). An AIU equivalence certificate is required for foreign degrees."
+        },
+        "entrance_exam": "None — Direct admission based on graduation marks",
+        "ideal_for": [
+          "Working professionals with 0–3 years of experience seeking a formal MBA qualification",
+          "Tier 2 and Tier 3 city residents wanting a premium NMIMS brand-name degree",
+          "Career switchers transitioning into management, marketing, finance, or analytics",
+          "Fresh graduates wanting a postgraduate degree without a career break"
+        ],
+        "highlights": [
+          "No entrance exam — direct admission based on graduation marks",
+          "Weekend live classes (Saturday and Sunday) — zero weekday disruption",
+          "Same NMIMS degree as regular MBA — no online mention on certificate",
+          "NAAC A++ university — highest private university accreditation grade in India",
+          "Dual specialisation available in 5 combinations",
+          "Industry mentorship and career services included",
+          "UGC-DEB approved — valid for government jobs, PSUs, and UPSC"
+        ],
+        "careers": [
+          "Senior Marketing Analyst",
+          "Marketing Manager",
+          "Senior Project Manager",
+          "Policy Analyst",
+          "Business Development Manager",
+          "Investment Analyst",
+          "Human Resource Manager",
+          "Supply Chain Manager",
+          "Financial Analyst",
+          "Data Analytics Manager"
+        ]
+      },
+      {
+        "name": "Executive MBA",
+        "duration": "2 years (4 semesters)",
+        "fee_total": "₹4,00,000",
+        "fee_annual": "₹2,50,000 (1st year) + ₹2,00,000 (2nd year)",
+        "fee_per_sem": "₹1,25,000 per semester (approx)",
+        "fee_one_time_payment": "₹3,80,000",
+        "emi_available": true,
+        "emi_options": "₹16,667/month",
+        "specialisations": [
+          "Marketing Management",
+          "Leadership and Strategy",
+          "Operations and Supply Chain Management",
+          "Applied Finance",
+          "Digital Marketing"
+        ],
+        "specialisation_wise_fees": {
+          "Marketing Management": {
+            "fee_total": "₹4,00,000",
+            "fee_per_sem": "₹1,25,000 per semester",
+            "fee_one_time_payment": "₹3,80,000"
+          },
+          "Leadership and Strategy": {
+            "fee_total": "₹4,00,000",
+            "fee_per_sem": "₹1,25,000 per semester",
+            "fee_one_time_payment": "₹3,80,000"
+          },
+          "Operations and Supply Chain Management": {
+            "fee_total": "₹4,00,000",
+            "fee_per_sem": "₹1,25,000 per semester",
+            "fee_one_time_payment": "₹3,80,000"
+          },
+          "Applied Finance": {
+            "fee_total": "₹4,00,000",
+            "fee_per_sem": "₹1,25,000 per semester",
+            "fee_one_time_payment": "₹3,80,000"
+          },
+          "Digital Marketing": {
+            "fee_total": "₹4,00,000",
+            "fee_per_sem": "₹1,25,000 per semester",
+            "fee_one_time_payment": "₹3,80,000"
+          }
+        },
+        "collaborated_programs": [
+          "Executive MBA Applied Finance — designed for CFO and senior finance leader track",
+          "Executive MBA Digital Marketing — industry-led digital campaigns and analytics curriculum"
+        ],
+        "curriculum": {
+          "semester_1": [
+            "Advanced Managerial Economics",
+            "Financial Analysis and Reporting",
+            "Strategic Leadership",
+            "Marketing for Executives",
+            "Organisational Design and Change Management"
+          ],
+          "semester_2": [
+            "Corporate Strategy and Competitive Dynamics",
+            "Executive Finance",
+            "Advanced Human Capital Management",
+            "Data-Driven Decision Making",
+            "Business Ethics and Governance"
+          ],
+          "semester_3": [
+            "Innovation and Entrepreneurship",
+            "Global Business Strategy",
+            "Executive Elective 1 — Specialisation",
+            "Executive Elective 2 — Specialisation",
+            "Applied Research Project"
+          ],
+          "semester_4": [
+            "Executive Elective 3 — Specialisation",
+            "Executive Elective 4 — Specialisation",
+            "Capstone — Executive Management Project",
+            "Leadership Lab"
+          ]
+        },
+        "eligibility": {
+          "indian_students": "Candidates must hold a bachelor's degree (10+2+3) in any discipline from a recognised university with a minimum of 55% marks and at least 3 years of relevant work experience. SC/ST/OBC/PwD candidates are eligible with 50% marks.",
+          "foreign_students": "Candidates must hold a bachelor's degree from a recognised university with a minimum of 55% marks and 3 years of work experience. AIU equivalence certificate required for foreign degrees."
+        },
+        "entrance_exam": "None",
+        "ideal_for": [
+          "Experienced professionals with 3+ years of work experience seeking a senior-level MBA",
+          "Mid-career professionals and managers aiming for C-suite or director-level roles",
+          "Entrepreneurs scaling their businesses who want structured executive education",
+          "Senior executives in marketing, finance, operations, or strategy seeking formal PG credentials"
+        ],
+        "highlights": [
+          "Premium MBA for experienced professionals — minimum 3 years work experience required",
+          "No entrance exam — direct admission based on experience and graduation marks",
+          "Weekend live classes with senior faculty and industry guest lecturers",
+          "Leadership and C-suite focused curriculum — distinct from standard MBA",
+          "NAAC A++ NMIMS degree — same certificate as on-campus executive MBA",
+          "Placement support including personalised career coaching and job portal access"
+        ],
+        "careers": [
+          "Marketing Analyst",
+          "Brand and Communications Manager",
+          "CEO",
+          "Senior Strategy Manager",
+          "Team Leader",
+          "Operations Manager",
+          "Global Logistics Manager",
+          "CFO",
+          "Investment Banker",
+          "Business Consultant",
+          "Social Media Manager",
+          "Marketing Analytics Consultant"
+        ]
+      },
+      {
+        "name": "PGDM (Post Graduate Diploma in Management)",
+        "duration": "2 years (4 semesters)",
+        "fee_total": "₹1,75,000",
+        "fee_per_sem": "₹43,750 per semester",
+        "fee_one_time_payment": "₹1,66,250",
+        "emi_available": true,
+        "emi_options": "₹7,292/month",
+        "specialisations": [
+          "Marketing Management",
+          "Financial Management",
+          "Human Resources Management",
+          "Operations Management",
+          "Business Analytics"
+        ],
+        "specialisation_wise_fees": {
+          "Marketing Management": {
+            "fee_total": "₹1,75,000",
+            "fee_per_sem": "₹43,750 per semester",
+            "fee_one_time_payment": "₹1,66,250"
+          },
+          "Financial Management": {
+            "fee_total": "₹1,75,000",
+            "fee_per_sem": "₹43,750 per semester",
+            "fee_one_time_payment": "₹1,66,250"
+          },
+          "Human Resources Management": {
+            "fee_total": "₹1,75,000",
+            "fee_per_sem": "₹43,750 per semester",
+            "fee_one_time_payment": "₹1,66,250"
+          },
+          "Operations Management": {
+            "fee_total": "₹1,75,000",
+            "fee_per_sem": "₹43,750 per semester",
+            "fee_one_time_payment": "₹1,66,250"
+          },
+          "Business Analytics": {
+            "fee_total": "₹1,75,000",
+            "fee_per_sem": "₹43,750 per semester",
+            "fee_one_time_payment": "₹1,66,250"
+          }
+        },
+        "collaborated_programs": [
+          "PGDM Business Analytics — industry-aligned data analytics and decision science curriculum",
+          "PGDM Marketing Management — practical digital and brand management modules"
+        ],
+        "curriculum": {
+          "semester_1": [
+            "Principles of Management",
+            "Business Communication",
+            "Managerial Economics",
+            "Financial Accounting",
+            "Marketing Fundamentals",
+            "Statistics for Management"
+          ],
+          "semester_2": [
+            "Human Resource Management",
+            "Corporate Finance",
+            "Operations Management",
+            "Business Research Methods",
+            "Management Information Systems",
+            "Business Law"
+          ],
+          "semester_3": [
+            "Strategic Management",
+            "Specialisation Elective 1",
+            "Specialisation Elective 2",
+            "Specialisation Elective 3",
+            "Professional Ethics",
+            "Minor Project"
+          ],
+          "semester_4": [
+            "International Business",
+            "Specialisation Elective 4",
+            "Specialisation Elective 5",
+            "Major Project / Dissertation"
+          ]
+        },
+        "eligibility": {
+          "indian_students": "Candidates must hold a bachelor's degree (10+2+3) in any discipline from a recognised university with a minimum of 50% marks. SC/ST/OBC/PwD candidates are eligible with 45% marks.",
+          "foreign_students": "Candidates must hold a bachelor's degree from a recognised university. AIU equivalence certificate required for foreign degrees."
+        },
+        "entrance_exam": "None — Direct admission",
+        "ideal_for": [
+          "Working professionals seeking a management diploma without the MBA fee commitment",
+          "Fresh graduates wanting an industry-focused postgraduate management qualification",
+          "Professionals in marketing, finance, HR, or operations seeking formal credentials",
+          "Entrepreneurs wanting structured business management education"
+        ],
+        "highlights": [
+          "Most affordable NMIMS postgraduate management program at ₹1,75,000",
+          "No entrance exam — direct admission based on graduation marks",
+          "5 specialisations covering all core management domains",
+          "Weekend live classes — zero career break",
+          "NAAC A++ NMIMS credential — strong industry recognition"
+        ],
+        "careers": [
+          "Management Trainee",
+          "Marketing Executive",
+          "Financial Analyst",
+          "HR Executive",
+          "Operations Analyst",
+          "Business Development Associate",
+          "Project Coordinator",
+          "Data Analyst",
+          "Sales Manager",
+          "Business Consultant"
+        ]
+      }
+    ],
+    "bachelors": [
+      {
+        "name": "BBA (Bachelor of Business Administration)",
+        "duration": "3 years (6 semesters)",
+        "fee_total": "₹1,31,000",
+        "fee_per_sem": "₹25,000 per semester",
+        "fee_one_time_payment": "₹1,24,450",
+        "emi_available": true,
+        "emi_options": "₹5,458/month",
+        "specialisations": [
+          "Marketing",
+          "Finance",
+          "Business Analytics"
+        ],
+        "specialisation_wise_fees": {
+          "Marketing": {
+            "fee_total": "₹1,31,000",
+            "fee_per_sem": "₹25,000 per semester",
+            "fee_one_time_payment": "₹1,24,450"
+          },
+          "Finance": {
+            "fee_total": "₹1,31,000",
+            "fee_per_sem": "₹25,000 per semester",
+            "fee_one_time_payment": "₹1,24,450"
+          },
+          "Business Analytics": {
+            "fee_total": "₹1,45,000",
+            "fee_per_sem": "₹27,000 per semester",
+            "fee_one_time_payment": "₹1,37,750"
+          }
+        },
+        "collaborated_programs": [
+          "BBA Business Analytics — hands-on training with Excel, SQL, Python, and Power BI",
+          "BBA Finance — practical modules on stock markets, financial modelling, and corporate finance"
+        ],
+        "curriculum": {
+          "semester_1": [
+            "Principles of Management",
+            "Business Mathematics",
+            "Financial Accounting",
+            "Business Communication",
+            "Introduction to Economics",
+            "Computer Applications in Business"
+          ],
+          "semester_2": [
+            "Organisational Behaviour",
+            "Business Statistics",
+            "Cost Accounting",
+            "Principles of Marketing",
+            "Business Law",
+            "Environmental Studies"
+          ],
+          "semester_3": [
+            "Human Resource Management",
+            "Corporate Finance",
+            "Operations Management",
+            "Consumer Behaviour",
+            "Research Methods",
+            "IT for Business"
+          ],
+          "semester_4": [
+            "Strategic Management",
+            "Financial Markets",
+            "Sales and Distribution Management",
+            "Entrepreneurship",
+            "Supply Chain Management",
+            "Professional Ethics"
+          ],
+          "semester_5": [
+            "International Business",
+            "Digital Marketing",
+            "Elective 1 — Specialisation",
+            "Elective 2 — Specialisation",
+            "Project Management",
+            "Business Analytics Fundamentals"
+          ],
+          "semester_6": [
+            "Elective 3 — Specialisation",
+            "Brand Management",
+            "Business Policy",
+            "Major Project / Dissertation"
+          ]
+        },
+        "eligibility": {
+          "indian_students": "Passed Higher Secondary Certificate (10+2) or equivalent in any discipline from a recognised board with a minimum of 50% marks. SC/ST/OBC/PwD candidates are eligible with 45% marks.",
+          "foreign_students": "Passed 10+2 or equivalent Senior Secondary education from a recognised board. AIU equivalence certificate required for foreign qualifications."
+        },
+        "entrance_exam": "None — Direct admission",
+        "ideal_for": [
+          "10+2 pass-outs aspiring for a career in management and business",
+          "Working professionals seeking a formal bachelor's degree in business administration",
+          "Entrepreneurs wanting structured business management fundamentals",
+          "Young professionals in family businesses seeking formal qualifications"
+        ],
+        "highlights": [
+          "No entrance exam — direct admission for 10+2 pass students",
+          "3 specialisations: Marketing, Finance, Business Analytics",
+          "Business Analytics specialisation with practical data tools training",
+          "Weekend live classes — compatible with work or other commitments",
+          "NAAC A++ NMIMS degree — strong employer recognition"
+        ],
+        "careers": [
+          "Assistant Marketing Manager",
+          "Assistant Manager Finance",
+          "Data Analyst",
+          "Quantitative Analyst",
+          "Business Development Executive",
+          "Operations Executive"
+        ]
+      },
+      {
+        "name": "B.Com (Bachelor of Commerce)",
+        "duration": "3 years (6 semesters)",
+        "fee_total": "₹94,000",
+        "fee_per_sem": "₹18,000 per semester",
+        "fee_annual": "₹33,000",
+        "fee_one_time_payment": "₹89,300",
+        "emi_available": true,
+        "emi_options": "₹3,917/month",
+        "specialisations": [
+          "General"
+        ],
+        "specialisation_wise_fees": {
+          "General": {
+            "fee_total": "₹94,000",
+            "fee_per_sem": "₹18,000 per semester",
+            "fee_one_time_payment": "₹89,300"
+          }
+        },
+        "collaborated_programs": [
+          "B.Com General — curriculum aligned with CA/CMA foundation program requirements"
+        ],
+        "curriculum": {
+          "semester_1": [
+            "Financial Accounting I",
+            "Business Mathematics I",
+            "Mercantile Law",
+            "Business Communication",
+            "Environmental Studies"
+          ],
+          "semester_2": [
+            "Financial Accounting II",
+            "Business Mathematics II",
+            "Corporate Law",
+            "Macroeconomics",
+            "Principles of Marketing"
+          ],
+          "semester_3": [
+            "Corporate Accounting I",
+            "Cost Accounting",
+            "Direct Taxation I",
+            "Business Statistics",
+            "Management Concepts"
+          ],
+          "semester_4": [
+            "Corporate Accounting II",
+            "Direct Taxation II",
+            "Auditing",
+            "Management Accounting",
+            "Research Methodology"
+          ],
+          "semester_5": [
+            "Financial Reporting",
+            "Fundamentals of Financial Management",
+            "Indian Economy",
+            "Computerised Accounting",
+            "Professional Ethics"
+          ],
+          "semester_6": [
+            "Corporate Tax Planning",
+            "International Financial Management",
+            "Investment Analysis and Portfolio Management",
+            "Ethics and Corporate Governance",
+            "Major Project"
+          ]
+        },
+        "eligibility": {
+          "indian_students": "Candidates must have completed Higher Secondary Certificate (HSC) or 10+2 education in any stream from a recognised board with a minimum of 50% marks. SC/ST/OBC/PwD candidates are eligible with 45% marks.",
+          "foreign_students": "Candidates must have completed 10+2 or equivalent Senior Secondary education from a recognised board. AIU equivalence certificate required for foreign qualifications."
+        },
+        "entrance_exam": "None",
+        "ideal_for": [
+          "Commerce students seeking a flexible undergraduate degree",
+          "Students pursuing CA/CMA alongside studies — curriculum is aligned with professional exams",
+          "Working professionals seeking a recognised commerce degree while continuing to work"
+        ],
+        "highlights": [
+          "Most affordable NMIMS bachelor's program at ₹94,000 total",
+          "No entrance exam — direct admission for 10+2 pass students",
+          "Curriculum aligned with CA/CMA foundation requirements",
+          "Weekend live classes — zero career disruption",
+          "NAAC A++ NMIMS degree — strong for finance and accounting careers"
+        ],
+        "careers": [
+          "Chartered Accountant",
+          "Financial Analyst",
+          "Accounts Process Executive",
+          "Corporate Sales Executive",
+          "Tax Consultant",
+          "Auditor"
+        ]
+      },
+      {
+        "name": "Diploma Programs",
+        "duration": "1 year (2 semesters)",
+        "fee_total": "₹1,05,000",
+        "fee_per_sem": "₹55,000 per semester",
+        "fee_one_time_payment": "₹99,750",
+        "emi_available": true,
+        "emi_options": "₹4,375/month",
+        "specialisations": [
+          "Financial Management",
+          "Marketing Management",
+          "Business Management",
+          "Operations Management",
+          "Human Resources Management"
+        ],
+        "specialisation_wise_fees": {
+          "Financial Management": {
+            "fee_total": "₹1,05,000",
+            "fee_per_sem": "₹55,000 per semester",
+            "fee_one_time_payment": "₹99,750"
+          },
+          "Marketing Management": {
+            "fee_total": "₹1,05,000",
+            "fee_per_sem": "₹55,000 per semester",
+            "fee_one_time_payment": "₹99,750"
+          },
+          "Business Management": {
+            "fee_total": "₹1,05,000",
+            "fee_per_sem": "₹55,000 per semester",
+            "fee_one_time_payment": "₹99,750"
+          },
+          "Operations Management": {
+            "fee_total": "₹1,05,000",
+            "fee_per_sem": "₹55,000 per semester",
+            "fee_one_time_payment": "₹99,750"
+          },
+          "Human Resources Management": {
+            "fee_total": "₹1,05,000",
+            "fee_per_sem": "₹55,000 per semester",
+            "fee_one_time_payment": "₹99,750"
+          }
+        },
+        "curriculum": {
+          "semester_1": [
+            "Principles of Management",
+            "Business Communication",
+            "Managerial Economics",
+            "Financial Accounting",
+            "Marketing Fundamentals"
+          ],
+          "semester_2": [
+            "Specialisation Core 1",
+            "Specialisation Core 2",
+            "Business Research Methods",
+            "Professional Ethics",
+            "Applied Project / Case Studies"
+          ]
+        },
+        "eligibility": {
+          "indian_students": "Completion of 10+2 education in any discipline from a recognised board.",
+          "foreign_students": "Completion of equivalent Senior Secondary education from a recognised board. AIU equivalence certificate required."
+        },
+        "entrance_exam": "None",
+        "ideal_for": [
+          "Fresh graduates wanting a quick management credential before higher studies",
+          "Entrepreneurs wanting structured functional management knowledge in 1 year",
+          "Working professionals looking to upskill in a specific management domain",
+          "Candidates exploring management before committing to a full MBA"
+        ],
+        "highlights": [
+          "1-year program — fastest route to an NMIMS management credential",
+          "5 specialisations covering all core management functions",
+          "No entrance exam — direct admission for 10+2 pass candidates",
+          "Weekend live classes — no disruption to work or studies",
+          "Pathway program — strong foundation for NMIMS MBA or PGDM admission"
+        ],
+        "careers": [
+          "Financial Analyst",
+          "Accounts and Finance Manager",
+          "Digital Marketing Executive",
+          "Marketing Manager",
+          "Business Consultant",
+          "Logistics Manager",
+          "Business Development Manager",
+          "Operations Executive",
+          "HR Executive"
+        ]
+      },
+      {
+        "name": "Certificate Program in Business Management",
+        "duration": "6 months (2 modules)",
+        "fee_total": "₹55,000",
+        "fee_one_time_payment": "₹52,250",
+        "emi_available": true,
+        "emi_options": "₹4,583/month",
+        "specialisations": [
+          "Business Management Fundamentals",
+          "Marketing and Sales",
+          "Finance and Accounting Basics"
+        ],
+        "specialisation_wise_fees": {
+          "Business Management Fundamentals": {
+            "fee_total": "₹55,000",
+            "fee_one_time_payment": "₹52,250"
+          },
+          "Marketing and Sales": {
+            "fee_total": "₹55,000",
+            "fee_one_time_payment": "₹52,250"
+          },
+          "Finance and Accounting Basics": {
+            "fee_total": "₹55,000",
+            "fee_one_time_payment": "₹52,250"
+          }
+        },
+        "curriculum": {
+          "module_1": [
+            "Introduction to Business Management",
+            "Business Communication Essentials",
+            "Fundamentals of Marketing",
+            "Basic Financial Literacy"
+          ],
+          "module_2": [
+            "Applied Business Case Studies",
+            "Specialisation Track Modules",
+            "Capstone Project / Business Plan"
+          ]
+        },
+        "eligibility": {
+          "indian_students": "Passed Higher Secondary (10+2) education in any stream from a recognised board.",
+          "foreign_students": "Passed equivalent Senior Secondary education from a recognised board. AIU equivalence certificate required."
+        },
+        "entrance_exam": "None",
+        "ideal_for": [
+          "Recent graduates exploring management before committing to a full degree",
+          "Career switchers wanting a quick business management credential",
+          "Working professionals seeking rapid upskilling in 6 months",
+          "Entrepreneurs wanting foundational business management tools"
+        ],
+        "highlights": [
+          "Shortest and most affordable NMIMS credential at ₹55,000 for 6 months",
+          "No entrance exam — open to all 10+2 pass candidates",
+          "Pathway to NMIMS Diploma or MBA for high performers",
+          "Weekend modules — fully compatible with work",
+          "NMIMS brand credential — recognized for entry-level management roles"
+        ],
+        "careers": [
+          "Business Consultant",
+          "Business Development Manager",
+          "Franchiser / Franchisee Manager",
+          "Marketing Executive",
+          "Sales Executive"
+        ]
+      }
+    ],
+    "integrated_programs": [
+      {
+        "name": "BBA + MBA Integrated Degree Program",
+        "type": "Integrated UG + PG",
+        "duration": "4 years (8 semesters)",
+        "fee_total": "₹3,27,000",
+        "fee_per_sem": "₹40,875 per semester",
+        "fee_one_time_payment": "₹3,10,650",
+        "emi_available": true,
+        "emi_options": "₹13,625/month",
+        "curriculum": {
+          "semester_1": [
+            "Principles of Management",
+            "Business Mathematics",
+            "Financial Accounting",
+            "Business Communication",
+            "Introduction to Economics",
+            "Computer Applications"
+          ],
+          "semester_2": [
+            "Organisational Behaviour",
+            "Business Statistics",
+            "Cost Accounting",
+            "Principles of Marketing",
+            "Business Law",
+            "Environmental Studies"
+          ],
+          "semester_3": [
+            "Human Resource Management",
+            "Corporate Finance",
+            "Operations Management",
+            "Consumer Behaviour",
+            "Research Methods",
+            "IT for Business"
+          ],
+          "semester_4": [
+            "Strategic Management",
+            "Financial Markets",
+            "Sales Management",
+            "Entrepreneurship",
+            "Supply Chain Management",
+            "Professional Ethics"
+          ],
+          "semester_5": [
+            "Managerial Economics",
+            "Business Statistics",
+            "Organisational Behaviour",
+            "Financial Accounting",
+            "Marketing Management",
+            "Communication Skills"
+          ],
+          "semester_6": [
+            "Corporate Finance",
+            "HR Management",
+            "Operations Management",
+            "Business Research Methods",
+            "MIS",
+            "Legal Aspects of Business"
+          ],
+          "semester_7": [
+            "Strategic Management",
+            "Business Ethics",
+            "Specialisation Elective 1",
+            "Specialisation Elective 2",
+            "Specialisation Elective 3",
+            "Minor Project"
+          ],
+          "semester_8": [
+            "International Business Management",
+            "Specialisation Elective 4",
+            "Specialisation Elective 5",
+            "Major Project / Dissertation"
+          ]
+        },
+        "eligibility": {
+          "indian_students": "Passed Higher Secondary Certificate (10+2) or equivalent from a recognised board with a minimum of 50% marks. SC/ST/OBC/PwD candidates eligible with 45% marks.",
+          "foreign_students": "Passed 10+2 or equivalent Senior Secondary education from a recognised board. AIU equivalence certificate required."
+        },
+        "entrance_exam": "None",
+        "ideal_for": [
+          "12th pass students wanting both a BBA and MBA degree in 4 years — saving 1 year vs doing separately",
+          "Working professionals wanting to complete both UG and PG management credentials efficiently",
+          "Entrepreneurs wanting comprehensive business education from fundamentals to strategy",
+          "Students wanting to fast-track their management career with a dual-level credential"
+        ],
+        "highlights": [
+          "Earn both BBA and MBA from NMIMS in 4 years — save 1 year vs completing separately",
+          "No entrance exam — direct admission for 10+2 pass students",
+          "Total fee ₹3,27,000 — one-time payment at ₹3,10,650",
+          "Weekend live classes — compatible with work or personal commitments",
+          "NAAC A++ NMIMS dual degree — strong brand for management career growth"
+        ],
+        "careers": [
+          "Management Trainee",
+          "Business Analyst",
+          "Marketing Manager",
+          "Financial Analyst",
+          "Operations Manager",
+          "HR Manager",
+          "Business Development Manager",
+          "Product Manager",
+          "Strategy Consultant",
+          "Project Manager",
+          "Brand Manager",
+          "Supply Chain Manager"
+        ]
+      },
+      {
+        "name": "B.Com + MBA Integrated Degree Program",
+        "type": "Integrated UG + PG",
+        "duration": "4 years (8 semesters)",
+        "fee_total": "₹2,90,000",
+        "fee_per_sem": "₹36,250 per semester",
+        "fee_one_time_payment": "₹2,75,500",
+        "emi_available": true,
+        "emi_options": "₹12,083/month",
+        "curriculum": {
+          "semester_1": [
+            "Financial Accounting I",
+            "Business Mathematics I",
+            "Mercantile Law",
+            "Business Communication",
+            "Environmental Studies"
+          ],
+          "semester_2": [
+            "Financial Accounting II",
+            "Business Mathematics II",
+            "Corporate Law",
+            "Macroeconomics",
+            "Principles of Marketing"
+          ],
+          "semester_3": [
+            "Corporate Accounting I",
+            "Cost Accounting",
+            "Direct Taxation I",
+            "Business Statistics",
+            "Management Concepts"
+          ],
+          "semester_4": [
+            "Corporate Accounting II",
+            "Direct Taxation II",
+            "Auditing",
+            "Management Accounting",
+            "Research Methodology"
+          ],
+          "semester_5": [
+            "Financial Reporting",
+            "Fundamentals of Financial Management",
+            "Indian Economy",
+            "Computerised Accounting",
+            "Professional Ethics"
+          ],
+          "semester_6": [
+            "Corporate Tax Planning",
+            "International Financial Management",
+            "Investment Analysis",
+            "Ethics and Corporate Governance",
+            "Major Project B.Com"
+          ],
+          "semester_7": [
+            "Managerial Economics",
+            "Business Statistics",
+            "Organisational Behaviour",
+            "Marketing Management",
+            "Communication Skills",
+            "Financial Accounting"
+          ],
+          "semester_8": [
+            "Strategic Management",
+            "Business Ethics",
+            "HR Management",
+            "Corporate Finance",
+            "Major Project MBA",
+            "Specialisation Electives"
+          ]
+        },
+        "eligibility": {
+          "indian_students": "Passed Higher Secondary Certificate (10+2) or equivalent from a recognised board with a minimum of 50% marks. SC/ST/OBC/PwD candidates eligible with 45% marks.",
+          "foreign_students": "Passed 10+2 or equivalent from a recognised board. AIU equivalence certificate required."
+        },
+        "entrance_exam": "None",
+        "ideal_for": [
+          "Commerce students wanting both B.Com and MBA from NMIMS in 4 years",
+          "CA/CMA aspirants wanting a parallel management degree alongside professional qualifications",
+          "Working professionals in finance or accounting wanting to add a management credential",
+          "Students wanting the most cost-effective path to an NMIMS MBA"
+        ],
+        "highlights": [
+          "Earn both B.Com and MBA from NMIMS in 4 years — finance plus management expertise",
+          "No entrance exam — direct admission for 10+2 pass students",
+          "Total fee ₹2,90,000 — most affordable integrated program at NMIMS",
+          "Curriculum aligned with CA/CMA foundation plus MBA management modules",
+          "NAAC A++ NMIMS dual degree — strong for finance and management careers"
+        ],
+        "careers": [
+          "Management Trainee",
+          "Business Analyst",
+          "Marketing Manager",
+          "Financial Analyst",
+          "Operations Manager",
+          "HR Manager",
+          "Business Development Manager",
+          "Product Manager",
+          "Strategy Consultant",
+          "Project Manager",
+          "Tax Consultant",
+          "Investment Analyst"
+        ]
+      }
+    ]
+  },
+  "offline_courses_brief": {
+    "note": "Offline courses are available for comparison. We strongly recommend online for working professionals — it saves ₹5–₹15 lakhs and does not require relocation or entrance exams.",
+    "MBA_offline": "₹25,00,000 – ₹30,00,000/year | 2 years | Requires NMAT by GMAC | Campus: Mumbai",
+    "BBA_offline": "₹9,00,000 – ₹12,00,000/year | 3 years | 10+2 with 50% + entrance test | Campus: Mumbai",
+    "BCOM_offline": "₹6,00,000 – ₹11,20,000/year | 3 years | 10+2 with 50% + entrance exam | Campus: Mumbai",
+    "Diploma_Certification_offline": "₹55,000 – ₹1,05,000 | 1 year | 10+2 education required | Campus: Mumbai"
+  },
+  "online_vs_offline_comparison": {
+    "online_clear_advantages": [
+      "Save ₹5 – ₹15 lakhs vs offline (no hostel, no relocation costs)",
+      "No entrance exam — direct admission with your existing qualifications",
+      "Keep your job and salary while studying — zero career break",
+      "Study from any city in India — no relocation needed",
+      "Same NMIMS University degree — certificate does NOT say online",
+      "UGC-DEB approved — valid for government jobs, PSUs, UPSC",
+      "Digital networking through live sessions, peer interactions, alumni engagement, and immersion activities",
+      "Live lectures, recorded sessions, e-library, and mobile learning access",
+      "Complete degree in the same 2–3 years as offline"
+    ],
+    "when_offline_might_suit": "Only recommended for freshers (no work experience) who want full-time campus life, hostel experience, and can afford the significantly higher fees."
+  },
+  "placement_support": {
+    "online_placement": "NMIMS Online Career Services: Career guidance from expert professionals, expert CV guidance, 6 months access to job portals, personalised career coaching and counselling",
+    "avg_salary_after_online_mba": "₹4 – ₹9 LPA (varies by prior experience and specialisation)",
+    "top_recruiters": [
+      "Indiamart",
+      "Milkbasket",
+      "ToneTag",
+      "Zalaris",
+      "Wockhardt",
+      "Q4S"
+    ]
+  },
+  "recognition_validity": {
+    "ugc_deb_approved": true,
+    "valid_for_government_jobs": true,
+    "valid_for_upsc_civil_services": true,
+    "valid_for_psu_jobs": true,
+    "equivalent_to_regular_degree": true,
+    "naac_grade": "A++"
+  },
+  "learning_experience": {
+    "platform": "NMIMS Online LMS (Learning Management System) — accessible on mobile and desktop",
+    "class_schedule": "Live sessions on weekends (Saturday and Sunday, 2–3 hours per day) + all lectures recorded for replay",
+    "study_material": "E-books, recorded e-tutorials, interactive live lectures, industry-specific case studies",
+    "interaction": "Live weekend/weekday lectures, 24/7 dedicated support, and virtual networking features",
+    "exams": "Online proctored exams from home — no need to travel to exam centre"
+  },
+  "admission_process_online": [
+    "Step 1 — Registration: Register online at online.nmims.edu. Fill up the Registration Form and pay the Admission Processing fee.",
+    "Step 2 — Document Submission: Upload gazette attested photocopies of academic documents, photo ID, and passport-size photograph via the online portal.",
+    "Step 3 — Fee Payment: Pay online or via Demand Draft in favour of 'SVKM's NMIMS' payable at Mumbai. Finance/EMI options available.",
+    "Step 4 — Confirmation: On document approval, payment approval, and student verification, admission is confirmed and a student number is issued. Study kit dispatch, portal activation, and lectures begin after confirmation."
+  ],
+  "scholarships": [
+    "Merit-based scholarship: 20% fee discount for students with high academic scores in qualifying examination",
+    "Defence/Armed Forces, Paramilitary and other forces personnel: 20% fee discount for serving and retired defence personnel"
+  ],
+  "emi_and_loan": {
+    "emi_available": true,
+    "monthly_range": "₹3,917 – ₹16,667 per month depending on program",
+    "zero_interest": "EMI plans available — contact admissions for current 0% interest offers",
+    "loan_partners": [
+      "Propelld",
+      "Eduvanz",
+      "Avanse Financial Services"
+    ],
+    "no_collateral": "Education loans available without collateral for eligible candidates"
+  },
+  "target_profiles": [
+    "Working professional (any experience level) wanting an MBA or management degree without a career break",
+    "Fresh graduate from Tier 2 or Tier 3 city wanting an NMIMS NAAC A++ brand-name degree",
+    "Homemaker or woman returning to workforce needing updated professional qualifications",
+    "Government employee wanting a degree for promotion or pay scale upgrade",
+    "Entrepreneur or business owner wanting formal structured business education",
+    "Ambitious learners wanting career growth in management, finance, marketing, or analytics"
+  ],
+  "cities_served": "Pan India — students from all states and cities, including metro, Tier 2 and Tier 3 cities, enrol. No relocation required.",
+  "faqs_college_specific": [
+    {
+      "q": "Is the NMIMS Online degree the same as a regular NMIMS degree?",
+      "a": "Yes. The degree certificate issued for NMIMS Online programs is identical to the one issued for on-campus programs. There is no mention of 'online' or 'distance' on the certificate. It carries the same NMIMS University brand and is UGC-DEB approved."
+    },
+    {
+      "q": "Is NMIMS Online degree valid for government jobs and UPSC?",
+      "a": "Yes. NMIMS Online programs are UGC-DEB approved, which means the degree is fully valid for government jobs, PSU recruitment, UPSC civil services, and state public service commission exams. The certificate does not say 'online', so there is no disadvantage in government job applications."
+    },
+    {
+      "q": "What is the NAAC grade of NMIMS University?",
+      "a": "NMIMS University is NAAC A++ accredited — the highest accreditation grade awarded by the National Assessment and Accreditation Council. This places NMIMS alongside India's top universities and is a strong signal of academic quality to employers."
+    },
+    {
+      "q": "What is the total fee for NMIMS Online MBA?",
+      "a": "The NMIMS Online MBA fee is ₹1,96,000 total, payable as ₹55,000 per semester over 4 semesters. Annual fee is ₹1,05,000. A one-time payment option of ₹1,86,200 is available. EMI is available at approximately ₹8,167 per month."
+    },
+    {
+      "q": "What is the difference between NMIMS MBA and Executive MBA?",
+      "a": "The standard NMIMS MBA (₹1,96,000) is for graduates with 0–3 years of experience. The Executive MBA (₹4,00,000) is a premium program for professionals with a minimum 3 years of work experience, with a more advanced curriculum focused on leadership, C-suite roles, and strategic management."
+    },
+    {
+      "q": "Can I do NMIMS Online MBA while working full time?",
+      "a": "Yes. NMIMS Online programs are specifically designed for working professionals. Live classes are held only on Saturday and Sunday (2–3 hours per day), and all sessions are recorded for replay at your convenience. There are no mandatory weekday classes."
+    },
+    {
+      "q": "What are the specialisations available in NMIMS Online MBA?",
+      "a": "NMIMS Online MBA offers 7 specialisations: Marketing Management, Business Management, Financial Management, Human Resources Management, Operations and Data Science Management, Business Analytics, and Information Technology. Dual specialisation is also available in 5 combinations."
+    },
+    {
+      "q": "Does NMIMS Online MBA offer dual specialisation?",
+      "a": "Yes. NMIMS Online MBA offers dual specialisation in 5 combinations, including Marketing Management + Business Analytics, Financial Management + Business Analytics, HR Management + Business Analytics, Operations and Data Science + Business Analytics, and Marketing + Financial Management. Dual specialisation fee is ₹2,50,000 total."
+    },
+    {
+      "q": "What scholarships are available at NMIMS Online?",
+      "a": "NMIMS Online offers two scholarships: (1) Merit-based scholarship — 20% fee discount for high academic scorers. (2) Defence/Armed Forces/Paramilitary personnel — 20% fee discount for serving and retired defence personnel and their wards."
+    },
+    {
+      "q": "What is the admission process for NMIMS Online?",
+      "a": "The process has 4 steps: (1) Register online at online.nmims.edu and pay the processing fee. (2) Upload gazette attested copies of academic documents and photo ID. (3) Pay the program fee online or via Demand Draft. (4) On document and payment approval, admission is confirmed and a student number issued. Study kit and portal access begin after confirmation."
+    },
+    {
+      "q": "What is the eligibility for NMIMS Online MBA?",
+      "a": "Candidates must hold a bachelor's degree (10+2+3) in any discipline from a recognised university with a minimum of 50% marks. SC/ST/OBC/PwD candidates are eligible with 45% marks. No entrance exam like CAT or MAT is required — admission is direct based on graduation marks."
+    },
+    {
+      "q": "What is the eligibility for NMIMS Executive MBA?",
+      "a": "Candidates must hold a bachelor's degree (10+2+3) with a minimum of 55% marks (50% for SC/ST/OBC/PwD) and at least 3 years of relevant work experience. No entrance exam — direct admission based on work experience and graduation marks."
+    },
+    {
+      "q": "What documents are required for NMIMS Online admission?",
+      "a": "Required documents include gazette attested copies of: Class 10 certificate and mark sheet, Class 12 certificate and mark sheet, all graduation mark sheets, graduation degree or provisional certificate, and a government-issued photo ID. A passport-size photograph is also required. Defence personnel need a service ID for scholarship claims."
+    },
+    {
+      "q": "What EMI options are available for NMIMS Online programs?",
+      "a": "All NMIMS Online programs offer EMI payment options. MBA: ~₹8,167/month. Executive MBA: ~₹16,667/month. PGDM: ~₹7,292/month. BBA: ~₹5,458/month. B.Com: ~₹3,917/month. Diploma: ~₹4,375/month. Certificate: ~₹4,583/month. Education loans are also available through Propelld, Eduvanz, and Avanse Financial Services."
+    },
+    {
+      "q": "Which companies recruit from NMIMS Online?",
+      "a": "Top recruiters from NMIMS Online include Indiamart, Milkbasket, ToneTag, Zalaris, Wockhardt, and Q4S. Career services include expert CV guidance, 6 months access to job portals, personalised career coaching, and career guidance from expert professionals."
+    },
+    {
+      "q": "What is the NMIMS PGDM program and how does it differ from MBA?",
+      "a": "The NMIMS PGDM (Post Graduate Diploma in Management) is priced at ₹1,75,000 — the most affordable postgraduate management program from NMIMS. It offers 5 specialisations (Marketing, Finance, HR, Operations, Business Analytics) with a 4-semester curriculum. The MBA is ₹1,96,000 and has 7 specialisations including dual specialisation options."
+    },
+    {
+      "q": "Does NMIMS Online offer integrated degree programs?",
+      "a": "Yes. NMIMS Online offers two integrated dual-degree programs: (1) BBA + MBA Integrated — 4 years at ₹3,27,000. (2) B.Com + MBA Integrated — 4 years at ₹2,90,000. Both programs have no entrance exam and allow students to earn both UG and PG degrees in 4 years instead of 5."
+    },
+    {
+      "q": "What is the fee for NMIMS Online BBA?",
+      "a": "NMIMS Online BBA fee is ₹1,31,000 for Marketing and Finance specialisations, and ₹1,45,000 for Business Analytics specialisation, payable as ₹25,000 per semester. One-time payment options and EMI at ~₹5,458/month are available."
+    },
+    {
+      "q": "What is the fee for NMIMS Online B.Com?",
+      "a": "NMIMS Online B.Com fee is ₹94,000 total, payable as ₹18,000 per semester, with an annual fee of ₹33,000. One-time payment option of ₹89,300 is available. EMI is approximately ₹3,917/month. This is the most affordable NMIMS bachelor's program."
+    },
+    {
+      "q": "How are exams conducted for NMIMS Online programs?",
+      "a": "NMIMS Online exams are conducted as online proctored exams from home — no need to travel to any exam centre. Exams are scheduled on weekends to minimise disruption to working professionals. All study materials, recorded lectures, and e-books are available digitally through the LMS."
+    },
+    {
+      "q": "Is NMIMS Online degree valid for higher studies abroad?",
+      "a": "NMIMS Online degrees are UGC-DEB approved and issued by a NAAC A++ Deemed University. For international recognition, NMIMS University degrees are generally accepted by foreign universities, though individual admission requirements vary. Contact the target institution for specific recognition queries."
+    },
+    {
+      "q": "What is the NMIMS Diploma program and who should do it?",
+      "a": "The NMIMS Diploma program is a 1-year program at ₹1,05,000 offering 5 specialisations: Financial Management, Marketing Management, Business Management, Operations Management, and HR Management. It is ideal for fresh graduates, entrepreneurs, and working professionals wanting a quick management credential. It also serves as a pathway to the NMIMS MBA."
+    },
+    {
+      "q": "What placement support does NMIMS Online provide?",
+      "a": "NMIMS Online provides career guidance from expert professionals, expert CV guidance, 6 months access to job portals, and personalised career coaching and counselling. The average salary after NMIMS Online MBA is ₹4–₹9 LPA depending on prior experience and specialisation."
+    },
+    {
+      "q": "What are the Executive MBA specialisations at NMIMS?",
+      "a": "NMIMS Executive MBA offers 5 specialisations: Marketing Management, Leadership and Strategy, Operations and Supply Chain Management, Applied Finance, and Digital Marketing. All are priced at ₹4,00,000 total, with one-time payment at ₹3,80,000."
+    },
+    {
+      "q": "Is NMIMS Online a good choice for working professionals compared to other online universities?",
+      "a": "Yes. NMIMS is one of the few online universities with NAAC A++ accreditation — the highest grade. The standard MBA is priced at ₹1,96,000, which is competitive for a NAAC A++ institution. The Executive MBA at ₹4,00,000 is positioned as a premium program for experienced professionals, comparable to executive MBA offerings from top B-schools."
+    },
+    {
+      "q": "Can I pay NMIMS Online fees via Demand Draft?",
+      "a": "Yes. NMIMS Online accepts fee payment both online and via Demand Draft in favour of 'SVKM's NMIMS' payable at Mumbai. Finance and EMI options are also available. Contact NMIMS Online admissions for the current EMI partner options."
+    },
+    {
+      "q": "What is the Certificate Program at NMIMS Online?",
+      "a": "The NMIMS Online Certificate Program in Business Management is a 6-month program at ₹55,000, covering Business Management Fundamentals, Marketing and Sales, and Finance and Accounting Basics. It is ideal for recent graduates, career switchers, and working professionals wanting a quick upskilling credential. No entrance exam required — open to all 10+2 pass candidates."
+    },
+    {
+      "q": "What is the learning platform used by NMIMS Online?",
+      "a": "NMIMS Online uses its proprietary LMS (Learning Management System) accessible on both mobile and desktop. The platform provides live weekend lectures, recorded e-tutorials, e-books, interactive case studies, 24/7 dedicated support, and virtual networking features. All sessions are recorded for replay at the student's convenience."
+    },
+    {
+      "q": "How does NMIMS Online compare to offline NMIMS MBA in terms of cost?",
+      "a": "The offline NMIMS MBA costs ₹25,00,000–₹30,00,000 per year (total ₹50–₹60 lakhs for 2 years), requires NMAT by GMAC entrance exam, and is campus-based in Mumbai. The online NMIMS MBA costs ₹1,96,000 total (saving ₹48–₹58 lakhs), requires no entrance exam, and can be studied from anywhere in India without relocation."
+    }
+  ],
+  "contact": {
+    "website": "https://online.nmims.edu/",
+    "phone_toll_free": "1800-212-2790",
+    "phone_admissions": "+91-22-4235-5555",
+    "phone_student_support": "+91-22-4235-5566",
+    "email": "cdoe@nmims.edu"
+  }
+}

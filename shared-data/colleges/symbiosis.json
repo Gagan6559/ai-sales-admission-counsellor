@@ -1,0 +1,516 @@
+{
+  "college": "Symbiosis Centre for Distance Learning (SCDL)",
+  "short_name": "SCDL",
+  "brand": "SCDL",
+  "mode_focus": "online",
+  "established": 2001,
+  "type": "Largest autonomous distance learning education institute in India — AICTE-approved",
+  "accreditation": ["UGC", "AICTE Approved"],
+  "description": "Founded in 2001, Symbiosis Centre for Distance Learning has grown into one of India's leading distance learning institutes, celebrating its Silver Jubilee in 2025. SCDL offers industry-focused Post Graduate Diploma, Diploma, and Certificate programs across management, IT, finance, law, and entrepreneurship. The institute collaborates with leading organisations such as IBM, Infosys, and Wipro to deliver corporate learning programmes. Its curriculum is designed by experienced academicians, ensuring quality education comparable to full-time management institutes. With strong academic support and a network of over 350 adjunct faculty members, SCDL provides a comprehensive and flexible learning experience.",
+
+  "online_courses": {
+    "masters": [
+      {
+        "name": "PGDM in Management",
+        "duration": "2 years (4 semesters)",
+        "fee_total": "₹76,000",
+        "fee_per_sem": "₹19,000 per semester",
+        "specialisations": [
+          "Business Administration",
+          "Executive PGDM",
+          "Project Management",
+          "Human Resource Management",
+          "Retail Management",
+          "Supply Chain Management",
+          "Customer Relationship Management",
+          "Export Import Management",
+          "Energy Management",
+          "International Business"
+        ],
+        "specialisation_wise_fees": {
+          "Business Administration":        { "fee_total": "₹76,000", "fee_per_sem": "₹19,000 per semester", "duration": "2 years (4 semesters)" },
+          "Executive PGDM":                 { "fee_total": "₹90,000", "fee_per_sem": "₹45,000 per semester", "duration": "15 months (2 semesters)" },
+          "Project Management":             { "fee_total": "₹76,000", "fee_per_sem": "₹19,000 per semester", "duration": "2 years (4 semesters)" },
+          "Human Resource Management":      { "fee_total": "₹76,000", "fee_per_sem": "₹19,000 per semester", "duration": "2 years (4 semesters)" },
+          "Retail Management":              { "fee_total": "₹76,000", "fee_per_sem": "₹19,000 per semester", "duration": "2 years (4 semesters)" },
+          "Supply Chain Management":        { "fee_total": "₹76,000", "fee_per_sem": "₹19,000 per semester", "duration": "2 years (4 semesters)" },
+          "Customer Relationship Management": { "fee_total": "₹76,000", "fee_per_sem": "₹19,000 per semester", "duration": "2 years (4 semesters)" },
+          "Export Import Management":       { "fee_total": "₹76,000", "fee_per_sem": "₹19,000 per semester", "duration": "2 years (4 semesters)" },
+          "Energy Management":              { "fee_total": "₹76,000", "fee_per_sem": "₹19,000 per semester", "duration": "2 years (4 semesters)" },
+          "International Business":         { "fee_total": "₹76,000", "fee_per_sem": "₹19,000 per semester", "duration": "2 years (4 semesters)" }
+        },
+        "eligibility": "Applicants must hold a graduate degree in any discipline from a recognised university. Final-year graduation students or candidates awaiting results may also apply provisionally. International and SAARC graduates are eligible, subject to submission of an AIU equivalence certificate for foreign qualifications.",
+        "entrance_exam": "None — Direct admission based on graduation marks",
+        "emi_available": true,
+        "ideal_for": ["Working professionals", "Freshers with a management ambition", "Supervisors and team leads seeking formal qualifications"],
+        "highlights": [
+          "Flexible 2-Year Online Learning Format",
+          "High Industry Acceptance & Career Impact",
+          "Recognized as one of the top diploma courses in business administration"
+        ],
+        "careers": [
+          "Financial Analyst", "HR Manager", "Investment Banker", "Budget Analyst",
+          "Project Manager", "Project Analyst", "Strategic Planner", "Materials Analyst"
+        ]
+      },
+      {
+        "name": "PGDM in Information Technology",
+        "duration": "2 years (4 semesters)",
+        "fee_total": "₹76,000",
+        "fee_per_sem": "₹19,000 per semester",
+        "specialisations": ["Data Science", "Information Technology"],
+        "specialisation_wise_fees": {
+          "Data Science":         { "fee_total": "₹76,000", "fee_per_sem": "₹19,000 per semester", "duration": "2 years (4 semesters)" },
+          "Information Technology": { "fee_total": "₹76,000", "fee_per_sem": "₹19,000 per semester", "duration": "2 years (4 semesters)" }
+        },
+        "eligibility": "Applicants must hold a graduate degree in any discipline from a recognised university. Final-year graduation students or candidates awaiting results may also apply provisionally. International and SAARC graduates are eligible, subject to submission of an AIU equivalence certificate for foreign qualifications.",
+        "entrance_exam": "None — Direct admission based on graduation marks",
+        "emi_available": true,
+        "ideal_for": ["IT professionals", "Software developers wanting management skills", "Freshers in tech"],
+        "careers": [
+          "Data Scientist", "Machine Learning Engineer", "Machine Learning Scientist",
+          "Application Architect", "Enterprise Architect", "Data Architect", "Infrastructure Architect"
+        ]
+      },
+      {
+        "name": "PGDM in Finance",
+        "duration": "2 years (4 semesters)",
+        "fee_total": "₹76,000",
+        "fee_per_sem": "₹19,000 per semester",
+        "specialisations": ["Banking and Financial Services", "Insurance Business Management"],
+        "specialisation_wise_fees": {
+          "Banking and Financial Services":  { "fee_total": "₹76,000", "fee_per_sem": "₹19,000 per semester", "duration": "2 years (4 semesters)" },
+          "Insurance Business Management":   { "fee_total": "₹76,000", "fee_per_sem": "₹19,000 per semester", "duration": "2 years (4 semesters)" }
+        },
+        "eligibility": "Applicants must hold a graduate degree in any discipline from a recognised university. Final-year graduation students or candidates awaiting results may also apply provisionally. International and SAARC graduates are eligible, subject to submission of an AIU equivalence certificate for foreign qualifications.",
+        "entrance_exam": "None — Direct admission based on graduation marks",
+        "emi_available": true,
+        "ideal_for": ["Banking professionals", "Finance executives", "Insurance professionals seeking career growth"],
+        "careers": [
+          "Banking Officer", "Bank Manager", "Financial Analyst", "Financial Planner",
+          "Portfolio Manager", "Treasurer", "Insurance Agent/Advisor", "Insurance Underwriter",
+          "Claims Adjuster/Claims Manager", "Risk Analyst/Risk Manager"
+        ]
+      },
+      {
+        "name": "PGDM in Design & Media",
+        "duration": "1 year (2 semesters)",
+        "fee_total": "₹52,000",
+        "fee_per_sem": "₹26,000 per semester",
+        "specialisations": ["Instructional Design", "Journalism & Mass Communication"],
+        "specialisation_wise_fees": {
+          "Instructional Design":           { "fee_total": "₹52,000", "fee_per_sem": "₹26,000 per semester", "duration": "1 year (2 semesters)" },
+          "Journalism & Mass Communication": { "fee_total": "₹52,000", "fee_per_sem": "₹26,000 per semester", "duration": "1 year (2 semesters)" }
+        },
+        "eligibility": "Applicants must hold a graduate degree in any discipline from a recognised university. Final-year graduation students or candidates awaiting results may also apply provisionally. International and SAARC graduates are eligible, subject to submission of an AIU equivalence certificate for foreign qualifications.",
+        "entrance_exam": "None — Direct admission based on graduation marks",
+        "emi_available": true,
+        "ideal_for": ["Media professionals", "Content creators", "Educators and trainers"],
+        "careers": [
+          "Instructional Designer", "E-Learning Developer", "Curriculum Developer",
+          "Educational Content Developer", "Learning Experience Designer", "Multimedia Learning Specialist",
+          "Training Specialist", "Instructional Technologist", "Online Course Developer",
+          "Journalist", "Reporter", "News Anchor", "Editor", "Multimedia Journalist", "Copywriter"
+        ]
+      },
+      {
+        "name": "PGDM in Edu, Humanities & Social Science",
+        "duration": "1 year (2 semesters) — 2 years for Educational Administration",
+        "fee_total": "₹52,000 (₹76,000 for Educational Administration)",
+        "fee_per_sem": "₹26,000 per semester (₹19,000 for Educational Administration)",
+        "specialisations": [
+          "Guidance & Counselling",
+          "Pre-Primary Teachers Training",
+          "Educational Administration",
+          "School Counselling"
+        ],
+        "specialisation_wise_fees": {
+          "Guidance & Counselling":      { "fee_total": "₹52,000", "fee_per_sem": "₹26,000 per semester", "duration": "1 year (2 semesters)" },
+          "Pre-Primary Teachers Training": { "fee_total": "₹52,000", "fee_per_sem": "₹26,000 per semester", "duration": "1 year (2 semesters)" },
+          "School Counselling":          { "fee_total": "₹52,000", "fee_per_sem": "₹26,000 per semester", "duration": "1 year (2 semesters)" },
+          "Educational Administration":  { "fee_total": "₹76,000", "fee_per_sem": "₹19,000 per semester", "duration": "2 years (4 semesters)" }
+        },
+        "eligibility": "Applicants must hold a graduate degree in any discipline from a recognised university. Final-year graduation students or candidates awaiting results may also apply provisionally. International and SAARC graduates are eligible, subject to submission of an AIU equivalence certificate for foreign qualifications.",
+        "entrance_exam": "None — Direct admission based on graduation marks",
+        "emi_available": true,
+        "ideal_for": ["Teachers and educators", "School administrators", "Counsellors and social workers"],
+        "careers": [
+          "Pre-Primary School Teacher", "Early Childhood Educator", "Nursery Teacher",
+          "Childcare Provider", "Playgroup Coordinator", "Curriculum Developer for Pre-Primary Education",
+          "Educational Administrator", "School Principal", "Education Officer", "Curriculum Developer",
+          "Education Consultant", "Education Policy Analyst", "Academic Coordinator",
+          "Education Researcher", "Education Project Manager"
+        ]
+      },
+      {
+        "name": "PGDM in Law",
+        "duration": "2 years (4 semesters)",
+        "fee_total": "₹76,000",
+        "fee_per_sem": "₹19,000 per semester",
+        "specialisations": [
+          "Business and Corporate Laws",
+          "Personnel and Human Resource Management",
+          "Labour Laws & Labour Management"
+        ],
+        "specialisation_wise_fees": {
+          "Business and Corporate Laws":              { "fee_total": "₹76,000", "fee_per_sem": "₹19,000 per semester", "duration": "2 years (4 semesters)" },
+          "Personnel and Human Resource Management":  { "fee_total": "₹76,000", "fee_per_sem": "₹19,000 per semester", "duration": "2 years (4 semesters)" },
+          "Labour Laws & Labour Management":          { "fee_total": "₹76,000", "fee_per_sem": "₹19,000 per semester", "duration": "2 years (4 semesters)" }
+        },
+        "eligibility": "Applicants must hold a graduate degree in any discipline from a recognised university. Final-year graduation students or candidates awaiting results may also apply provisionally. International and SAARC graduates are eligible, subject to submission of an AIU equivalence certificate for foreign qualifications.",
+        "entrance_exam": "None — Direct admission based on graduation marks",
+        "emi_available": true,
+        "ideal_for": ["HR professionals", "Compliance officers", "Legal assistants", "Corporate employees"],
+        "careers": [
+          "Legal Advisor", "Compliance Officer", "Legal Consultant", "Legal Analyst",
+          "Company Secretary", "Contract Specialist", "Risk Management Specialist", "In-house Counsel",
+          "Regulatory Affairs Manager", "Human Resources Manager", "Recruitment Specialist/Recruiter",
+          "Training and Development Specialist", "Compensation and Benefits Manager",
+          "Employee Relations Specialist", "HR Consultant", "Labour Relations Specialist",
+          "Organisational Development Specialist", "Diversity and Inclusion Specialist"
+        ]
+      },
+      {
+        "name": "Post Graduate Diploma Program (PGDP) — 2 Years",
+        "duration": "2 years (4 semesters) — 15 months for Executive PGDM",
+        "fee_total": "₹76,000 (₹90,000 for Executive PGDM)",
+        "fee_per_sem": "₹19,000 per semester",
+        "specialisations": [
+          "Post Graduate Diploma in Business Administration",
+          "Executive Post Graduate Diploma in Management",
+          "Post Graduate Diploma in Data Science",
+          "Post Graduate Diploma in Banking and Financial Services",
+          "Post Graduate Diploma in Project Management",
+          "Post Graduate Diploma in Personnel and Human Resource Management (LL)",
+          "Post Graduate Diploma in Educational Administration",
+          "Post Graduate Diploma in Business and Corporate Laws",
+          "Post Graduate Diploma in Information Technology",
+          "Post Graduate Diploma in Human Resource Management",
+          "Post Graduate Diploma in Retail Management",
+          "Post Graduate Diploma in Technical Writing in Business Management",
+          "Post Graduate Diploma in Supply Chain Management",
+          "Post Graduate Diploma in Customer Relationship Management",
+          "Post Graduate Diploma in Export and Import Management",
+          "Post Graduate Diploma in Energy Management",
+          "Post Graduate Diploma in International Business",
+          "Post Graduate Diploma in Insurance Business Management"
+        ],
+        "specialisation_wise_fees": {
+          "Post Graduate Diploma in Business Administration":                           { "fee_total": "₹76,000", "fee_per_sem": "₹19,000 per semester", "duration": "2 years (4 semesters)" },
+          "Executive Post Graduate Diploma in Management":                              { "fee_total": "₹90,000", "fee_per_sem": "₹45,000 per semester", "duration": "15 months (2 semesters)" },
+          "Post Graduate Diploma in Data Science":                                      { "fee_total": "₹76,000", "fee_per_sem": "₹19,000 per semester", "duration": "2 years (4 semesters)" },
+          "Post Graduate Diploma in Banking and Financial Services":                    { "fee_total": "₹76,000", "fee_per_sem": "₹19,000 per semester", "duration": "2 years (4 semesters)" },
+          "Post Graduate Diploma in Project Management":                                { "fee_total": "₹76,000", "fee_per_sem": "₹19,000 per semester", "duration": "2 years (4 semesters)" },
+          "Post Graduate Diploma in Personnel and Human Resource Management (LL)":      { "fee_total": "₹76,000", "fee_per_sem": "₹19,000 per semester", "duration": "2 years (4 semesters)" },
+          "Post Graduate Diploma in Educational Administration":                        { "fee_total": "₹76,000", "fee_per_sem": "₹19,000 per semester", "duration": "2 years (4 semesters)" },
+          "Post Graduate Diploma in Business and Corporate Laws":                       { "fee_total": "₹76,000", "fee_per_sem": "₹19,000 per semester", "duration": "2 years (4 semesters)" },
+          "Post Graduate Diploma in Information Technology":                            { "fee_total": "₹76,000", "fee_per_sem": "₹19,000 per semester", "duration": "2 years (4 semesters)" },
+          "Post Graduate Diploma in Human Resource Management":                         { "fee_total": "₹76,000", "fee_per_sem": "₹19,000 per semester", "duration": "2 years (4 semesters)" },
+          "Post Graduate Diploma in Retail Management":                                 { "fee_total": "₹76,000", "fee_per_sem": "₹19,000 per semester", "duration": "2 years (4 semesters)" },
+          "Post Graduate Diploma in Technical Writing in Business Management":          { "fee_total": "₹76,000", "fee_per_sem": "₹19,000 per semester", "duration": "2 years (4 semesters)" },
+          "Post Graduate Diploma in Supply Chain Management":                           { "fee_total": "₹76,000", "fee_per_sem": "₹19,000 per semester", "duration": "2 years (4 semesters)" },
+          "Post Graduate Diploma in Customer Relationship Management":                  { "fee_total": "₹76,000", "fee_per_sem": "₹19,000 per semester", "duration": "2 years (4 semesters)" },
+          "Post Graduate Diploma in Export and Import Management":                      { "fee_total": "₹76,000", "fee_per_sem": "₹19,000 per semester", "duration": "2 years (4 semesters)" },
+          "Post Graduate Diploma in Energy Management":                                 { "fee_total": "₹76,000", "fee_per_sem": "₹19,000 per semester", "duration": "2 years (4 semesters)" },
+          "Post Graduate Diploma in International Business":                            { "fee_total": "₹76,000", "fee_per_sem": "₹19,000 per semester", "duration": "2 years (4 semesters)" },
+          "Post Graduate Diploma in Insurance Business Management":                     { "fee_total": "₹76,000", "fee_per_sem": "₹19,000 per semester", "duration": "2 years (4 semesters)" }
+        },
+        "eligibility": "Candidates must be graduates in any discipline from a recognized university. Students in the final year of graduation or awaiting final results may apply on a provisional basis. International and SAARC applicants are also eligible with an AIU equivalence certificate for foreign degrees.",
+        "entrance_exam": "None",
+        "emi_available": true,
+        "ideal_for": ["Working professionals seeking specialisation", "Freshers wanting domain-specific diplomas"],
+        "careers": [
+          "Financial Analyst", "Investment Banker", "Portfolio Manager", "Risk Analyst",
+          "Financial Consultant", "Cost Accountant", "Budget Analyst", "Financial Controller",
+          "Management Accountant", "Costing Manager", "Brand Manager", "Digital Marketing Specialist",
+          "Market Research Analyst", "CRM Analyst", "Relationship Manager", "Customer Experience Manager",
+          "Retention Specialist", "Operations Manager", "Supply Chain Manager", "Logistics Coordinator",
+          "Quality Assurance Manager", "HR Manager", "Talent Acquisition Specialist",
+          "Training and Development Manager", "Data Scientist", "Machine Learning Engineer",
+          "Application Architect", "Enterprise Architect", "Data Architect", "Infrastructure Architect",
+          "Banking Officer", "Bank Manager", "Financial Agents", "Financial Manager", "Accountant",
+          "Project Manager", "Program Manager", "Project Coordinator", "Agile Coach", "Scrum Master",
+          "Project Management Officer (PMO)", "Human Resources Manager", "Recruitment Specialist/Recruiter",
+          "Compensation and Benefits Manager", "Employee Relations Specialist", "HR Consultant",
+          "Educational Administrator", "School Principal", "Education Officer", "Curriculum Developer",
+          "Education Consultant", "Education Policy Analyst", "Legal Advisor", "Compliance Officer",
+          "Legal Consultant", "Legal Analyst", "Company Secretary", "Contract Specialist",
+          "Risk Management Specialist", "In-house Counsel", "Regulatory Affairs Manager",
+          "Software Developer", "Software Engineer", "Business Analyst", "Project Manager (IT)",
+          "Database Administrator", "Systems Analyst", "Quality Assurance Engineer",
+          "Cloud Solutions Architect", "Cybersecurity Analyst", "Technical Writer",
+          "Documentation Specialist", "Content Developer", "Instructional Designer",
+          "User Experience (UX) Writer", "Information Developer", "Commodity Manager",
+          "Inventory Manager", "Materials Analyst", "Materials Manager", "Procurement Manager",
+          "CRM Specialist", "Client Relationship Manager", "Customer Success Manager",
+          "Customer Service Rep.", "CRM Executive", "Exporter/Importer",
+          "International Logistics Provider", "Entrepreneur", "Risk Manager",
+          "Energy Analyst", "Renewable Energy Engineer", "Sustainability Consultant", "Energy Auditor",
+          "Environmental Compliance Specialist", "Energy Efficiency Specialist",
+          "International Marketing Manager", "Business Development Manager",
+          "International Financial Analyst", "International Product Manager",
+          "Logistics Manager", "Insurance Agent/Advisor", "Insurance Underwriter",
+          "Claims Adjuster/Claims Manager", "Insurance Sales Manager",
+          "Insurance Product Manager", "Insurance Compliance Officer/Regulatory"
+        ]
+      },
+      {
+        "name": "Post Graduate Diploma Program (PGP) — 1 Year",
+        "duration": "1 year (2 semesters)",
+        "fee_total": "₹52,000",
+        "fee_per_sem": "₹26,000 per semester",
+        "specialisations": [
+          "Post Graduate Diploma in Guidance and Counselling",
+          "Post Graduate Diploma in Instructional Design",
+          "Post Graduate Diploma in Pre-primary Teachers Training",
+          "Post Graduate Diploma in Journalism and Mass Communication",
+          "Post Graduate Diploma in School Counselling"
+        ],
+        "specialisation_wise_fees": {
+          "Post Graduate Diploma in Guidance and Counselling":       { "fee_total": "₹52,000", "fee_per_sem": "₹26,000 per semester", "duration": "1 year (2 semesters)" },
+          "Post Graduate Diploma in Instructional Design":           { "fee_total": "₹52,000", "fee_per_sem": "₹26,000 per semester", "duration": "1 year (2 semesters)" },
+          "Post Graduate Diploma in Pre-primary Teachers Training":  { "fee_total": "₹52,000", "fee_per_sem": "₹26,000 per semester", "duration": "1 year (2 semesters)" },
+          "Post Graduate Diploma in Journalism and Mass Communication": { "fee_total": "₹52,000", "fee_per_sem": "₹26,000 per semester", "duration": "1 year (2 semesters)" },
+          "Post Graduate Diploma in School Counselling":             { "fee_total": "₹52,000", "fee_per_sem": "₹26,000 per semester", "duration": "1 year (2 semesters)" }
+        },
+        "eligibility": "Candidates must be graduates in any discipline from a recognized university. Students in the final year of graduation or awaiting final results may apply on a provisional basis. International and SAARC applicants are also eligible with an AIU equivalence certificate for foreign degrees.",
+        "entrance_exam": "None",
+        "emi_available": true,
+        "ideal_for": ["Teachers", "Counsellors", "Media professionals", "Educators"],
+        "careers": [
+          "Academic Developer", "Career Counsellor", "Instructional Designer", "E-Learning Developer",
+          "Curriculum Developer", "Educational Content Developer", "Learning Experience Designer",
+          "Multimedia Learning Specialist", "Pre-Primary School Teacher", "Early Childhood Educator",
+          "Nursery Teacher", "Childcare Provider", "Playgroup Coordinator",
+          "Curriculum Developer for Pre-Primary Education", "Journalist", "Reporter",
+          "News Anchor", "Editor", "Multimedia Journalist", "Copywriter",
+          "Psychosocial Counsellor", "Counselling Psychologist", "Mental Health Counsellor",
+          "Family Counsellor", "Group Counsellor", "School Counsellor"
+        ]
+      },
+      {
+        "name": "Post Graduate Certificate Program",
+        "duration": "1 year (2 semesters)",
+        "fee_total": "₹31,000 – ₹90,000 (varies by specialisation)",
+        "fee_per_sem": "Varies by specialisation",
+        "specialisations": [
+          "Post Graduate Certificate in Design Thinking",
+          "Post Graduate Certificate in FinTech",
+          "Post Graduate Certificate in Business Analytics",
+          "Post Graduate Certificate in Finance (Management Accounting)",
+          "Post Graduate Certificate in Finance (Taxation Laws)",
+          "Post Graduate Certificate in Cyber Security",
+          "Post Graduate Certificate in Management (Cyber Laws)",
+          "Post Graduate Certificate in Management (Digital Marketing)",
+          "Post Graduate Certificate in Healthcare Management",
+          "Post Graduate Certificate in Management (Entrepreneurship Development)",
+          "Post Graduate Certificate in Management (Event Management)"
+        ],
+        "specialisation_wise_fees": {
+          "Post Graduate Certificate in Design Thinking":                        { "fee_total": "₹76,000", "duration": "1 year (2 semesters)" },
+          "Post Graduate Certificate in FinTech":                                { "fee_total": "₹90,000", "duration": "1 year (2 semesters)" },
+          "Post Graduate Certificate in Business Analytics":                     { "fee_total": "₹76,000", "duration": "1 year (2 semesters)" },
+          "Post Graduate Certificate in Finance (Management Accounting)":        { "fee_total": "₹31,000", "duration": "1 year (2 semesters)" },
+          "Post Graduate Certificate in Finance (Taxation Laws)":                { "fee_total": "₹31,000", "duration": "1 year (2 semesters)" },
+          "Post Graduate Certificate in Cyber Security":                         { "fee_total": "₹31,000", "duration": "1 year (2 semesters)" },
+          "Post Graduate Certificate in Management (Cyber Laws)":                { "fee_total": "₹31,000", "duration": "1 year (2 semesters)" },
+          "Post Graduate Certificate in Management (Digital Marketing)":         { "fee_total": "₹31,000", "duration": "1 year (2 semesters)" },
+          "Post Graduate Certificate in Healthcare Management":                  { "fee_total": "₹76,000", "duration": "1 year (2 semesters)" },
+          "Post Graduate Certificate in Management (Entrepreneurship Development)": { "fee_total": "₹31,000", "duration": "1 year (2 semesters)" },
+          "Post Graduate Certificate in Management (Event Management)":          { "fee_total": "₹31,000", "duration": "1 year (2 semesters)" }
+        },
+        "eligibility": "Graduates from any discipline of a recognised university are eligible to apply. Final-year undergraduate students and candidates awaiting their final results may apply on a provisional basis. International and SAARC applicants holding foreign degrees are eligible, subject to submission of an AIU equivalence certificate.",
+        "entrance_exam": "None",
+        "emi_available": true,
+        "ideal_for": ["Professionals wanting specialised upskilling", "Career switchers", "Domain experts seeking certification"],
+        "careers": [
+          "Design Thinking Facilitator", "Innovation Manager", "Product Manager", "Service Designer",
+          "Design Researcher", "Design Strategist", "Financial Analyst", "WealthTech Advisor",
+          "Robo-Advisor", "Money Transfers System Developer", "Crowdfunding Expert",
+          "Billing System Developer", "Market Research Analyst", "Technical Team Lead",
+          "Data Business Analyst", "Predictive Modeller", "Management Accountant", "Cost Accountant",
+          "Budget Analyst", "Financial Controller", "Costing Specialist", "Tax Consultant",
+          "Tax Advisor", "Tax Analyst", "Tax Accountant", "Tax Manager", "Tax Compliance Officer",
+          "Cybersecurity Analyst", "Information Security Officer", "Compliance Officer",
+          "Cyber Law Consultant", "Digital Forensics Analyst", "Privacy Officer",
+          "Digital Marketing Specialist", "Social Media Manager", "SEO Specialist",
+          "Content Marketing Manager", "Email Marketing Specialist", "Digital Advertising Manager",
+          "Healthcare Administrator", "Healthcare Consultant", "Healthcare Operations Manager",
+          "Healthcare Quality & Improvement Manager", "Entrepreneur", "Social Entrepreneur",
+          "Corporate Entrepreneur", "Start-up Ecosystem Builder", "Business Development Manager",
+          "Conference Planner", "Event Manager", "Event Supervisor",
+          "Social Media Event Planner", "Special Event Planner"
+        ]
+      }
+    ],
+    "bachelors": [
+      {
+        "name": "Diploma Programs",
+        "duration": "1 year (2 semesters)",
+        "fee_total": "₹28,000 – ₹76,000 (varies by specialisation)",
+        "fee_per_sem": "Varies by specialisation",
+        "specialisations": [
+          "Diploma in Operations Management with Lean Six Sigma",
+          "Diploma in Creative Writing in English",
+          "Diploma in Labour Laws & Labour Management",
+          "Diploma in English Language Teaching",
+          "Post Graduate Program in Strategic Management",
+          "Post Graduate Program in Agribusiness Management"
+        ],
+        "specialisation_wise_fees": {
+          "Diploma in Operations Management with Lean Six Sigma": { "fee_total": "₹50,000", "duration": "1 year (2 semesters)" },
+          "Diploma in Creative Writing in English":               { "fee_total": "₹52,000", "duration": "1 year (2 semesters)" },
+          "Diploma in Labour Laws & Labour Management":           { "fee_total": "₹30,000", "duration": "1 year (2 semesters)" },
+          "Diploma in English Language Teaching":                 { "fee_total": "₹28,000", "duration": "1 year (2 semesters)" },
+          "Post Graduate Program in Strategic Management":        { "fee_total": "₹52,000", "duration": "1 year (2 semesters)" },
+          "Post Graduate Program in Agribusiness Management":     { "fee_total": "₹76,000", "duration": "1 year (2 semesters)" }
+        },
+        "eligibility": "10+2 from a recognised board, ITI, Diploma, or Graduation. Working professionals looking to enhance their skills in quality management and process improvement are also encouraged to apply.",
+        "entrance_exam": "None",
+        "emi_available": true,
+        "ideal_for": ["12th pass candidates", "ITI/Diploma holders", "Working professionals seeking skill upgrades"],
+        "careers": [
+          "Operations Executive/Manager", "Process Improvement Analyst", "Lean Six Sigma Consultant",
+          "Quality Control/Quality Assurance Officer", "Production Planning",
+          "Journalist", "Public Relations Specialist", "Advertising Copywriter",
+          "Corporate Communications Manager", "Content Writer", "Editor", "Social Media Manager",
+          "Compliance Managers", "HR Legal Advisors", "Policy Consultants", "IR Specialists",
+          "English Language Teacher", "ESL Instructor", "Academic Coordinator", "Language Coach",
+          "Business Development Coordinator", "Consumer Insight Analyst",
+          "Marketing Consultant", "Product Strategist", "Project Analyst", "Research Investigator",
+          "Agri Products Exporter", "Agri Products Retailer", "Agri-Finance Specialist",
+          "Agribusiness Consultant", "Agribusiness Development Officer", "Agribusiness Entrepreneur"
+        ]
+      },
+      {
+        "name": "Certificate Courses (up to 6 months)",
+        "duration": "3 to 6 months (varies by course)",
+        "fee_total": "₹10,000 – ₹30,000 (varies by course)",
+        "fee_per_sem": "N/A — single-payment courses",
+        "specialisations": [
+          "Certificate Course in Intellectual Property Rights",
+          "Single Courses - Upskill Smarter",
+          "Certificate in Instructional Design & Course Development",
+          "Certificate in Agentic AI and Software Solutions",
+          "Certificate Course in CSR for Practitioners",
+          "Certificate in Generative AI and Automation",
+          "Certificate Course in ESG Management and Reporting",
+          "Certificate in Guidance and Counselling",
+          "Certificate in Creative Writing and Corporate Communication",
+          "Certificate in School Counselling and Student Wellbeing",
+          "Certificate in Educational Leadership & Administration",
+          "Certificate in Design Thinking and Innovation for Professionals",
+          "Certificate in Journalism & Media Communication",
+          "Certificate in Early Childhood Education and Care",
+          "Certificate in Lean Six Sigma Green Belt with AI",
+          "Certificate in Lean Six Sigma Black Belt with AI",
+          "Certificate in QMS and ISO"
+        ],
+        "specialisation_wise_fees": {
+          "Certificate Course in Intellectual Property Rights":            { "fee_total": "₹20,000", "duration": "6 months" },
+          "Single Courses - Upskill Smarter":                             { "fee_total": "₹10,000", "duration": "3 months" },
+          "Certificate in Instructional Design & Course Development":     { "fee_total": "₹30,000", "duration": "6 months" },
+          "Certificate in Agentic AI and Software Solutions":             { "fee_total": "₹30,000", "duration": "3 months" },
+          "Certificate Course in CSR for Practitioners":                  { "fee_total": "₹20,000", "duration": "6 months" },
+          "Certificate in Generative AI and Automation":                  { "fee_total": "₹15,000", "duration": "6 months" },
+          "Certificate Course in ESG Management and Reporting":           { "fee_total": "₹30,000", "duration": "6 months" },
+          "Certificate in Guidance and Counselling":                      { "fee_total": "₹30,000", "duration": "3 months" },
+          "Certificate in Creative Writing and Corporate Communication":  { "fee_total": "₹20,000", "duration": "6 months" },
+          "Certificate in School Counselling and Student Wellbeing":      { "fee_total": "₹30,000", "duration": "6 months" },
+          "Certificate in Educational Leadership & Administration":       { "fee_total": "₹30,000", "duration": "6 months" },
+          "Certificate in Design Thinking and Innovation for Professionals": { "fee_total": "₹30,000", "duration": "6 months" },
+          "Certificate in Journalism & Media Communication":              { "fee_total": "₹30,000", "duration": "6 months" },
+          "Certificate in Early Childhood Education and Care":            { "fee_total": "₹20,000", "duration": "6 months" },
+          "Certificate in Lean Six Sigma Green Belt with AI":             { "fee_total": "₹15,000", "duration": "3 months" },
+          "Certificate in Lean Six Sigma Black Belt with AI":             { "fee_total": "₹15,000", "duration": "3 months" },
+          "Certificate in QMS and ISO":                                   { "fee_total": "₹15,000", "duration": "3 months" }
+        },
+        "eligibility": "Candidates must hold a bachelor's degree in any discipline from a recognized university. Students awaiting their final examination results may apply on a provisional basis. Graduates from international universities, including those in SAARC countries, are eligible to apply, provided they submit an equivalence certificate issued by the Association of Indian Universities (AIU) for their foreign degree.",
+        "entrance_exam": "None",
+        "emi_available": true,
+        "ideal_for": ["Freshers wanting quick skill certification", "Working professionals upskilling in tech or analytics"],
+        "careers": [
+          "Intellectual Property Analyst", "Trademark Agent", "Intellectual Property Consultant",
+          "Intellectual Property Manager", "Intellectual Property Attorney",
+          "eLearning Professionals", "Instructional Designers", "Course Developers",
+          "AI Workflow Engineer", "Data Pipeline Architect", "AI Software Developer",
+          "AI Product Engineer", "Agentic AI Developer", "CSR Manager", "Sustainability Consultant",
+          "Ethical Sourcing & Compliance Manager", "Public Affairs & Corporate Communications Manager",
+          "Social Impact Consultant", "Policy Analyst", "AI Expert", "Prompt Engineer",
+          "Model Validator", "Low-Code Developer", "ESG Analyst", "ESG Reporting Specialist",
+          "ESG Research Associate", "ESG Compliance Officer", "ESG Strategy Consultant",
+          "Associate Counsellor", "NGO Counselling Assistant", "Corporate Wellbeing Coordinator",
+          "School Wellbeing Coordinators", "Freelance School Counsellor",
+          "Academic Coordinator or Administrator", "Department Head or Institutional Leader",
+          "Entrepreneurs and start-up founders", "Educators and Trainers",
+          "Journalists", "News Reporter", "Preschool/Nursery Teacher", "Day-care or Childcare Educator",
+          "Process Improvement Executive", "Quality Analyst", "Operations Support Executive",
+          "Continuous Improvement Team Member", "Junior Six Sigma Project Associate",
+          "Lean Six Sigma Black Belt Professional", "Continuous Improvement Manager",
+          "Process Excellence Lead", "Quality Head/Operations Excellence Manager",
+          "Business Process Consultant", "Quality Executive/Quality Officer",
+          "Internal Auditor (QMS/ISO)", "Compliance Executive",
+          "Documentation and Process Control Officer", "Quality Assurance Coordinator"
+        ]
+      }
+    ]
+  },
+
+  "placement_support": {
+    "online_placement": "Resume Writing, How to Crack Job Opportunities, Communication Skills for Better Placement Opportunities, Mentorship",
+    "avg_salary_after_online_mba": "₹4.5 – ₹12 LPA (varies by prior experience and specialisation)",
+    "top_recruiters": [
+      "IBM", "Cognizant", "Infosys", "Wipro", "Ranbaxy", "Collabra",
+      "Aditya Birla", "Bharti Retail Pvt. Ltd.", "Walmart", "Vodafone", "Cipla"
+    ]
+  },
+
+  "recognition_validity": {
+    "ugc_deb_approved": true,
+    "aicte_approved": true,
+    "naac_grade": "A++",
+    "valid_for_government_jobs": true,
+    "valid_for_upsc_civil_services": true,
+    "valid_for_psu_jobs": true,
+    "wes_recognised_canada_usa": false,
+    "equivalent_to_regular_degree": true
+  },
+
+  "learning_experience": {
+    "platform": "SCDL Online LMS (Learning Management System) — accessible on mobile and desktop",
+    "class_schedule": "Live sessions on weekends (Saturday & Sunday, 2-3 hours per day) + all lectures recorded",
+    "study_material": "Printed textbooks, e-Learning books, and recorded video sessions",
+    "interaction": "Discussion forums, clear doubts instantly via scheduled faculty chat sessions and online query-solving",
+    "exams": "Online proctored exams from home — no need to travel to exam centre",
+    "exam_centres": "SCDL exams are generally conducted in an online, proctored format, enabling students to appear for examinations from their own PC or laptop without needing to visit an exam centre"
+  },
+
+  "admission_process_online": [
+    "Step 1: Purchase an Application Form",
+    "Step 2: Registration",
+    "Step 3: Fee Payment"
+  ],
+
+  "emi_and_loan": {
+    "emi_available": true,
+    "monthly_range": "Affordable installments available",
+    "loan_partners": ["Eduvanz", "Propelld"]
+  },
+
+  "target_profiles": [
+    "Working professionals at any level wanting AICTE-approved management diploma",
+    "Sales or marketing executives wanting formal qualification",
+    "Bank employees and insurance professionals seeking career advancement",
+    "Small business owners wanting structured management knowledge",
+    "Government employees wanting private sector-recognised qualification",
+    "Freshers wanting an affordable, flexible post-graduate diploma"
+  ],
+
+  "cities_served": "Pan India — students from all states and cities, including metro, Tier 2 and Tier 3 cities, enroll. No relocation required.",
+
+  "contact": {
+    "phone": "918792740467",
+    "website": "https://www.scdl.net/",
+    "email": "newadmissions@scdl.net"
+  }
+}

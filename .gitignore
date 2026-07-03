@@ -1,0 +1,34 @@
+# Node
+node-server/node_modules/
+react-ui/node_modules/
+node-server/npm-debug.log*
+react-ui/dist/
+react-ui/.vite/
+
+# Python
+python-ai-service/__pycache__/
+python-ai-service/**/__pycache__/
+python-ai-service/venv/
+python-ai-service/.venv/
+python-ai-service/*.pyc
+
+# ChromaDB persisted data (usually large binary index files - regenerate via ingest.py instead)
+python-ai-service/chroma_db/
+python-ai-service/db/chroma_data/
+
+# Env & secrets
+.env
+.env.local
+**/.env
+
+# SQLite runtime DB (auto-created — don't version the actual data)
+shared-data/leads.db
+
+# OS/editor junk
+.DS_Store
+.vscode/
+.idea/
+*.log
+
+# Accidental empty brace-expansion folder
+{node-server/

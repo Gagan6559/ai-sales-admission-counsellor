@@ -1,0 +1,76 @@
+{
+  "course": "Bachelor of Business Administration (BBA)",
+  "duration": "3 Years",
+  "type": "Undergraduate",
+  "description": "BBA is one of India's most popular undergraduate management programs, providing a strong foundation in business principles, management theory, and leadership skills. BBA graduates are well-prepared for careers in business, or for pursuing an MBA to fast-track their management career.",
+  "specialisations": [
+    "Finance", "Marketing", "Human Resources", "International Business",
+    "Entrepreneurship", "Digital Marketing", "Business Analytics",
+    "Banking & Insurance", "Retail Management", "Aviation Management",
+    "Event Management", "Hospital Management"
+  ],
+  "eligibility": {
+    "general": "10+2 (any stream) with minimum 50-60% marks from a recognized board",
+    "entrance_exams": ["SET (Symbiosis)", "IPMAT (IIM Indore/Rohtak)", "NMIMS School Test", "CUET", "DU JAT", "AIMA UGAT"],
+    "age_limit": "Generally no upper age limit"
+  },
+  "fee_range": {
+    "tier_1": "₹2,50,000 – ₹5,00,000 per year (NMIMS, Symbiosis, Christ University)",
+    "tier_2": "₹1,50,000 – ₹2,50,000 per year (Amity, Manipal, LPU, DPU)",
+    "tier_3": "₹50,000 – ₹1,50,000 per year (State universities)"
+  },
+  "career_prospects": [
+    "Management Trainee", "Sales Executive", "Marketing Executive",
+    "Business Development Executive", "HR Executive", "Banking Executive",
+    "Financial Analyst (Junior)", "Entrepreneur", "MBA (for higher studies)"
+  ],
+  "average_salary": {
+    "fresher": "₹3 – ₹6 LPA",
+    "3_years_exp": "₹6 – ₹12 LPA",
+    "with_mba": "₹8 – ₹20 LPA"
+  },
+  "college_comparison": {
+    "nmims": {
+      "fee_per_year": "₹2,50,000 – ₹2,80,000",
+      "intake": "240 seats",
+      "strengths": "Mumbai industry access, strong finance focus"
+    },
+    "symbiosis": {
+      "fee_per_year": "₹1,85,000 – ₹2,60,000",
+      "intake": "300 seats",
+      "strengths": "International exposure, cosmopolitan campus"
+    },
+    "amity": {
+      "fee_per_year": "₹1,80,000 – ₹2,50,000",
+      "intake": "400 seats",
+      "strengths": "Multiple campuses, strong corporate connections"
+    },
+    "manipal": {
+      "fee_per_year": "₹2,00,000 – ₹2,80,000",
+      "intake": "360 seats",
+      "strengths": "Residential campus, international diversity"
+    },
+    "lpu": {
+      "fee_per_year": "₹1,10,000 – ₹1,60,000",
+      "intake": "600+ seats",
+      "strengths": "Most affordable, large campus, India's biggest university"
+    },
+    "dpu": {
+      "fee_per_year": "₹1,20,000 – ₹1,80,000",
+      "intake": "240 seats",
+      "strengths": "Pune location, good industry access"
+    }
+  },
+  "bba_vs_bcom": {
+    "bba": "Focuses on management skills, leadership, strategy, and business administration. Better for MBA aspirants.",
+    "bcom": "Focuses on commerce, accounting, economics, and taxation. Better for CA/CMA aspirants or finance careers."
+  },
+  "tips_for_admission": [
+    "Apply early – many BBA colleges fill seats before the deadline",
+    "Check entrance exam dates – SET is typically in May, CUET in June",
+    "Maintain minimum 60% in 10+2 for eligibility at most top colleges",
+    "Prepare a good SOP (Statement of Purpose) for PI rounds",
+    "Consider the specialisation offered and college placement record",
+    "A BBA + MBA combination is very powerful for management careers"
+  ]
+}

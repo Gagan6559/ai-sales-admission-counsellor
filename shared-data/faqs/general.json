@@ -1,0 +1,139 @@
+{
+  "category": "Online Education Guide & FAQs",
+
+  "why_online_degree": {
+    "title": "Why Online Degree is Better for Working Professionals",
+    "description": "An online degree from a UGC-DEB approved university is fully equivalent to a regular on-campus degree. Here is why thousands of working professionals choose online every year.",
+    "top_reasons": [
+      {
+        "reason": "No Career Break Needed",
+        "detail": "Continue your current job and salary. Study on weekends and evenings. An online MBA takes 2 years — offline takes 2 years AND costs you 2 years of salary. Real cost of offline MBA = fees + 2 years lost income."
+      },
+      {
+        "reason": "Save ₹5 – ₹20 Lakhs",
+        "detail": "Online fees: ₹75,000 – ₹1,75,000 total. Offline fees: ₹3,00,000 – ₹25,00,000 total. Plus no hostel (₹80K-2L/year), no relocation costs, no lost income. Online is 5-10x more affordable."
+      },
+      {
+        "reason": "No Entrance Exam",
+        "detail": "All our partner universities offer online programs with NO entrance exam. No CAT, no GMAT, no NMAT. Direct admission based on your existing qualifications. Apply today, start next month."
+      },
+      {
+        "reason": "Study from Anywhere in India",
+        "detail": "Live in Patna? Surat? Coimbatore? Bhopal? No problem. All classes are online. Students from all 28 states and UTs study in our programs. You do not need to live near a university campus."
+      },
+      {
+        "reason": "Same Degree Certificate",
+        "detail": "Your degree certificate will say 'Amity University' or 'Manipal University' — NOT 'online' or 'distance'. Employers cannot tell the difference. The degree is 100% valid, equivalent, and accepted everywhere."
+      },
+      {
+        "reason": "UGC-DEB Approved = Government Job Valid",
+        "detail": "All our partner universities have UGC-DEB approval. This means their online degrees are valid for government jobs, PSUs, UPSC, and state public service commission examinations."
+      },
+      {
+        "reason": "Work Experience Makes You Better",
+        "detail": "Online students who study while working bring real-world context to assignments and case studies. Many employers actually prefer hiring candidates with both a degree AND work experience."
+      }
+    ]
+  },
+
+  "online_vs_offline_master_comparison": {
+    "criteria": [
+      { "factor": "Total Fees", "online": "₹75,000 – ₹1,75,000", "offline": "₹3,00,000 – ₹25,00,000" },
+      { "factor": "Entrance Exam", "online": "None required", "offline": "CAT / MAT / NMAT / SNAP mandatory" },
+      { "factor": "Career Break", "online": "Zero — continue your job", "offline": "2-3 years full-time commitment" },
+      { "factor": "Relocation", "online": "Not needed — study from home", "offline": "Move to campus city" },
+      { "factor": "Class Timing", "online": "Weekends + evenings + self-paced", "offline": "Full-time Mon-Fri" },
+      { "factor": "Degree Certificate", "online": "Same university name — no online mention", "offline": "Same university name" },
+      { "factor": "Government Job Valid", "online": "Yes — UGC-DEB approved", "offline": "Yes" },
+      { "factor": "WES Canada Valid", "online": "Yes — for Amity, Manipal, NMIMS, LPU", "offline": "Yes" },
+      { "factor": "Best For", "online": "Working professionals, Tier 2/3 city students, budget-conscious", "offline": "Freshers, campus life seekers, those aiming for top placements" }
+    ]
+  },
+
+  "who_should_choose_online": {
+    "perfect_for_online": [
+      "Working professionals with 0-20 years of experience wanting MBA or Masters",
+      "Students living in cities without quality postgraduate colleges",
+      "People who cannot afford offline fees (₹3L+ per year)",
+      "Those who cannot relocate due to family or job commitments",
+      "Government employees wanting degree for promotion or grade upgrade",
+      "Entrepreneurs and business owners wanting formal management education",
+      "Homemakers and women returning to workforce after a break",
+      "CA / CS / CMA students wanting a parallel management or commerce degree",
+      "Professionals in pharma, healthcare, banking wanting sector-specific MBA",
+      "IT professionals wanting MCA or M.Sc Data Science from a recognised university"
+    ],
+    "offline_might_suit": [
+      "Fresh 12th pass students (18-21 years) with no work experience",
+      "Those targeting IIM / XLRI level placements (₹15L+ packages)",
+      "Students whose parents can fund full offline fees + hostel",
+      "Those wanting full campus life, sports, extracurricular experience"
+    ]
+  },
+
+  "faqs": [
+    {
+      "question": "Is an online degree valid in India?",
+      "answer": "Yes, absolutely. Online degrees from UGC-DEB approved universities are fully valid — equivalent to regular degrees. They are accepted for government jobs, PSU employment, UPSC, higher education, and private sector jobs. All 6 of our partner universities (Amity, Manipal, Symbiosis, NMIMS, DPU, LPU) are UGC-DEB approved."
+    },
+    {
+      "question": "Will my degree certificate say 'online' or 'distance'?",
+      "answer": "No. Your degree certificate will only say the university name (e.g. 'Amity University' or 'Manipal Academy of Higher Education'). There is no mention of 'online' or 'distance learning' on the certificate. Employers cannot differentiate."
+    },
+    {
+      "question": "Can I do an online MBA while working a full-time job?",
+      "answer": "Yes — this is the primary purpose of online programs. Classes are held on weekends (Saturday and Sunday). All lectures are recorded and available 24/7. You can study during lunch breaks, evenings, or whenever convenient. Thousands of working professionals complete online MBAs every year without any disruption to their careers."
+    },
+    {
+      "question": "What is the best online MBA college in India?",
+      "answer": "It depends on your priority: Best brand & prestige → NMIMS (AACSB + NAAC A+) or Manipal (NAAC A++, Institute of Eminence). Best value for money → LPU (most affordable, NAAC A+, QS ranked). Best for working professionals → Amity (flexible, strong alumni network). Best for pharma/healthcare → DPU Pune. Best PGDM (diploma) → Symbiosis SCDL. All 5 are excellent — our counsellors can help choose based on your profile."
+    },
+    {
+      "question": "Is there any entrance exam for online MBA?",
+      "answer": "No entrance exam is required for any of our online MBA programs. No CAT, no GMAT, no NMAT, no SNAP. Direct admission based on your graduation marks. This is one of the biggest advantages of online over offline MBA."
+    },
+    {
+      "question": "How do online classes work?",
+      "answer": "Live classes are typically held on weekends (Sat-Sun, 2-4 hours per day). All sessions are recorded and available on the university's LMS (Learning Management System) app or website. Study material is provided digitally. Exams are conducted online with proctoring from home, or at exam centres in 100-200+ cities."
+    },
+    {
+      "question": "Is online MBA valid for government jobs?",
+      "answer": "Yes. UGC-DEB approved online degrees are fully valid for government jobs including central government, state government, PSUs (BHEL, ONGC, NTPC etc.), banks, and are eligible for UPSC civil services qualification criteria. All our partner universities are UGC-DEB approved."
+    },
+    {
+      "question": "Can I get scholarships for online programs?",
+      "answer": "Yes. Most universities offer 15-30% scholarships for merit. LPU offers up to 100% fee waiver through their free LPUNEST test. Amity offers early bird discounts of ₹5,000-₹10,000. All universities have girl child and defence concessions. Our counsellors will help you maximise the scholarship you are entitled to."
+    },
+    {
+      "question": "Which city are you from? Does it affect admission?",
+      "answer": "No — it does not matter which city or state you are from. Online programs accept students from all 28 states and all cities including Tier 1, Tier 2, and Tier 3. You never need to travel to the university campus for classes. Exams can be taken near your home city at local exam centres."
+    },
+    {
+      "question": "I am already working. Should I do MBA online or offline?",
+      "answer": "Online, clearly. Here is why: You keep your salary (save ₹8-20 lakhs in lost income), you pay 5-10x lower fees, you get the same degree, and your work experience actually makes you a stronger MBA student. The only reason to do offline MBA is if you are a fresher targeting IIM-level placements — which requires quitting your job, clearing CAT, and spending ₹15-25 lakhs."
+    },
+    {
+      "question": "Which college is best for online MBA for working professional?",
+      "answer": "Recommended based on budget and goals: Premium segment → NMIMS (AACSB) or Manipal (NAAC A++) — best brand recognition. Mid segment → Amity — best alumni network (200,000+). Value segment → LPU — most affordable NAAC A+. Healthcare/Pharma → DPU Pune — specialised programs. PGDM option → Symbiosis SCDL — most affordable, AICTE approved, 3 lakh alumni. Share your profile and we will recommend the exact right fit."
+    },
+    {
+      "question": "How do I know which online program is right for me?",
+      "answer": "Share your: 1) Current job/role 2) Years of work experience 3) Highest qualification 4) City you live in 5) Budget for education 6) Career goal. Our counsellors will give you a personalised recommendation within minutes. This service is completely free."
+    },
+    {
+      "question": "Is EMI or loan available for online degrees?",
+      "answer": "Yes. All our partner universities offer semester-wise fee payment. EMI options start from ₹1,200/month (LPU) to ₹4,000/month (NMIMS). Education loans without collateral are available through Propelld, Eduvanz, HDFC Credila, and Avanse for amounts up to ₹2 lakhs. Our counsellors can help connect you with the right loan provider."
+    },
+    {
+      "question": "What documents do I need for online admission?",
+      "answer": "Standard documents required: 10th marksheet & passing certificate, 12th marksheet & passing certificate, Graduation marksheets & degree certificate (for PG programs), Aadhar card or PAN card, Passport size photograph, Digital signature. All documents are submitted online — no physical visit or courier needed."
+    }
+  ],
+
+  "lead_capture_prompts": {
+    "after_first_response": "To give you the most personalised recommendation, may I know your name and which city you are based in?",
+    "before_fee_details": "I would love to share the exact fee structure and current scholarship offers. Could I get your email so I can send these details directly to you?",
+    "before_admission_help": "Our counsellor can walk you through the exact admission steps for your chosen program. What is the best phone number to reach you on?",
+    "after_course_comparison": "Based on what you have shared, I have a great recommendation for you. Can I get your phone number so our admission expert can call you with a personalised plan?"
+  }
+}

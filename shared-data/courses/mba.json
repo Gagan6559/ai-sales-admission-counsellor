@@ -1,0 +1,68 @@
+{
+  "course": "Master of Business Administration (MBA)",
+  "duration": "2 Years",
+  "type": "Postgraduate",
+  "description": "MBA is India's most done postgraduate management degree. It equips students with leadership, strategic thinking, and domain expertise across business functions. An MBA from a top-ranked institution significantly boosts career prospects and earning potential.",
+  "specialisations": [
+    "Finance", "Marketing", "Human Resources (HR)", "Operations Management",
+    "Business Analytics", "International Business", "Entrepreneurship",
+    "Supply Chain Management", "Healthcare Management", "IT Management",
+    "Rural Management"
+  ],
+  "eligibility": {
+    "general": "Bachelor's degree in any discipline with minimum 50% aggregate marks",
+    "entrance_exams": ["CAT", "MAT", "XAT", "GMAT", "SNAP", "NMAT", "CMAT", "ATMA", "IIFT", "MH-CET"],
+    "work_experience": "Some programs prefer 1-2 years of work experience (especially PGDM programs)"
+  },
+  "career_prospects": [
+    "Management Consultant", "Marketing Manager", "Financial Analyst",
+    "Product Manager", "Business Development Manager", "Operations Manager",
+    "Human Resources Manager", "Investment Banker", "Brand Manager",
+    "Strategy Analyst", "Entrepreneur"
+  ],
+  "average_salary": {
+    "fresher": "₹6 – ₹12 LPA",
+    "3_years_exp": "₹12 – ₹25 LPA",
+    "5_plus_years": "₹25 – ₹60 LPA"
+  },
+  "college_comparison": {
+    "nmims": {
+      "ranking": "Top 10 B-School in India",
+      "speciality": "Finance, Marketing, Pharma",
+      "avg_package": "₹13.5 LPA"
+    },
+    "symbiosis": {
+      "ranking": "Top 15-20 B-School in India",
+      "speciality": "International Business, HR, Operations",
+      "avg_package": "₹9.5 LPA (SCMHRD)"
+    },
+    "manipal": {
+      "ranking": "Top 25-30 B-School in India",
+      "speciality": "General Management, Healthcare, International Business",
+      "avg_package": "₹7.2 LPA"
+    },
+    "amity": {
+      "ranking": "Top 25-30 B-School in India",
+      "speciality": "Marketing, Finance, HR, Entrepreneurship",
+      "avg_package": "₹6.5 LPA"
+    },
+    "lpu": {
+      "ranking": "Top 50 B-School in India",
+      "speciality": "General Management, Entrepreneurship",
+      "avg_package": "₹5.5 LPA"
+    },
+    "dpu": {
+      "ranking": "Top 50-75 B-School",
+      "speciality": "Healthcare Management, General Management",
+      "avg_package": "₹5.0 LPA"
+    }
+  },
+  "tips_for_admission": [
+    "Start CAT/NMAT/SNAP preparation at least 6 months before the exam",
+    "Aim for 80+ percentile in CAT for top MBA colleges",
+    "Build relevant work experience or strong academic projects",
+    "Prepare for Group Discussion (GD) and Personal Interview (PI)",
+    "Research the specific specialisation that matches your career goals",
+    "Consider college placement records, ROI, and faculty quality"
+  ]
+}

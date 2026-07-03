@@ -1,0 +1,846 @@
+{
+  "college": "Dr. D.Y. Patil Vidyapeeth, Pune (DPU-COL)",
+  "short_name": "dpu",
+  "brand": "Dr DY Patil Vidyapeeth, Pune",
+  "mode_focus": "online",
+  "established": 2005,
+  "type": "Deemed to be University — UGC-DEB Approved Online Programs. Dr D. Y. Patil Vidyapeeth's Centre for Online Learning (DPU-COL) is India's premier online education platform backed by a NAAC A++ accredited deemed university.",
+  "accreditation": [
+    "NAAC A++",
+    "UGC-DEB Approved",
+    "AICTE Approved",
+    "ASSOCHAM Accredited",
+    "AIU Recognised",
+    "WES Recognised",
+    "Top 50 Universities — NIRF Ranking"
+  ],
+  "location": "Pune, Maharashtra",
+  "description": "Dr D. Y. Patil Vidyapeeth's Centre for Online Learning (DPU-COL) is committed to delivering industry-relevant education through innovative online learning methods tailored to the evolving needs of modern learners. Its programs are designed to develop essential leadership and management competencies, combining academic excellence with practical insights through case studies and real-world applications. Developed by leading academicians and industry experts, the curriculum equips students with the skills and knowledge needed to explore career opportunities and gain a competitive edge in the job market. Accredited by NAAC A++, AICTE, ASSOCHAM, AIU, and WES, and recognised by the UGC, DPU-COL upholds high academic standards ensuring quality education and enhancing the credibility and employability of its graduates. No entrance exam. Weekend live classes on Saturday and Sunday. Same DPU degree certificate — no mention of online. Valid for government jobs, PSUs, and internationally recognised.",
+  "campuses": [
+    "Dr D.Y. Patil Vidyapeeth — Pimpri, Pune, Maharashtra (Main Campus)"
+  ],
+  "unique_selling_points": [
+    "Same DPU degree certificate as on-campus — no mention of 'online' on the certificate",
+    "NAAC A++ accredited — India's top-ranked deemed private university",
+    "WES recognised — valid for immigration and international jobs",
+    "UGC-DEB approved — fully valid for government jobs, PSUs, and UPSC",
+    "No entrance exam — direct admission based on graduation marks",
+    "Weekend-only live classes — zero career break or income loss",
+    "1,50,000+ strong alumni network across the globe",
+    "NIRF Top 50 Universities ranking — strong academic credibility",
+    "ASSOCHAM and AIU accreditation — industry and academic recognition",
+    "Affordable EMI options — accessible to working professionals across India",
+    "Pan-India reach — students from all metros, Tier 2 and Tier 3 cities",
+    "Industry-oriented webinars and expert-led curriculum",
+    "Online proctored exams from home — no travel to exam centre needed",
+    "ASSOCHAM accredited — industry body recognition for enhanced employer trust",
+    "AIU recognised — valid for international equivalence and higher studies abroad",
+    "15 MBA specialisations — widest range including Agribusiness, Blockchain, and Hospital Administration",
+    "Online proctored exams from home — no travel to any exam centre ever required",
+    "Pan-India student base — students from all metros, Tier 2 and Tier 3 cities enrolled"
+  ],
+  "documents_required": [
+    "Class 10 mark sheet and certificate",
+    "Class 12 mark sheet and certificate",
+    "All semester/year-wise graduation mark sheets",
+    "Graduation degree or provisional certificate",
+    "Government-issued photo ID proof (Aadhaar / PAN / Passport / Voter ID)",
+    "Recent passport-size photograph",
+    "Caste/category certificate (if applicable, for reserved category fee concession)",
+    "Disability certificate (if applicable, for Divyang concession)",
+    "AIU equivalence certificate (for international/SAARC graduates only)",
+    "Valid visa, PR card, and passport copy (for NRI/PIO candidates)",
+    "CV and address proof (for NRI/PIO candidates)"
+  ],
+  "online_courses": {
+    "masters": [
+      {
+        "name": "MBA (Master of Business Administration)",
+        "duration": "2 years (4 semesters)",
+        "fee_total": "₹1,89,400",
+        "fee_per_sem": "₹50,000 per semester (1st semester)",
+        "emi_options": "₹7,892 per month",
+        "emi_available": true,
+        "fee_one_time_payment": "₹1,79,930",
+        "specialisations": [
+          "Marketing Management",
+          "Human Resource Management",
+          "Finance Management",
+          "IT Management",
+          "Project Management",
+          "Operations Management",
+          "Hospital Administration and Healthcare Management",
+          "International Business Management",
+          "Fintech Management",
+          "Business Analytics Management",
+          "Artificial Intelligence & Machine Learning Management",
+          "Logistics, Materials & Supply Chain Management",
+          "Blockchain Management",
+          "Digital Marketing Management",
+          "Agribusiness Management"
+        ],
+        "specialisation_wise_fees": {
+          "Marketing Management": {
+            "fee_total": "₹1,89,400",
+            "fee_per_sem": "₹50,000 per semester",
+            "fee_one_time_payment": "₹1,79,930"
+          },
+          "Human Resource Management": {
+            "fee_total": "₹1,89,400",
+            "fee_per_sem": "₹50,000 per semester",
+            "fee_one_time_payment": "₹1,79,930"
+          },
+          "Finance Management": {
+            "fee_total": "₹1,89,400",
+            "fee_per_sem": "₹50,000 per semester",
+            "fee_one_time_payment": "₹1,79,930"
+          },
+          "IT Management": {
+            "fee_total": "₹1,89,400",
+            "fee_per_sem": "₹50,000 per semester",
+            "fee_one_time_payment": "₹1,79,930"
+          },
+          "Project Management": {
+            "fee_total": "₹1,89,400",
+            "fee_per_sem": "₹50,000 per semester",
+            "fee_one_time_payment": "₹1,79,930"
+          },
+          "Operations Management": {
+            "fee_total": "₹1,89,400",
+            "fee_per_sem": "₹50,000 per semester",
+            "fee_one_time_payment": "₹1,79,930"
+          },
+          "Hospital Administration and Healthcare Management": {
+            "fee_total": "₹1,89,400",
+            "fee_per_sem": "₹50,000 per semester",
+            "fee_one_time_payment": "₹1,79,930"
+          },
+          "International Business Management": {
+            "fee_total": "₹1,89,400",
+            "fee_per_sem": "₹50,000 per semester",
+            "fee_one_time_payment": "₹1,79,930"
+          },
+          "Fintech Management": {
+            "fee_total": "₹1,89,400",
+            "fee_per_sem": "₹50,000 per semester",
+            "fee_one_time_payment": "₹1,79,930"
+          },
+          "Business Analytics Management": {
+            "fee_total": "₹1,89,400",
+            "fee_per_sem": "₹50,000 per semester",
+            "fee_one_time_payment": "₹1,79,930"
+          },
+          "Artificial Intelligence & Machine Learning Management": {
+            "fee_total": "₹1,89,400",
+            "fee_per_sem": "₹50,000 per semester",
+            "fee_one_time_payment": "₹1,79,930"
+          },
+          "Logistics, Materials & Supply Chain Management": {
+            "fee_total": "₹1,89,400",
+            "fee_per_sem": "₹50,000 per semester",
+            "fee_one_time_payment": "₹1,79,930"
+          },
+          "Blockchain Management": {
+            "fee_total": "₹1,89,400",
+            "fee_per_sem": "₹50,000 per semester",
+            "fee_one_time_payment": "₹1,79,930"
+          },
+          "Digital Marketing Management": {
+            "fee_total": "₹1,89,400",
+            "fee_per_sem": "₹50,000 per semester",
+            "fee_one_time_payment": "₹1,79,930"
+          },
+          "Agribusiness Management": {
+            "fee_total": "₹1,89,400",
+            "fee_per_sem": "₹50,000 per semester",
+            "fee_one_time_payment": "₹1,79,930"
+          }
+        },
+        "collaborated_programs": [
+          "MBA Business Analytics Management — hands-on tools including Python, R, Tableau, and Power BI",
+          "MBA Artificial Intelligence & Machine Learning Management — practical AI/ML project-based learning",
+          "MBA Hospital Administration and Healthcare Management — case-study driven curriculum for healthcare leaders",
+          "MBA Fintech Management — tailored for banking, financial services, insurance, and fintech professionals",
+          "MBA Digital Marketing Management — live campaign execution using Google Ads, SEO, and social media platforms"
+        ],
+        "eligibility": {
+          "indian_students": "Must hold a bachelor's degree in any discipline from a recognised university with a minimum of 50% aggregate marks. Reserved category candidates require a minimum of 45% marks in the qualifying examination.",
+          "foreign_students": "Must hold a bachelor's degree from a recognised university or AIU-approved equivalent. Minimum 50% aggregate in graduation. NRI/PIO candidates are charged international fees (USD 3,600 total; USD 1,000 for 1st semester) and must submit CV, address proof, valid visa, PR card, and passport copy."
+        },
+        "entrance_exam": "None — Direct admission based on graduation marks",
+        "ideal_for": [
+          "Working professionals, entrepreneurs, and busy adults who require a recognised postgraduate degree without disrupting their careers",
+          "Managers and team leads seeking a formal MBA qualification to accelerate promotions",
+          "Healthcare and hospital administrators wanting an MBA with healthcare specialisation",
+          "Banking, finance, and fintech professionals wanting domain-specific MBA",
+          "International students wanting an India-recognised, WES-approved MBA"
+        ],
+        "highlights": [
+          "No entrance exam — direct admission",
+          "Weekend live classes on Saturday and Sunday",
+          "Same DPU degree as regular MBA — certificate does not mention online",
+          "15 industry-relevant specialisations including AI, Blockchain, and Agribusiness",
+          "1,50,000+ strong global alumni network",
+          "Placement assistance included",
+          "WES recognised — valid internationally",
+          "UGC-DEB approved — valid for government jobs and UPSC",
+          "NAAC A++ accredited institution"
+        ],
+        "careers": [
+          "Human Resource Manager",
+          "Product Manager",
+          "Entrepreneur",
+          "Financial Analyst",
+          "Business Manager",
+          "Marketing Manager",
+          "Operations Manager",
+          "Healthcare Administrator",
+          "Supply Chain Manager",
+          "Data Analytics Manager"
+        ],
+        "curriculum": {
+          "semester_1": [
+            "Management Theory and Practice",
+            "Business Communication",
+            "Managerial Economics",
+            "Financial Accounting and Analysis",
+            "Organisational Behaviour",
+            "Marketing Management",
+            "Quantitative Techniques for Management"
+          ],
+          "semester_2": [
+            "Business Research Methods",
+            "Operations Management",
+            "Human Resource Management",
+            "Management Accounting",
+            "Financial Management",
+            "Legal and Business Environment",
+            "Strategic Information Systems"
+          ],
+          "semester_3": [
+            "Strategic Management",
+            "Entrepreneurship and Innovation",
+            "Elective Specialisation Modules — I (4 subjects)",
+            "Project/Dissertation — Part I"
+          ],
+          "semester_4": [
+            "International Business Management",
+            "Business Ethics and Corporate Governance",
+            "Elective Specialisation Modules — II (4 subjects)",
+            "Project/Dissertation — Part II"
+          ]
+        }
+      },
+      {
+        "name": "MCA (Master of Computer Applications)",
+        "duration": "2 years (4 semesters)",
+        "fee_total": "₹1,40,000",
+        "fee_per_sem": "₹40,000 per semester (1st semester)",
+        "emi_options": "₹5,833 per month",
+        "emi_available": true,
+        "fee_one_time_payment": "₹1,33,000",
+        "specialisations": [
+          "Artificial Intelligence & ML",
+          "Blockchain Technology",
+          "Digital Marketing",
+          "Fintech",
+          "Business Analytics"
+        ],
+        "specialisation_wise_fees": {
+          "Artificial Intelligence & ML": {
+            "fee_total": "₹1,40,000",
+            "fee_per_sem": "₹40,000 per semester",
+            "fee_one_time_payment": "₹1,33,000"
+          },
+          "Blockchain Technology": {
+            "fee_total": "₹1,40,000",
+            "fee_per_sem": "₹40,000 per semester",
+            "fee_one_time_payment": "₹1,33,000"
+          },
+          "Digital Marketing": {
+            "fee_total": "₹1,40,000",
+            "fee_per_sem": "₹40,000 per semester",
+            "fee_one_time_payment": "₹1,33,000"
+          },
+          "Fintech": {
+            "fee_total": "₹1,40,000",
+            "fee_per_sem": "₹40,000 per semester",
+            "fee_one_time_payment": "₹1,33,000"
+          },
+          "Business Analytics": {
+            "fee_total": "₹1,40,000",
+            "fee_per_sem": "₹40,000 per semester",
+            "fee_one_time_payment": "₹1,33,000"
+          }
+        },
+        "collaborated_programs": [
+          "MCA Artificial Intelligence & ML — hands-on projects with Python, TensorFlow, and real datasets",
+          "MCA Blockchain Technology — industry-aligned distributed ledger and smart contract practicals",
+          "MCA Business Analytics — SQL, Python, and data visualisation tools included"
+        ],
+        "eligibility": {
+          "indian_students": "Must hold a bachelor's degree in any discipline (such as B.E./B.Tech., B.Sc., B.Com., B.A., B.Voc., BCA, etc.), preferably with Mathematics at the 10+2 or graduation level, with a minimum of 50% marks in the qualifying examination. Reserved category candidates require a minimum of 45% marks.",
+          "foreign_students": "Must hold a bachelor's degree from a recognised university or AIU-approved equivalent. Minimum 50% aggregate in graduation required. International fees are USD 2,700 total (USD 750 for 1st semester). NRI/PIO candidates must submit CV, address proof, valid visa, PR card, and passport copy."
+        },
+        "entrance_exam": "None — Direct admission",
+        "ideal_for": [
+          "Working IT professionals, tech career switchers, and computing graduates who need a flexible UGC-entitled postgraduate degree",
+          "Software testers, support engineers, and junior developers wanting a master's degree without a career break",
+          "Non-CS graduates moving into AI, blockchain, or data analytics careers"
+        ],
+        "highlights": [
+          "No entrance exam — direct admission",
+          "5 emerging tech specialisations including Blockchain and AI & ML",
+          "Preferred Mathematics background but not mandatory",
+          "Weekend live classes — zero career break",
+          "UGC-DEB approved degree",
+          "NAAC A++ accredited institution"
+        ],
+        "careers": [
+          "Software Developer",
+          "Full-stack Engineer",
+          "Cloud Architect",
+          "Data Scientist",
+          "AI/ML Engineer",
+          "Cybersecurity Analyst",
+          "Blockchain Developer",
+          "Mobile App Developer",
+          "IT Project Manager",
+          "AR/VR Developer",
+          "Quantum Computing Analyst"
+        ],
+        "curriculum": {
+          "semester_1": [
+            "Problem Solving and Programming in Python",
+            "Data Structures and Algorithms",
+            "Database Management Systems",
+            "Computer Networks",
+            "Operating Systems",
+            "Mathematics for Computing",
+            "Programming Lab — Python"
+          ],
+          "semester_2": [
+            "Object-Oriented Programming using Java",
+            "Software Engineering",
+            "Web Technologies",
+            "Cloud Computing Fundamentals",
+            "Advanced Database Systems",
+            "Elective — I (Specialisation)",
+            "Java Programming Lab"
+          ],
+          "semester_3": [
+            "Advanced Algorithms",
+            "Mobile Application Development",
+            "Elective — II (Specialisation)",
+            "Elective — III (Specialisation)",
+            "Mini Project"
+          ],
+          "semester_4": [
+            "Information Security and Cyber Laws",
+            "Elective — IV (Specialisation)",
+            "Major Project / Dissertation"
+          ]
+        }
+      }
+    ],
+    "bachelors": [
+      {
+        "name": "BBA (Bachelor of Business Administration)",
+        "duration": "4 years (8 semesters)",
+        "fee_total": "₹1,92,400",
+        "fee_per_sem": "₹35,000 per semester (1st semester)",
+        "emi_options": "₹4,009 per month",
+        "emi_available": true,
+        "fee_one_time_payment": "₹1,82,780",
+        "specialisations": [
+          "IT and System Management",
+          "International Business Management",
+          "Retail Management",
+          "Banking Financial Services and Insurance Management",
+          "Shipping and Logistics Management",
+          "Marketing Management",
+          "Human Resource Management",
+          "Finance Management",
+          "E-commerce Management"
+        ],
+        "specialisation_wise_fees": {
+          "IT and System Management": {
+            "fee_total": "₹1,92,400",
+            "fee_per_sem": "₹35,000 per semester",
+            "fee_one_time_payment": "₹1,82,780"
+          },
+          "International Business Management": {
+            "fee_total": "₹1,92,400",
+            "fee_per_sem": "₹35,000 per semester",
+            "fee_one_time_payment": "₹1,82,780"
+          },
+          "Retail Management": {
+            "fee_total": "₹1,92,400",
+            "fee_per_sem": "₹35,000 per semester",
+            "fee_one_time_payment": "₹1,82,780"
+          },
+          "Banking Financial Services and Insurance Management": {
+            "fee_total": "₹1,92,400",
+            "fee_per_sem": "₹35,000 per semester",
+            "fee_one_time_payment": "₹1,82,780"
+          },
+          "Shipping and Logistics Management": {
+            "fee_total": "₹1,92,400",
+            "fee_per_sem": "₹35,000 per semester",
+            "fee_one_time_payment": "₹1,82,780"
+          },
+          "Marketing Management": {
+            "fee_total": "₹1,92,400",
+            "fee_per_sem": "₹35,000 per semester",
+            "fee_one_time_payment": "₹1,82,780"
+          },
+          "Human Resource Management": {
+            "fee_total": "₹1,92,400",
+            "fee_per_sem": "₹35,000 per semester",
+            "fee_one_time_payment": "₹1,82,780"
+          },
+          "Finance Management": {
+            "fee_total": "₹1,92,400",
+            "fee_per_sem": "₹35,000 per semester",
+            "fee_one_time_payment": "₹1,82,780"
+          },
+          "E-commerce Management": {
+            "fee_total": "₹1,92,400",
+            "fee_per_sem": "₹35,000 per semester",
+            "fee_one_time_payment": "₹1,82,780"
+          }
+        },
+        "collaborated_programs": [
+          "BBA Banking Financial Services and Insurance Management — BFSI industry case studies and simulation exercises",
+          "BBA E-commerce Management — practical e-commerce platforms, digital payment systems, and supply chain tools",
+          "BBA IT and System Management — hands-on ERP, database, and systems management training"
+        ],
+        "eligibility": {
+          "indian_students": "Must have passed HSC (10+2) or an equivalent examination in any stream, with English as a compulsory subject, from a recognised national or state board. No minimum percentage bar specified; all streams (Science, Commerce, Arts) are eligible.",
+          "foreign_students": "Must have completed 10+2, Intermediate, or Senior Secondary education from a recognised board or AIU-equivalent in any discipline with English as a compulsory subject. AIU equivalence certificate required if studied outside India. International fees are USD 3,700 total (USD 600 for 1st semester). NRI/PIO candidates must submit required documents."
+        },
+        "entrance_exam": "None — Direct admission",
+        "ideal_for": [
+          "Working professionals, high school graduates, and entrepreneurs who require a flexible UGC-recognised degree",
+          "Fresh 12th pass students from Tier 2 and Tier 3 cities wanting a premium brand-name degree",
+          "Young professionals in family businesses or retail wanting formal business education",
+          "Early-career workers wanting to study while earning"
+        ],
+        "highlights": [
+          "No entrance exam — direct admission",
+          "9 diverse specialisations including Shipping & Logistics and BFSI",
+          "4-year program — comprehensive business foundation",
+          "Weekend live classes",
+          "UGC-DEB approved degree",
+          "Same DPU degree — certificate does not mention online",
+          "NAAC A++ accredited institution"
+        ],
+        "careers": [
+          "Data Analyst",
+          "Clinical Manager",
+          "Financial Analyst",
+          "Healthcare Manager",
+          "Investment Manager",
+          "Human Resources Manager",
+          "Marketing Executive",
+          "E-commerce Manager",
+          "Logistics Coordinator",
+          "Retail Manager"
+        ],
+        "curriculum": {
+          "semester_1": [
+            "Principles of Management",
+            "Business Communication — I",
+            "Financial Accounting",
+            "Business Economics — Microeconomics",
+            "Fundamentals of IT",
+            "Quantitative Techniques — I"
+          ],
+          "semester_2": [
+            "Organisational Behaviour",
+            "Business Communication — II",
+            "Cost Accounting",
+            "Business Economics — Macroeconomics",
+            "Business Law",
+            "Quantitative Techniques — II"
+          ],
+          "semester_3": [
+            "Marketing Management",
+            "Human Resource Management",
+            "Financial Management",
+            "Operations Management",
+            "Elective — I (Specialisation)",
+            "Business Research Methods"
+          ],
+          "semester_4": [
+            "Consumer Behaviour",
+            "Taxation and GST",
+            "Supply Chain Management",
+            "Elective — II (Specialisation)",
+            "Entrepreneurship Development"
+          ],
+          "semester_5": [
+            "Strategic Management",
+            "International Business",
+            "Elective — III (Specialisation)",
+            "Elective — IV (Specialisation)",
+            "Project — Part I"
+          ],
+          "semester_6": [
+            "Corporate Governance and Business Ethics",
+            "Digital Business Management",
+            "Elective — V (Specialisation)",
+            "Project — Part II"
+          ],
+          "semester_7": [
+            "Advanced Elective — I",
+            "Advanced Elective — II",
+            "Industry Internship",
+            "Research Methodology"
+          ],
+          "semester_8": [
+            "Advanced Elective — III",
+            "Dissertation / Major Project",
+            "Comprehensive Viva Voce"
+          ]
+        }
+      }
+    ]
+  },
+  "certifications": [
+    {
+      "name": "Certificate Programme in Digital Marketing",
+      "duration": "6 months",
+      "fee_total": "₹28,000",
+      "international_fee": "USD 625",
+      "eligibility": "Bachelor's degree holders in any discipline from a recognised university or diploma holders are eligible to apply.",
+      "entrance_exam": "None",
+      "ideal_for": "Working professionals, freshers, and entrepreneurs looking for short-term, affordable, and industry-relevant upskilling in digital marketing.",
+      "highlights": [
+        "No entrance exam — open admission",
+        "Short-term 6-month program",
+        "Industry-relevant curriculum covering SEO, SEM, social media, and analytics",
+        "Certificate from NAAC A++ DPU institution"
+      ]
+    },
+    {
+      "name": "Certificate Programme in Hospital and Healthcare Management",
+      "duration": "6 months",
+      "fee_total": "₹28,000",
+      "international_fee": "USD 625",
+      "eligibility": "Candidates with a bachelor's degree in any discipline from a recognised university or a diploma qualification are eligible to apply.",
+      "entrance_exam": "None",
+      "ideal_for": "Designed for working healthcare professionals, aspiring hospital administrators, and graduates looking to build or transition into careers in healthcare management and medical administration.",
+      "highlights": [
+        "No entrance exam — open admission",
+        "Short-term 6-month program",
+        "Covers hospital operations, healthcare law, quality management, and patient care",
+        "Certificate from NAAC A++ DPU institution"
+      ]
+    }
+  ],
+  "offline_courses_brief": {
+    "note": "Offline courses are available for comparison only. We strongly recommend the online program for working professionals — it saves ₹5–₹15 lakhs and requires no relocation or entrance exams.",
+    "MBA_offline": "₹2,00,000 – ₹10,00,000/year | 2 years | Requires CAT, CMAT, MAT, XAT, ATMA, or GMAT score + GD/PI | Campus: Pune",
+    "BBA_offline": "₹1,20,000 – ₹6,50,000/year | 3 years | 10+2 with 50% + entrance test | Campus: Pune",
+    "MCA_offline": "₹1,60,000 – ₹3,00,000/year | 2 years | Remotely proctored entrance test | Campus: Pune",
+    "key_difference": "Online DPU programs are significantly cheaper, require no entrance exam, and allow students to continue earning during the program. The degree certificate is identical — no mention of 'online'."
+  },
+  "online_vs_offline_comparison": {
+    "online_clear_advantages": [
+      "Save ₹5 – ₹15 lakhs vs offline — no hostel, no relocation, no travel costs",
+      "No entrance exam — direct admission with your existing qualifications",
+      "Keep your job and salary while studying — zero career break or income gap",
+      "Study from any city in India — no relocation needed",
+      "Same DPU degree — certificate does NOT say online",
+      "UGC-DEB approved — fully valid for government jobs, PSUs, and UPSC",
+      "WES recognised — valid for foreign jobs and international immigration",
+      "Weekend-only live classes — study in your free time",
+      "Complete your degree in the same 2–4 years as offline",
+      "Online proctored exams from home — no travel to exam centre",
+      "NAAC A++ accredited — same institutional credibility as offline"
+    ],
+    "when_offline_might_suit": "Offline is only recommended for freshers with no work experience who specifically want full-time campus life, hostel experience, and can afford the significantly higher fees and opportunity cost."
+  },
+  "placement_support": {
+    "online_placement": "DPU Online Career Services: Career exploration and resume building workshops, placement registration support, personalised placement guidance, active placement drives with 500+ hiring partners.",
+    "avg_salary_after_online_mba": "₹4 – ₹9 LPA (varies by prior experience and specialisation)",
+    "job_readiness_initiatives": [
+      "Resume building and LinkedIn profile optimisation workshops",
+      "Mock interview preparation sessions with industry experts",
+      "Career exploration counselling for role and industry transition",
+      "Live placement drives with top recruiters across sectors"
+    ],
+    "top_recruiters": [
+      "Tata Motors",
+      "TCS",
+      "Tech Mahindra",
+      "Birlasoft",
+      "EClerx",
+      "Exatech",
+      "EY",
+      "Chiefex",
+      "Team Computers",
+      "WeVois",
+      "NoBroker",
+      "Tracxn",
+      "Wipro",
+      "Infosys",
+      "HCL Technologies",
+      "Cognizant",
+      "Capgemini",
+      "Accenture",
+      "HDFC Bank",
+      "ICICI Bank"
+    ],
+    "specialisation_salary": {
+      "MBA Marketing Management": "₹5–9 LPA average",
+      "MBA Finance Management": "₹5–10 LPA average",
+      "MBA HR Management": "₹4–8 LPA average",
+      "MBA Business Analytics Management": "₹6–12 LPA average",
+      "MBA IT Management": "₹6–12 LPA average",
+      "MBA Hospital Administration": "₹5–9 LPA average",
+      "MCA AI & ML": "₹6–14 LPA average",
+      "MCA Blockchain Technology": "₹7–15 LPA average",
+      "MCA Business Analytics": "₹6–12 LPA average"
+    }
+  },
+  "recognition_validity": {
+    "ugc_entitled_program": "Yes — UGC-DEB approved online programs",
+    "valid_for_government_jobs": "Yes",
+    "valid_for_upsc_civil_services": "Yes",
+    "valid_for_psu_jobs": "Yes",
+    "wes_recognised_canada_usa": "Yes",
+    "equivalent_to_regular_degree": "Yes",
+    "naac_grade": "A++ (Dr D.Y. Patil Vidyapeeth, Pune)",
+    "nirf_ranking": "Top 50 Universities in India",
+    "aicte_approved": "Yes",
+    "assocham_accredited": "Yes",
+    "aiu_recognised": "Yes"
+  },
+  "learning_experience": {
+    "platform": "DPU Online LMS (Learning Management System) — accessible on mobile app and web portal",
+    "class_schedule": "Live sessions on weekends (Saturday & Sunday, 2–3 hours per day) + all lectures recorded for flexible replay at your convenience",
+    "faculty": "Prominent faculty members and industry experts with real-world experience",
+    "study_material": "Interactive learning content, recorded lectures, industry-oriented webinars, case studies, and digital assignments — all provided online",
+    "interaction": "Live doubt-clearing sessions, discussion forums, and one-on-one faculty connect",
+    "exams": "Online proctored exams from home — no need to travel to any exam centre",
+    "ai_tutor": "AI-powered learning support tools for personalised study assistance"
+  },
+  "admission_process_online": [
+    "Step 1 — Learner Authentication: Visit https://idladmissions.dpu.edu.in/login.aspx. Fill in personal details, enter DEB Unique ID, complete mobile and email verification, and upload e-Aadhaar.",
+    "Step 2 — Admission Form: Fill in personal details, educational and employment information, upload your photo and signature, make the online fee payment, and submit the form.",
+    "Step 3 — Admission Confirmation by DPU: University conducts document verification, generates your fee receipt, and sends login credentials to your registered email ID within 3 working days."
+  ],
+  "scholarships": [
+    "Merit scholarship for MBA and MCA: ₹10,000 fee waiver for students who pay the full fee in a single or two transactions within 15 days of admission",
+    "Merit scholarship for BBA: ₹5,000 fee waiver for students who pay the full fee in two transactions within 15 days of admission",
+    "Early admission discount: Additional savings available for early enrollment before batch deadline",
+    "International student concessions: Special fee structures available for NRI/PIO and SAARC country students"
+  ],
+  "emi_and_loan": {
+    "emi_available": true,
+    "monthly_range": "₹4,000 – ₹8,000 per month depending on program",
+    "zero_interest": "0% EMI options available for select payment plans through partner institutions",
+    "loan_partners": [
+      "Avanse",
+      "InCred",
+      "Auxilo",
+      "ICICI Bank",
+      "Fibe",
+      "Propelld"
+    ],
+    "no_collateral": "Education loans up to ₹1,50,000 without collateral for online programs"
+  },
+  "target_profiles": [
+    "Busy professionals and adult learners seeking flexible learning schedules who cannot attend regular classes",
+    "Working IT professionals aiming for career growth and non-tech graduates transitioning into technology roles",
+    "Working professionals seeking career growth, aspiring entrepreneurs, and students looking for flexible remote learning with a fully valid degree",
+    "Healthcare professionals wanting MBA in Hospital Administration and Healthcare Management",
+    "Banking and finance professionals seeking MBA in Fintech, Finance Management, or BFSI",
+    "Mid-career professionals with 3–10 years of experience seeking a postgraduate qualification",
+    "Fresh 12th pass students from Tier 2 and Tier 3 cities wanting a premium university degree",
+    "NRI and international Indian professionals wanting an India-recognised, WES-approved degree",
+    "CA, CMA, and CS students wanting a parallel MBA or BBA degree",
+    "Healthcare workers, nurses, and paramedical staff wanting MBA in Hospital Administration",
+    "Logistics and shipping professionals wanting formal BBA or MBA qualification",
+    "Agriculture and food industry professionals wanting MBA in Agribusiness Management",
+    "Working professionals in Tier 2 and Tier 3 cities who cannot access quality campus programs"
+  ],
+  "faqs_college_specific": [
+    {
+      "q": "Is the DPU online degree the same as a regular DPU degree?",
+      "a": "Yes. The degree certificate issued by Dr D.Y. Patil Vidyapeeth for online programs is identical to the one issued for on-campus programs. There is no mention of 'online' or 'distance' on the certificate. It carries the full DPU brand and is UGC-DEB approved. The degree holds the same value in the job market as a regular on-campus DPU degree."
+    },
+    {
+      "q": "Is DPU online degree valid for government jobs and UPSC?",
+      "a": "Yes. DPU's online programs are UGC-DEB approved, which means the degree is fully valid for government jobs, PSU recruitment, UPSC civil services, and state public service commission exams. The certificate does not say 'online', so there is no disadvantage in government job applications."
+    },
+    {
+      "q": "Is DPU online degree recognised internationally or in Canada?",
+      "a": "Yes. DPU degrees are recognised by WES (World Education Services), which is the standard for immigration to Canada, USA, UK, and Australia. The degree is also AIU recognised, making it valid for international job applications and higher education abroad."
+    },
+    {
+      "q": "Do I need to attend any physical classes or visit the Pune campus?",
+      "a": "No. DPU-COL is a fully online program. All classes are conducted live on weekends (Saturday and Sunday) via the DPU Online LMS, and all sessions are recorded for replay. Exams are online proctored from home — no travel to any exam centre is required. No campus visit is needed at any point."
+    },
+    {
+      "q": "What is the admission process for DPU online programs?",
+      "a": "The process has 3 steps: (1) Learner Authentication — visit the DPU admissions portal, fill in details, enter DEB Unique ID, verify mobile and email, and upload e-Aadhaar. (2) Admission Form — fill personal and educational details, upload photo and signature, and make the fee payment. (3) Admission Confirmation — DPU verifies documents, generates fee receipt, and sends LMS login credentials to your registered email within 3 working days."
+    },
+    {
+      "q": "Can I do DPU online MBA while working full time?",
+      "a": "Yes. The DPU online MBA is specifically designed for working professionals. Live classes are held only on Saturday and Sunday (2–3 hours per day), and all sessions are recorded so you can watch them at your convenience. There are no weekday classes, so you can continue your job without any interruption."
+    },
+    {
+      "q": "What is the total fee for DPU online MBA?",
+      "a": "The total fee for DPU online MBA is ₹1,89,400 for all 15 specialisations. The 1st semester fee is ₹50,000. EMI option is available at approximately ₹7,892 per month. A one-time payment option of ₹1,79,930 is also available. International students pay USD 3,600 total (USD 1,000 for 1st semester)."
+    },
+    {
+      "q": "What scholarships are available at DPU online?",
+      "a": "DPU online offers: (1) Merit scholarship for MBA and MCA — ₹10,000 fee waiver for students who pay the full fee in single or two transactions within 15 days. (2) Merit scholarship for BBA — ₹5,000 fee waiver for students who pay within 15 days. (3) Early admission discounts for enrollment before batch deadline."
+    },
+    {
+      "q": "What is DPU's NAAC grade and how does it compare to other universities?",
+      "a": "Dr D.Y. Patil Vidyapeeth holds a NAAC A++ grade, which is the highest possible NAAC accreditation in India. Very few deemed universities in India have this grade. DPU also ranks in the Top 50 Universities in India by NIRF, making it one of the most credible and employer-recognised online degree providers in the country."
+    },
+    {
+      "q": "How many specialisations does DPU online MBA offer?",
+      "a": "DPU online MBA offers 15 specialisations: Marketing Management, Human Resource Management, Finance Management, IT Management, Project Management, Operations Management, Hospital Administration and Healthcare Management, International Business Management, Fintech Management, Business Analytics Management, Artificial Intelligence & Machine Learning Management, Logistics, Materials & Supply Chain Management, Blockchain Management, Digital Marketing Management, and Agribusiness Management."
+    },
+    {
+      "q": "Which companies recruit from DPU online programs?",
+      "a": "DPU online has 500+ hiring partners. Top recruiters include Tata Motors, TCS, Tech Mahindra, Birlasoft, EClerx, Exatech, EY, Chiefex, Team Computers, WeVois, NoBroker, Tracxn, Wipro, Infosys, HCL Technologies, Cognizant, Capgemini, Accenture, HDFC Bank, and ICICI Bank."
+    },
+    {
+      "q": "What is the EMI option for DPU online programs?",
+      "a": "EMI options vary by program: MBA — approximately ₹7,892/month; MCA — approximately ₹5,833/month; BBA — approximately ₹4,009/month. Zero-interest EMI options are available for select payment plans. Education loans are available through Avanse, InCred, Auxilo, ICICI Bank, Fibe, and Propelld. Loans up to ₹1,50,000 without collateral are available for online programs."
+    },
+    {
+      "q": "What is the eligibility for DPU online MBA?",
+      "a": "For DPU online MBA, you need a bachelor's degree in any discipline from a recognised university with a minimum of 50% aggregate marks (45% for reserved categories). There is no entrance exam — admission is direct based on your graduation marks. All streams are eligible — Science, Commerce, Arts, Engineering, etc."
+    },
+    {
+      "q": "What is the eligibility for DPU online BBA?",
+      "a": "For DPU online BBA, you need to have passed 10+2 (HSC) or an equivalent examination in any stream, with English as a compulsory subject, from a recognised national or state board. There is no minimum percentage requirement and no entrance exam — admission is direct."
+    },
+    {
+      "q": "Does DPU offer short-term certificate programs?",
+      "a": "Yes. DPU-COL offers two 6-month certificate programs: (1) Certificate Programme in Digital Marketing — for professionals, freshers, and entrepreneurs wanting industry-relevant digital marketing skills. Fee: ₹28,000. (2) Certificate Programme in Hospital and Healthcare Management — for healthcare professionals and aspiring hospital administrators. Fee: ₹28,000. Both require only a bachelor's degree or diploma for eligibility."
+    },
+    {
+      "q": "Is DPU online MBA better than MBA from a lesser-known offline college?",
+      "a": "For working professionals, DPU online MBA from a NAAC A++ institution with NIRF Top 50 ranking offers far better value than an offline MBA from an average B-school. The DPU brand is stronger, the fee is competitive, there is no career break, and the WES recognition makes it valid internationally. For most working professionals, it is the smarter career investment."
+    },
+    {
+      "q": "What is DPU's global alumni network like?",
+      "a": "Dr D.Y. Patil Vidyapeeth has a strong global alumni network of over 1,50,000 professionals spread across India and internationally. This alumni network is a significant advantage for DPU online students in terms of mentorship, networking, job referrals, and industry connections."
+    },
+    {
+      "q": "Can international students apply to DPU online programs?",
+      "a": "Yes. DPU online programs are open to international students, NRIs, and PIOs. International students pay USD 3,600 for MBA (USD 1,000 for 1st semester) and USD 2,700 for MCA (USD 750 for 1st semester). BBA international fee is USD 3,700 (USD 600 for 1st semester). NRI/PIO candidates must submit CV, address proof, valid visa, PR card, and passport copy. AIU equivalence certificate is required for degrees obtained outside India."
+    },
+    {
+      "q": "How do exams work at DPU online?",
+      "a": "All DPU online exams are online proctored and can be taken from home. You do not need to travel to any exam centre. The proctoring is done via a secure online system that monitors your exam session. This makes it extremely convenient for working professionals and students in Tier 2 and Tier 3 cities."
+    },
+    {
+      "q": "What is the DPU online MCA eligibility and what if I don't have a CS background?",
+      "a": "For DPU online MCA, you need a bachelor's degree in any discipline (B.E., B.Tech., B.Sc., B.Com., B.A., BCA, etc.) with minimum 50% marks (45% for reserved categories). Mathematics at 10+2 or graduation level is preferred but not mandatory. Non-CS graduates can still apply — the curriculum includes foundational computing and programming subjects in early semesters to bring all students to the same level."
+    },
+    {
+      "q": "What is the DEB Unique ID and how do I get it for DPU online admission?",
+      "a": "DEB Unique ID (also called ABC ID) is a mandatory identifier issued by the Academic Bank of Credits (ABC) for all UGC-DEB online programs. You can generate your DEB Unique ID for free at the National Academic Depository (NAD) portal at nad.digilocker.gov.in using your Aadhaar number. This ID is required at Step 1 of the DPU online admission process."
+    },
+    {
+      "q": "Is DPU online degree accepted by private sector employers?",
+      "a": "Yes. DPU's online degree from a NAAC A++ institution is widely accepted by private sector employers. The degree certificate does not mention 'online', so recruiters see a full DPU degree from one of India's top deemed universities. DPU's 500+ hiring partners including TCS, Wipro, Infosys, Accenture, EY, Deloitte, HDFC Bank, and ICICI Bank actively recruit DPU graduates."
+    },
+    {
+      "q": "What is the difference between DPU online MBA and a regular offline MBA?",
+      "a": "The core difference is flexibility and cost. DPU online MBA allows you to study on weekends while keeping your job, costs ₹1,89,400 total vs ₹2–10 lakhs per year for offline, and requires no entrance exam like CAT or CMAT. The degree certificate is identical — no mention of 'online'. Both are UGC-DEB approved and recognised by WES. For working professionals, the online MBA delivers the same academic credential at a fraction of the cost and without a career break."
+    },
+    {
+      "q": "How does DPU online learning compare to other online universities?",
+      "a": "DPU-COL stands out with NAAC A++ accreditation, NIRF Top 50 ranking, WES recognition, ASSOCHAM and AIU approvals, and 1,50,000+ alumni. Very few online programs in India match this combination of institutional credibility and accreditation stack. DPU also offers 15 MBA specialisations including unique offerings like Blockchain Management, Agribusiness Management, and Hospital Administration — far wider than most competitors."
+    },
+    {
+      "q": "Can I pursue DPU online MBA if I have a gap in education?",
+      "a": "Yes. DPU online MBA has no restriction on education gaps. As long as you hold a bachelor's degree with 50% aggregate marks (45% for reserved categories) from a recognised university, you can apply regardless of how many years have passed since graduation. There is no entrance exam, no GD/PI, and no work experience requirement. Direct admission based on graduation marks."
+    },
+    {
+      "q": "What happens if I miss a live class on weekend at DPU online?",
+      "a": "All live sessions at DPU online are recorded and made available on the LMS within 24 hours. If you miss a Saturday or Sunday class due to work or personal commitments, you can watch the recorded lecture at your convenience. There is no attendance penalty for missing live sessions, and you can access all recorded content throughout the duration of your program."
+    },
+    {
+      "q": "What is the duration of DPU online MBA and can it be extended?",
+      "a": "DPU online MBA is a 2-year program consisting of 4 semesters. Each semester is approximately 6 months long. The university allows a maximum period of 4 years (double the normal duration) to complete the program, so students who need more time due to personal or professional reasons can avail this flexibility without losing their enrollment."
+    },
+    {
+      "q": "Is work experience required for DPU online MBA admission?",
+      "a": "No. Work experience is not mandatory for DPU online MBA admission. Fresh graduates with a bachelor's degree in any discipline and minimum 50% marks (45% for reserved categories) can directly apply. There is no entrance exam and no GD/PI. That said, the program is designed to be most valuable for working professionals who can apply learnings in real-time at their workplace."
+    },
+    {
+      "q": "What are the unique specialisations that make DPU online MBA stand out?",
+      "a": "DPU online MBA offers several highly unique specialisations not commonly found at other online universities: Hospital Administration and Healthcare Management (ideal for medical sector professionals), Blockchain Management (for Web3 and fintech careers), Agribusiness Management (for agriculture and food industry professionals), AI & Machine Learning Management (for tech-business crossover roles), and Logistics, Materials & Supply Chain Management (for operations professionals)."
+    },
+    {
+      "q": "Does DPU online have a mobile app for learning?",
+      "a": "Yes. DPU Online LMS is accessible both on a web portal and a mobile app, allowing students to attend live classes, watch recorded lectures, submit assignments, access study materials, and participate in discussion forums — all from their smartphone. This makes learning truly flexible and location-independent for working professionals."
+    },
+    {
+      "q": "What is the total fee for DPU online MCA and what are the payment options?",
+      "a": "The total fee for DPU online MCA is ₹1,40,000. The 1st semester fee is ₹40,000. EMI option is available at approximately ₹5,833 per month. A one-time payment option of ₹1,33,000 is available for students who wish to pay upfront. Merit scholarship of ₹10,000 is available for MCA students who pay within 15 days. International students pay USD 2,700 (USD 750 for 1st semester)."
+    },
+    {
+      "q": "What is the total fee for DPU online BBA and what are the payment options?",
+      "a": "The total fee for DPU online BBA is ₹1,92,400 for a 4-year program (8 semesters). The 1st semester fee is ₹35,000. EMI option is available at approximately ₹4,009 per month. One-time payment option of ₹1,82,780 is available. Merit scholarship of ₹5,000 is available for BBA students who pay within 15 days. International students pay USD 3,700 (USD 600 for 1st semester)."
+    },
+    {
+      "q": "How many specialisations does DPU online MCA offer?",
+      "a": "DPU online MCA offers 5 cutting-edge specialisations: Artificial Intelligence & ML, Blockchain Technology, Digital Marketing, Fintech, and Business Analytics. All specialisations are priced at ₹1,40,000 total. These specialisations are designed for future-facing technology careers."
+    },
+    {
+      "q": "How many specialisations does DPU online BBA offer?",
+      "a": "DPU online BBA offers 9 specialisations: IT and System Management, International Business Management, Retail Management, Banking Financial Services and Insurance Management (BFSI), Shipping and Logistics Management, Marketing Management, Human Resource Management, Finance Management, and E-commerce Management. All specialisations are priced at ₹1,92,400 total for the 4-year program."
+    },
+    {
+      "q": "What certificate programs does DPU-COL offer?",
+      "a": "DPU-COL offers two 6-month certificate programs: (1) Certificate Programme in Digital Marketing — for working professionals, freshers, and entrepreneurs wanting industry-relevant digital skills. Fee: ₹28,000 (International: USD 625). (2) Certificate Programme in Hospital and Healthcare Management — for healthcare professionals and aspiring hospital administrators. Fee: ₹28,000 (International: USD 625). Both require only a bachelor's degree or diploma and have no entrance exam."
+    },
+    {
+      "q": "Is DPU online certificate programme in digital marketing worth it?",
+      "a": "Yes. DPU's Certificate Programme in Digital Marketing is a 6-month, ₹28,000 program backed by NAAC A++ institution. It covers SEO, SEM, social media marketing, Google Ads, content marketing, and analytics — tools essential for modern marketing careers. It is particularly valuable for freshers wanting a quick industry credential, working professionals wanting to upskill, and entrepreneurs wanting to market their own businesses."
+    },
+    {
+      "q": "What is DPU's NIRF ranking and why does it matter?",
+      "a": "Dr D.Y. Patil Vidyapeeth is ranked among the Top 50 Universities in India by NIRF (National Institutional Ranking Framework), which is India's official government-published university ranking system by the Ministry of Education. A Top 50 NIRF ranking means DPU's degrees carry strong credibility with employers, government bodies, and academic institutions across India and internationally."
+    },
+    {
+      "q": "Can a student from a Tier 2 or Tier 3 city study at DPU online?",
+      "a": "Yes. DPU online is completely location-independent. Students from any city, town, or village across India can enroll without relocation. All classes happen online on weekends via the LMS. Exams are online proctored from home. Documents are submitted digitally. DPU-COL currently serves students from pan-India including metros, Tier 2 and Tier 3 cities — no travel or campus visit is required at any point."
+    },
+    {
+      "q": "What careers are available after DPU online MBA in Hospital Administration?",
+      "a": "After DPU online MBA in Hospital Administration and Healthcare Management, graduates can work as: Hospital Administrator, Healthcare Manager, Clinical Operations Manager, Health Services Director, Medical Practice Manager, Healthcare Consultant, Patient Services Manager, Quality Assurance Manager in healthcare, and Health Policy Analyst. This is one of DPU's most unique specialisations given its strong medical and healthcare ecosystem in Pune."
+    },
+    {
+      "q": "How is DPU's placement support structured for online students?",
+      "a": "DPU-COL provides end-to-end placement support: (1) Career exploration counselling to identify the right roles and industries. (2) Resume building and LinkedIn profile optimisation workshops. (3) Placement registration with DPU's 500+ hiring partner network. (4) Personalised placement guidance from career counsellors. (5) Live placement drives with top recruiters including Tata Motors, TCS, EY, Tech Mahindra, HDFC Bank, and more. Average salary after DPU online MBA is ₹4–9 LPA depending on specialisation and prior experience."
+    },
+    {
+      "q": "Does DPU online MBA have a specialisation in Supply Chain and Logistics?",
+      "a": "Yes. DPU online MBA offers Logistics, Materials & Supply Chain Management as a dedicated specialisation. This is ideal for professionals working in logistics companies, manufacturing, retail supply chains, warehousing, and e-commerce operations. The total fee is ₹1,89,400 with EMI options. No entrance exam is required."
+    },
+    {
+      "q": "What makes DPU online BBA unique compared to other online BBA programs?",
+      "a": "DPU online BBA is unique because it is offered by a NAAC A++ deemed university with NIRF Top 50 ranking — very rare for an online BBA program. It offers 9 specialisations including Shipping and Logistics Management, BFSI, and E-commerce Management that are not commonly offered online. The program spans 4 years (8 semesters) providing a comprehensive business education. The degree certificate is identical to the on-campus DPU BBA — no mention of online — and is UGC-DEB approved."
+    }
+  ],
+  "contact": {
+    "phone_toll_free": "1800-210-0959",
+    "phone_admissions": "+91-20-2780-7000",
+    "website": "https://www.dypatilonline.com/",
+    "email": "admissions.col@dpu.edu.in"
+  }
+}

@@ -1,0 +1,1127 @@
+{
+  "college": "Amity University Online",
+  "short_name": "amity",
+  "brand": "Amity University",
+  "mode_focus": "online",
+  "established": 2005,
+  "type": "Private Deemed University — UGC-Entitled Online Programs",
+  "accreditation": ["NAAC A+", "UGC-Entitled", "WES Recognised", "AICTE"],
+  "description": "Amity University Online is India's first UGC-approved online university, offering globally recognized undergraduate, postgraduate, and certificate programs. Designed for students and working professionals, it provides the flexibility to pursue higher education and career growth while managing personal and professional commitments.",
+
+  "campuses": [
+    "Amity University Noida — Main Campus, Uttar Pradesh",
+    "Amity University Mumbai — Maharashtra",
+    "Amity University Jaipur — Rajasthan",
+    "Amity University Kolkata — West Bengal"
+  ],
+
+  "unique_selling_points": [
+    "India's first UGC-approved online university — pioneer and most trusted online degree provider",
+    "NAAC A+ accredited — among the highest-rated private universities in India",
+    "WES Canada recognised — degree valid for immigration and international employment",
+    "Same Amity degree certificate as on-campus — no 'online' mention on the certificate",
+    "No entrance exam — direct admission for all programs",
+    "Dual specialisation available for MBA — unique differentiator among online programs",
+    "AI-powered personal tutor AMI — always available for doubt-clearing",
+    "Industry collaborations with TCS, HCL, Medaversity, PayTm, KPMG for specialised programs",
+    "250,000+ global alumni network — strong for career networking and referrals",
+    "0% interest EMI on all programs — most affordable flexible payment in the premium segment"
+  ],
+
+  "documents_required": [
+    "Class 10 mark sheet and passing certificate",
+    "Class 12 mark sheet and passing certificate",
+    "All semester/year-wise graduation mark sheets",
+    "Graduation degree or provisional certificate",
+    "Government-issued photo ID proof (Aadhaar / PAN / Passport / Voter ID)",
+    "Recent passport-size photograph",
+    "Caste/category certificate (if applicable for reserved category)",
+    "Disability certificate (if applicable for Divyang concession)",
+    "Service ID or appointment letter (for defence/government employee scholarship)",
+    "AIU equivalence certificate (for international/SAARC graduates only)",
+    "Sports achievement certificate (if applying for sports scholarship)"
+  ],
+
+  "online_courses": {
+
+    "masters": [
+
+      {
+        "name": "MBA (Master of Business Administration)",
+        "duration": "2 years (4 semesters)",
+        "fee_total": "₹2,25,000",
+        "dual_specialisations_fees": "₹3,29,200",
+        "dual_specialisations_fees_one_time_payment": "₹3,02,680",
+        "dual_specialisations_fees_per_semester": "₹82,300",
+        "dual_specialisations_fees_emi_option": "₹13,023/month with 0% interest",
+        "fee_one_time_payment": "₹2,07,000",
+        "fee_annual": "₹1,06,880",
+        "fee_per_sem": "₹56,300 per semester",
+        "emi_available": true,
+        "emi_options": "₹8,906/month with 0% interest",
+        "specialisations": [
+          "Business Analytics",
+          "Data Science",
+          "Digital Marketing Management",
+          "Entrepreneurship and Leadership Management",
+          "Finance and Accounting Management",
+          "Human Resource Management",
+          "Information Technology Management",
+          "International Business Management",
+          "International Finance (ACCA)",
+          "Marketing and Sales Management",
+          "Production and Operations Management",
+          "Hospital and Healthcare Management",
+          "Construction Project Management",
+          "General Management"
+        ],
+        "dual_specialisations": [
+          "Finance and Accounting Management",
+          "Marketing and Sales Management",
+          "Human Resource Management",
+          "Business Analytics",
+          "Production and Operations Management",
+          "Digital Marketing Management"
+        ],
+        "dual_specialisations_wise_fees": {
+          "Finance and Accounting Management":    "₹3,29,200",
+          "Marketing and Sales Management":       "₹3,29,200",
+          "Human Resource Management":            "₹3,29,200",
+          "Business Analytics":                   "₹3,29,200",
+          "Production and Operations Management": "₹3,29,200",
+          "Digital Marketing Management":         "₹3,29,200"
+        },
+        "specialisation_wise_fees": {
+          "Business Analytics":                        "₹2,25,000",
+          "Data Science":                              "₹2,25,000",
+          "Digital Marketing Management":              "₹2,25,000",
+          "Entrepreneurship and Leadership Management":"₹2,25,000",
+          "Finance and Accounting Management":         "₹2,25,000",
+          "Human Resource Management":                "₹2,25,000",
+          "Information Technology Management":        "₹2,25,000",
+          "International Business Management":        "₹2,25,000",
+          "Marketing and Sales Management":            "₹2,25,000",
+          "Production and Operations Management":     "₹2,25,000",
+          "General Management":                       "₹2,25,000",
+          "International Finance (ACCA)":              "₹3,29,000",
+          "Hospital and Healthcare Management":        "₹3,29,000",
+          "Construction Project Management":           "₹4,49,000"
+        },
+        "collaborated_programs": [
+          "MBA in Hospital and Healthcare Management in collaboration with Medaversity"
+        ],
+        "curriculum": {
+          "semester_1": [
+            "Managerial Economics", "Statistics for Management",
+            "Professional Communication", "Accounting for Managers", "Marketing Management"
+          ],
+          "semester_2": [
+            "Legal Aspects of Business", "Business Research Methods",
+            "Financial Management", "Human Resource Management",
+            "Conflict Resolution and Management"
+          ],
+          "semester_3": [
+            "Strategic Management", "Minor Project", "Professional Ethics",
+            "Specialization Elective 1", "Specialization Elective 2",
+            "Specialization Elective 3", "Specialization Elective 4"
+          ],
+          "semester_4": [
+            "Major Project", "Management in Action Social Economic and Ethical Issues",
+            "Digital Marketing", "Specialization Elective 1", "Specialization Elective 2"
+          ]
+        },
+        "eligibility": {
+          "indian_students": "Graduation in any discipline with at least 40% marks. Candidates scoring below 40% must qualify through an admission test. Proficiency in English is mandatory.",
+          "foreign_students": "Graduation from a recognised university. Certificate of Equivalence issued by the Association of Indian Universities (AIU) is mandatory."
+        },
+        "entrance_exam": "None — Direct admission based on graduation marks",
+        "ideal_for": [
+          "Fresh graduates and working professionals seeking a management qualification",
+          "Entrepreneurs managing or scaling businesses who need structured business education",
+          "Aspirants seeking careers in Finance, Marketing, Sales, HR, and Operations"
+        ],
+        "careers": [
+          "Business Analyst", "Marketing Associate", "Financial Analyst",
+          "Operations Executive", "Product Manager", "Marketing Manager",
+          "Operations Manager", "HR Manager", "Project Manager"
+        ],
+        "highlights": [
+          "No entrance exam — direct admission",
+          "Weekend live classes (Saturday and Sunday)",
+          "Same degree as regular MBA — no online mention on certificate",
+          "Industry mentorship program included",
+          "250,000+ global learner and alumni network",
+          "Placement assistance with AI-powered resume builder",
+          "Dual specialisation available in 6 combinations — unique in online MBA"
+        ]
+      },
+
+      {
+        "name": "MCA (Master of Computer Applications)",
+        "duration": "2 years (4 semesters)",
+        "fee_total": "₹1,99,000",
+        "fee_one_time_payment": "₹1,83,080",
+        "fee_annual": "₹94,530",
+        "fee_per_sem": "₹49,800 per semester",
+        "emi_available": true,
+        "emi_options": "₹7,877/month with 0% interest",
+        "specialisations": [
+          "Fintech and AI",
+          "Machine Learning and Artificial Intelligence",
+          "Cybersecurity",
+          "Software Engineering",
+          "Blockchain Technology and Management"
+        ],
+        "specialisation_wise_fees": {
+          "Fintech and AI":                              "₹2,75,000",
+          "Machine Learning and Artificial Intelligence": "₹2,75,000",
+          "Cybersecurity":                               "₹2,75,000",
+          "Software Engineering":                        "₹2,75,000",
+          "Blockchain Technology and Management":        "₹1,99,000"
+        },
+        "collaborated_programs": [
+          "MCA Cyber Security in collaboration with HCL Tech",
+          "MCA Software Engineering in collaboration with HCL Tech",
+          "MCA Machine Learning and Artificial Intelligence in collaboration with TCS ION"
+        ],
+        "curriculum": {
+          "semester_1": [
+            "Professional Communication", "Core Java",
+            "Advanced Database Management Systems",
+            "Advanced Software Engineering Principles",
+            "Graph Theory and Combinatorics"
+          ],
+          "semester_2": [
+            "Research Methodology", "Data Structures and Algorithm Design",
+            "Cognitive Analytics and Social Skills for Professional",
+            "Network Security and Cryptography"
+          ],
+          "semester_3": [
+            "Unix/Linux Programming", "Seminar (Evaluation)",
+            "Cloud Infrastructure and Services", "Quantitative Aptitude", "Professional Ethics"
+          ],
+          "semester_4": [
+            "Augmented Reality and Virtual Reality",
+            "Blockchain Technology and Management: Business Management",
+            "Blockchain Technology and Management: Technical Development",
+            "Elective Courses (General)", "Machine Learning",
+            "Machine Learning and Artificial Intelligence"
+          ]
+        },
+        "eligibility": {
+          "indian_students": "A bachelor's degree is required; candidates with a BCA or equivalent qualification will be given preference. Candidates with a bachelor's degree in Science, Commerce, or Arts must have studied Mathematics at the 10+2 level. Applicants without Mathematics may apply after completing the prescribed bridge course.",
+          "foreign_students": "Bachelor's degree required; BCA or equivalent preferred. English proficiency mandatory. AIU Equivalence Certificate required."
+        },
+        "entrance_exam": "None",
+        "ideal_for": [
+          "Fresh graduates and final-year students aspiring for careers in software and computer industry",
+          "Working professionals seeking to enhance expertise in computer technology",
+          "Individuals interested in IT, Financial Services, AI, and Cybersecurity"
+        ],
+        "careers": [
+          "Junior Software Developer", "System Analyst", "Technical Support Engineer",
+          "Web Developer", "Network Administrator", "Software Engineer",
+          "Database Administrator", "IT Project Manager", "IT Consultant",
+          "Quality Assurance Analyst"
+        ],
+        "highlights": [
+          "Industry collaboration with HCL Tech and TCS ION for specialised MCA programs",
+          "No entrance exam — direct admission",
+          "Weekend live classes — zero career break",
+          "Covers emerging tech: AI, ML, Cybersecurity, Blockchain, Fintech",
+          "UGC-entitled degree — valid for government jobs and UPSC"
+        ]
+      },
+
+      {
+        "name": "M.Com (Master of Commerce)",
+        "duration": "2 years (4 semesters)",
+        "fee_total": "₹1,50,000",
+        "fee_one_time_payment": "₹1,38,000",
+        "fee_annual": "₹71,250",
+        "fee_per_sem": "₹37,500 per semester",
+        "emi_available": true,
+        "emi_options": "₹5,938/month with 0% interest",
+        "specialisations": [
+          "Financial Technology",
+          "Financial Management"
+        ],
+        "specialisation_wise_fees": {
+          "Financial Technology": "₹1,50,000",
+          "Financial Management":  "₹1,50,000"
+        },
+        "curriculum": {
+          "semester_1": [
+            "Advanced Financial Accounting", "Managerial Economics",
+            "Financial Management", "Statistics for Management", "Professional Communication"
+          ],
+          "semester_2": [
+            "Risk Management", "Business Research Methods",
+            "Cognitive Analytics and Social Skills for Professional",
+            "Security Analysis and Portfolio Management", "Financial Engineering"
+          ],
+          "semester_3": [
+            "Financial Reporting and Decision Making", "Minor Project", "Professional Ethics"
+          ],
+          "semester_4": ["Treasury Management", "Dissertation"]
+        },
+        "eligibility": {
+          "indian_students": "10th Class Certificate, 12th Class Certificate, Graduation in any discipline (Diploma qualifications are not accepted).",
+          "foreign_students": "O Level Certificate, A Level Certificate. Graduation from a recognised university with a minimum of 36 months of executive work experience. AIU Equivalence Certificate required."
+        },
+        "entrance_exam": "None",
+        "ideal_for": [
+          "Graduates and final-year students aspiring for careers in finance and fintech",
+          "Professionals and entrepreneurs seeking to strengthen financial management skills",
+          "Professionals in banking, financial services, insurance, and allied sectors"
+        ],
+        "careers": [
+          "Financial Analyst", "Credit Analyst", "Investment Banking Analyst",
+          "Junior Auditor", "Financial Planner", "Financial Manager",
+          "Corporate Controller", "Treasury Manager", "Financial Consultant",
+          "Accounting Manager"
+        ],
+        "highlights": [
+          "No entrance exam — direct admission",
+          "Specialisation in Financial Technology — future-focused curriculum",
+          "Weekend live classes — study without leaving your job",
+          "Most affordable Amity master's program",
+          "UGC-entitled degree — valid for government jobs and PSU recruitment"
+        ]
+      },
+
+      {
+        "name": "MA (Master of Arts)",
+        "duration": "2 years (4 semesters)",
+        "emi_available": true,
+        "specialisations": [
+          "Journalism and Mass Communication",
+          "Public Policy and Governance"
+        ],
+        "specialisation_wise_fees": {
+          "Journalism and Mass Communication": {
+            "fee_total": "₹1,90,000",
+            "fee_one_time_payment": "₹1,74,800",
+            "fee_annual": "₹90,250",
+            "fee_per_sem": "₹47,500 per semester"
+          },
+          "Public Policy and Governance": {
+            "fee_total": "₹1,50,000",
+            "fee_one_time_payment": "₹1,38,000",
+            "fee_annual": "₹71,250",
+            "fee_per_sem": "₹37,500 per semester"
+          }
+        },
+        "emi_options": "₹7,521/month with 0% interest",
+        "curriculum": {
+          "semester_1": [
+            "Mass Communication Theory and Practice", "Writing Analysis for Print",
+            "Visualization and Media Design", "Photography Concepts and Practice",
+            "Professional Communication"
+          ],
+          "semester_2": [
+            "Marketing Management", "Development Communication: Theory and Practice",
+            "Media Ethics, Laws, and Governance", "Investigative Journalism",
+            "Cognitive Analytics and Social Skills for Professional"
+          ],
+          "semester_3": [
+            "Media Research and Application", "New Media and Digital Technology",
+            "Financial Journalism", "Basics of Video Editing", "Professional Ethics"
+          ],
+          "semester_4": [
+            "Digital Marketing", "Political Communication",
+            "Gender, Human Rights, and Media", "Dissertation",
+            "Media, CSR, and Sustainable Development"
+          ]
+        },
+        "eligibility": {
+          "indian_students": "Graduation in any discipline with a minimum of 40% marks. Candidates below 40% must qualify through an admission test. Proficiency in English is required.",
+          "foreign_students": "O Level Certificate, A Level Certificate. Bachelor's Degree from a recognised university. AIU Equivalence Certificate if applicable."
+        },
+        "entrance_exam": "None",
+        "ideal_for": [
+          "Graduates or final-year students seeking a postgraduate degree in media or policy",
+          "Professionals seeking promotion in media, PR, advertising, or public sector",
+          "Journalists, editors, policy analysts seeking formal postgraduate credentials"
+        ],
+        "careers": [
+          "Content Writer", "Social Media Coordinator", "Research Assistant",
+          "Public Relations Specialist", "Marketing Coordinator",
+          "Human Resources Generalist", "Journalist", "Event Coordinator",
+          "Communications Manager", "Editor"
+        ],
+        "highlights": [
+          "Two distinct specialisations — Journalism & Mass Communication and Public Policy & Governance",
+          "No entrance exam — direct admission",
+          "Weekend live classes — study without leaving your job",
+          "Journalism specialisation fee: ₹1,90,000 | Public Policy fee: ₹1,50,000",
+          "UGC-entitled degree — valid for government jobs"
+        ]
+      },
+
+      {
+        "name": "M.Sc (Data Science)",
+        "duration": "2 years (4 semesters)",
+        "fee_total": "₹2,75,000",
+        "fee_one_time_payment": "₹2,53,000",
+        "fee_annual": "₹1,30,630",
+        "fee_per_sem": "₹68,800 per semester",
+        "emi_available": true,
+        "emi_options": "₹10,885/month with 0% interest",
+        "specialisations": ["Data Science"],
+        "curriculum": {
+          "semester_1": [
+            "Probability and Statistical Structures", "Programming with Python",
+            "Data Science", "Data Warehousing and Mining", "Professional Communication"
+          ],
+          "semester_2": [
+            "Linear Algebra and Matrices", "Data Science with R", "Data Engineering",
+            "Business Analytics", "Data Visualization",
+            "Cognitive Analytics and Social Skills for Professional"
+          ],
+          "semester_3": [
+            "Optimization Techniques", "Machine Learning and Deep Learning",
+            "Natural Language Processing", "Big Data Analytics", "Artificial Intelligence",
+            "Data Science Product Development", "Big Data and Analytics using R",
+            "Minor Project", "Professional Ethics"
+          ],
+          "semester_4": ["Project Work and Internship"]
+        },
+        "eligibility": {
+          "indian_students": "Bachelor's degree in any Science discipline from a recognised university.",
+          "foreign_students": "Contact admissions for details."
+        },
+        "entrance_exam": "None",
+        "ideal_for": [
+          "Professionals looking to build or accelerate careers in data science, analytics, and AI"
+        ],
+        "careers": [
+          "Data Analyst", "Junior Data Scientist", "Data Engineer",
+          "Business Intelligence Analyst", "Research Assistant", "Data Scientist",
+          "Data Mining Specialist", "Machine Learning Engineer",
+          "Database Administrator", "Statistical Analyst"
+        ],
+        "highlights": [
+          "Comprehensive data science curriculum: Python, R, ML, Deep Learning, NLP, Big Data, AI",
+          "No entrance exam — direct admission",
+          "Weekend live classes — full-time job compatible",
+          "Covers end-to-end data science pipeline from statistics to AI product development",
+          "UGC-entitled degree — valid for government and private sector roles"
+        ]
+      }
+
+    ],
+
+    "bachelors": [
+
+      {
+        "name": "BBA (Bachelor of Business Administration)",
+        "duration": "3 years (6 semesters)",
+        "fee_total": "₹1,99,000",
+        "fee_one_time_payment": "₹1,75,120",
+        "fee_annual": "₹63,020",
+        "fee_per_sem": "₹33,200 per semester",
+        "emi_available": true,
+        "emi_options": "₹7,877/month with 0% interest",
+        "specialisations": [
+          "Data Analytics",
+          "Travel and Tourism Management"
+        ],
+        "specialisation_wise_fees": {
+          "Data Analytics":              "₹2,50,000",
+          "Travel and Tourism Management":"₹1,99,000"
+        },
+        "collaborated_programs": [
+          "BBA Data Analytics in collaboration with HCL Tech",
+          "BBA with Professional Certificate in Business Analytics in collaboration with KPMG"
+        ],
+        "curriculum": {
+          "semester_1": [
+            "Accounting Fundamentals", "Principles of Marketing",
+            "Management Foundation", "Business Statistics", "Business Communication"
+          ],
+          "semester_2": [
+            "Fundamentals of Human Resource Management",
+            "Fundamentals of Financial Management",
+            "Individual Excellence and Social Dynamics",
+            "IT Applications in Business", "Environmental Studies"
+          ],
+          "semester_3": [
+            "Principles of Organizational Behaviour",
+            "Essentials of Production and Operations Management",
+            "Research Methods for Managers", "Cross-Cultural Management",
+            "Financial Markets and Services"
+          ],
+          "semester_4": [
+            "Operations Research", "Principles of Consumer Behaviour",
+            "Fundamentals of Entrepreneurship", "Sales and Distribution Management",
+            "Fundamentals of Project Management"
+          ],
+          "semester_5": [
+            "Marketing in the Digital Age", "Business Strategy", "Professional Ethics",
+            "Managing Customer Relationships (Elective 1)",
+            "Financial Planning (Elective 2)", "Quality Management (Elective 3)"
+          ],
+          "semester_6": [
+            "Fundamentals of International Human Resource Management",
+            "Brand Management", "Fundamentals of Retailing", "Dissertation"
+          ]
+        },
+        "eligibility": {
+          "indian_students": "10th Class Certificate and 12th Class Certificate from a recognised board. Basic English proficiency required.",
+          "foreign_students": "O Level Certificate, A Level Certificate. AIU Equivalence Certificate required for students with foreign education."
+        },
+        "entrance_exam": "None — Direct admission",
+        "ideal_for": [
+          "Fresh 10+2 pass-outs seeking a career in business management",
+          "Entrepreneurs aiming to strengthen their business management skills",
+          "Aspirants interested in HR, Banking, Law, and Accounting from a business perspective"
+        ],
+        "careers": [
+          "Management Trainee", "Financial Analyst", "Marketing Coordinator",
+          "Operations Executive", "Business Development Associate",
+          "Operations Manager", "Marketing Manager", "Business Analyst",
+          "Human Resources Manager", "Financial Controller"
+        ],
+        "highlights": [
+          "Industry collaboration with HCL Tech and KPMG for Data Analytics specialisation",
+          "No entrance exam — direct admission for 12th pass students",
+          "Weekend live classes — compatible with work or other commitments",
+          "6-semester comprehensive curriculum covering all core business functions",
+          "UGC-entitled degree from Amity — recognized by government and private employers"
+        ]
+      },
+
+      {
+        "name": "B.Com (Bachelor of Commerce)",
+        "duration": "3 years (6 semesters)",
+        "fee_total": "₹1,15,000",
+        "fee_one_time_payment": "₹1,01,200",
+        "fee_annual": "₹36,420",
+        "fee_per_sem": "₹19,200 per semester",
+        "emi_available": true,
+        "emi_options": "₹4,552/month with 0% interest",
+        "specialisations": [
+          "International Finance and Accounting"
+        ],
+        "specialisation_wise_fees": {
+          "International Finance and Accounting": "₹2,75,000"
+        },
+        "curriculum": {
+          "semester_1": [
+            "Business Mathematics I", "Financial Accounting I",
+            "Mercantile Law", "Environmental Studies", "Business Communication"
+          ],
+          "semester_2": [
+            "Business Mathematics II", "Financial Accounting II",
+            "Fundamentals of Corporate Law", "Macroeconomics", "Principles of Marketing"
+          ],
+          "semester_3": [
+            "Individual Excellence and Social Dynamic", "Corporate Accounting I",
+            "Cost Accounting", "Direct Tax I", "Business Statistics"
+          ],
+          "semester_4": [
+            "Auditing", "Corporate Accounting II", "Direct Tax II",
+            "Management Accounting", "Research Methodology"
+          ],
+          "semester_5": [
+            "Business Organisation", "Computerized Accounting System",
+            "Financial Reporting", "Fundamentals of Financial Management",
+            "Indian Economy", "Professional Ethics"
+          ],
+          "semester_6": [
+            "Ethics and Corporate Governance", "Major Project",
+            "Corporate Tax Planning", "International Financial Management",
+            "Investment Analysis and Portfolio Management"
+          ]
+        },
+        "eligibility": {
+          "indian_students": "10th Class Certificate and 12th Class Certificate from a recognised board.",
+          "foreign_students": "O Level Certificate, A Level Certificate. AIU Equivalence Certificate required."
+        },
+        "entrance_exam": "None",
+        "ideal_for": [
+          "10+2 pass candidates aspiring for careers in finance, accounting, and commerce",
+          "Candidates seeking skills in financial management, accounting, and business law"
+        ],
+        "careers": [
+          "Financial Analyst", "Credit Analyst", "Accounting Executive",
+          "Tax Consultant", "Auditor", "Financial Planner",
+          "Banking Officer", "Investment Analyst", "Accounts Manager"
+        ],
+        "highlights": [
+          "Most affordable Amity bachelor's program at ₹1,15,000 total",
+          "No entrance exam — direct admission for 12th pass students",
+          "6-semester curriculum covering accounting, tax, auditing, and financial management",
+          "International Finance and Accounting specialisation available at ₹2,75,000",
+          "UGC-entitled degree — same value as on-campus B.Com"
+        ]
+      },
+
+      {
+        "name": "BCA (Bachelor of Computer Applications)",
+        "duration": "3 years (6 semesters)",
+        "fee_total": "₹1,75,000",
+        "fee_one_time_payment": "₹1,54,000",
+        "fee_annual": "₹55,420",
+        "fee_per_sem": "₹29,200 per semester",
+        "emi_available": true,
+        "emi_options": "₹6,927/month with 0% interest",
+        "specialisations": [
+          "Fintech and AI",
+          "Data Engineering",
+          "Software Engineering",
+          "Data Analytics",
+          "Cloud Security",
+          "Data Science"
+        ],
+        "specialisation_wise_fees": {
+          "Fintech and AI":     "₹2,75,000",
+          "Data Engineering":   "₹2,50,000",
+          "Software Engineering":"₹2,50,000",
+          "Data Analytics":     "₹2,50,000",
+          "Cloud Security":     "₹2,50,000",
+          "Data Science":       "₹1,75,000"
+        },
+        "collaborated_programs": [
+          "BCA Financial Technology and AI in collaboration with PayTm",
+          "BCA Data Engineering in collaboration with HCL Tech",
+          "BCA Software Engineering in collaboration with HCL Tech",
+          "BCA Data Analytics in collaboration with TCS ION",
+          "BCA Cloud and Security in collaboration with TCS ION"
+        ],
+        "curriculum": {
+          "semester_1": [
+            "Computer and Information Technology", "Basic Mathematics I",
+            "Programming in C", "Business Communication", "Human Computer Interaction"
+          ],
+          "semester_2": [
+            "Data Structure using C", "Operating System Concepts",
+            "Individual Excellence and Social Dynamic",
+            "Environmental Studies", "Software Engineering and Modeling"
+          ],
+          "semester_3": [
+            "Computational Statistics", "Introduction to Database Management Systems",
+            "Green Computing", "Network Basics",
+            "Object Oriented Programming Using Java"
+          ],
+          "semester_4": [
+            "Unix Operating System and Shell Programming", "Python Programming",
+            "Cyber and Information Security",
+            "Fundamental of Cloud Computing and Enterprise",
+            "Fundamentals of Digital Marketing", "IT Project Management"
+          ],
+          "semester_5": [
+            "Professional Ethics", "Introduction to Artificial Intelligence",
+            "Fundamentals of E-Commerce", "Data Warehousing and Mining",
+            "Internet of Things", "Introduction to Enterprise Resource Planning"
+          ],
+          "semester_6": [
+            "Major Project", "Blockchain Technologies", "Human Resource Management",
+            "Introduction to Data Science", "Introduction to e-Governance"
+          ]
+        },
+        "eligibility": {
+          "indian_students": "10th Class Certificate and 12th Class Certificate from a recognised board.",
+          "foreign_students": "Secondary School Certificate, Senior Secondary School Certificate, AIU Equivalence Certificate."
+        },
+        "entrance_exam": "None",
+        "ideal_for": [
+          "10+2 pass students aspiring for a career in Computer Applications",
+          "Aspirants seeking careers as Programmers, Security Analysts, Network Engineers, or Data Scientists"
+        ],
+        "careers": [
+          "Junior Software Developer", "System Analyst", "Technical Support Engineer",
+          "Web Developer", "Network Administrator", "Software Engineer",
+          "Database Administrator", "IT Project Manager", "IT Consultant",
+          "Quality Assurance Analyst"
+        ],
+        "highlights": [
+          "Industry collaboration with PayTm, HCL Tech, and TCS ION — 5 specialised tracks",
+          "No entrance exam — direct admission for 12th pass students",
+          "6 specialisations at different price points: Fintech AI (₹2,75,000) to Data Science (₹1,75,000)",
+          "Weekend live classes — fully compatible with work",
+          "UGC-entitled degree — recognized by government and private sector employers"
+        ]
+      },
+
+      {
+        "name": "BA (Bachelor of Arts)",
+        "duration": "3 years (6 semesters)",
+        "fee_total": "₹1,15,000",
+        "fee_one_time_payment": "₹1,01,200",
+        "fee_annual": "₹36,420",
+        "fee_per_sem": "₹19,200 per semester",
+        "emi_available": true,
+        "emi_options": "₹4,552/month with 0% interest",
+        "specialisations": [
+          "Sociology",
+          "Political Science",
+          "English",
+          "Economics"
+        ],
+        "specialisation_wise_fees": {
+          "Sociology":        "₹1,15,000",
+          "Political Science": "₹1,15,000",
+          "English":          "₹1,15,000",
+          "Economics":        "₹1,15,000"
+        },
+        "regional_medium_specialisations": {
+          "note": "BA available in regional language medium at reduced fees",
+          "Kannada Medium":   "₹90,000",
+          "Malayalam Medium": "₹90,000",
+          "Hindi Medium":     "₹90,000",
+          "Telugu Medium":    "₹90,000",
+          "Tamil Medium":     "₹90,000"
+        },
+        "curriculum": {
+          "semester_1": [
+            "Foundations of Social Sciences", "Introduction to Economics",
+            "English Communication and Writing", "Environmental Studies"
+          ],
+          "semester_2": [
+            "Indian Society and Culture", "Micro and Macroeconomics",
+            "Political Theory and Concepts", "Individual Excellence and Social Dynamic"
+          ],
+          "semester_3": [
+            "Sociology of Development", "Indian Political System",
+            "Economic Thought and Policy", "Research Methods in Social Sciences"
+          ],
+          "semester_4": [
+            "International Relations", "Comparative Political Systems",
+            "Labour Economics and Industrial Relations", "Professional Ethics"
+          ],
+          "semester_5": [
+            "Gender Studies and Social Inequality", "Public Administration",
+            "Development Economics", "Communication and Media"
+          ],
+          "semester_6": [
+            "Dissertation / Major Project", "Contemporary Social Issues",
+            "Political Economy", "Advanced English Writing and Editing"
+          ]
+        },
+        "eligibility": {
+          "indian_students": "10th Class Certificate and 12th Class Certificate from a recognised board. Non-English medium applicants must have completed at least 3 years of education in English medium.",
+          "foreign_students": "O Level Certificate, A Level Certificate. Certificate of Equivalence issued by the Association of Indian Universities (AIU)."
+        },
+        "entrance_exam": "None",
+        "ideal_for": [
+          "10+2 pass candidates aspiring for careers in Economics, Sociology, English, or Political Science",
+          "Students wanting a flexible degree while working or managing other commitments"
+        ],
+        "careers": [
+          "Public Relations Specialist", "Marketing Coordinator",
+          "Human Resources Generalist", "Journalist", "Event Coordinator",
+          "Communications Manager", "Human Resources Manager",
+          "Public Relations Manager", "Editor", "Policy Analyst"
+        ],
+        "highlights": [
+          "Available in 5 regional language mediums — Kannada, Malayalam, Hindi, Telugu, Tamil at ₹90,000",
+          "No entrance exam — direct admission for 12th pass students",
+          "4 specialisations: Sociology, Political Science, English, Economics — all at ₹1,15,000",
+          "Weekend live classes — zero disruption to daily life",
+          "UGC-entitled degree — most affordable Amity bachelor's program alongside B.Com"
+        ]
+      },
+
+      {
+        "name": "BA (Journalism and Mass Communication)",
+        "duration": "3 years (6 semesters)",
+        "fee_total": "₹1,90,000",
+        "fee_one_time_payment": "₹1,67,200",
+        "fee_per_sem": "₹31,700 per semester",
+        "emi_available": true,
+        "emi_options": "₹7,521/month with 0% interest",
+        "specialisations": ["Journalism and Mass Communication"],
+        "curriculum": {
+          "semester_1": [
+            "Mass Communication Models and Theory", "Print Journalism",
+            "Graphics and Visual Communication", "Business Communication"
+          ],
+          "semester_2": [
+            "Introduction to Radio and Audio Technique",
+            "Photography Theory and Practice",
+            "Media Ethics and Laws", "Environmental Studies"
+          ],
+          "semester_3": [
+            "Advertising Concepts", "Introduction to Television Production",
+            "Introduction to Media Research", "Global Media Scenario",
+            "Individual Excellence and Social Dynamic"
+          ],
+          "semester_4": [
+            "Online Journalism and Digital Media", "PR Concepts",
+            "Communication for Sustainable Development",
+            "Principles of Marketing 1", "Writing for Specialism"
+          ],
+          "semester_5": [
+            "Event Management Concepts", "Film Making Techniques",
+            "Client Servicing and Creatives", "Brand Management", "Professional Ethics"
+          ],
+          "semester_6": [
+            "PR and Campaign Planning", "Major Project",
+            "Camera Operations", "Digital Marketing and Content Development",
+            "Ad. Production and Campaign Planning"
+          ]
+        },
+        "eligibility": {
+          "indian_students": "10th Class Certificate and 12th Class Certificate from a recognised board. Applicants must have completed minimum 3 years of education with English as the medium of instruction.",
+          "foreign_students": "O Level Certificate, A Level Certificate. AIU Equivalence Certificate required."
+        },
+        "entrance_exam": "None — Direct admission",
+        "ideal_for": [
+          "10+2 pass students who wish to build a career in Journalism and Mass Communication",
+          "Students aiming for careers in media, journalism, PR, advertising, and corporate communication"
+        ],
+        "careers": [
+          "Journalist", "Content Writer", "PR Specialist",
+          "Social Media Coordinator", "Event Coordinator",
+          "Editor", "Communications Manager",
+          "Public Relations Manager", "Marketing Coordinator",
+          "Policy Analyst"
+        ],
+        "highlights": [
+          "Comprehensive 6-semester media curriculum: print, TV, radio, digital, and PR",
+          "No entrance exam — direct admission",
+          "Weekend live classes — no campus relocation required",
+          "Covers digital journalism, social media, film making, brand management, and ad production",
+          "UGC-entitled Amity degree — recognised by media industry employers"
+        ]
+      }
+
+    ],
+
+    "integrated_programs": [
+
+      {
+        "name": "BBA + MBA Degree Program",
+        "type": "Integrated UG + PG",
+        "duration": "4.5 years (9 semesters)",
+        "fee_total": "₹4,02,800",
+        "fee_one_time_payment": "₹3,70,570",
+        "fee_annual": "₹3,82,660",
+        "fee_per_sem": "₹67,200 per semester",
+        "emi_available": true,
+        "emi_options": "₹15,944/month with 0% interest",
+        "curriculum": {
+          "semester_1": ["Accounting Fundamentals", "Principles of Marketing", "Management Foundation", "Business Statistics", "Business Communication"],
+          "semester_2": ["Fundamentals of Human Resource Management", "Fundamentals of Financial Management", "IT Applications in Business", "Environmental Studies"],
+          "semester_3": ["Principles of Organizational Behaviour", "Operations Management", "Research Methods for Managers", "Financial Markets and Services"],
+          "semester_4": ["Operations Research", "Consumer Behaviour", "Fundamentals of Entrepreneurship", "Sales and Distribution Management"],
+          "semester_5": ["Marketing in the Digital Age", "Business Strategy", "Professional Ethics", "Elective 1", "Elective 2"],
+          "semester_6": ["International HRM", "Brand Management", "Fundamentals of Retailing", "Dissertation"],
+          "semester_7": ["Managerial Economics", "Statistics for Management", "Financial Management", "Marketing Management"],
+          "semester_8": ["Strategic Management", "Business Research Methods", "Human Resource Management", "Conflict Resolution"],
+          "semester_9": ["Major Project", "Digital Marketing", "Management in Action", "Specialization Electives"]
+        },
+        "eligibility": {
+          "indian_students": "Graduation in any discipline with a minimum of 40% marks. Applicants scoring below 40% will be required to appear for an admission test. Good command of English is mandatory.",
+          "foreign_students": "Bachelor's degree from a recognised university. AIU Equivalence Certificate required."
+        },
+        "entrance_exam": "None",
+        "ideal_for": [
+          "Fresh graduates and working professionals wanting both UG and PG management credentials",
+          "Entrepreneurs aiming to strengthen business and project management skills",
+          "Aspirants seeking global career opportunities in Management, Finance, Marketing, Sales, and Operations"
+        ],
+        "careers": [
+          "Management Trainee", "Business Analyst", "Marketing Associate",
+          "Financial Analyst", "Operations Executive", "Human Resource Executive",
+          "Marketing Manager", "Human Resource Manager", "Project Manager",
+          "Finance Manager", "Operations Manager", "Product Manager"
+        ],
+        "highlights": [
+          "Earn both BBA and MBA from Amity in 4.5 years — save time vs doing separately",
+          "No entrance exam — direct admission",
+          "Total fee ₹4,02,800 — one-time payment option at ₹3,70,570",
+          "0% interest EMI at ₹15,944/month",
+          "UGC-entitled dual degree — both certificates carry Amity brand"
+        ]
+      },
+
+      {
+        "name": "B.Com + MBA Degree Program",
+        "type": "Integrated UG + PG",
+        "duration": "4.5 years (9 semesters)",
+        "fee_total": "₹3,23,000",
+        "fee_one_time_payment": "₹2,97,160",
+        "fee_annual": "₹3,06,870",
+        "fee_per_sem": "₹53,900 per semester",
+        "emi_available": true,
+        "emi_options": "₹12,785/month with 0% interest",
+        "curriculum": {
+          "semester_1": ["Financial Accounting I", "Business Mathematics I", "Mercantile Law", "Environmental Studies", "Business Communication"],
+          "semester_2": ["Financial Accounting II", "Corporate Law", "Macroeconomics", "Principles of Marketing"],
+          "semester_3": ["Corporate Accounting I", "Cost Accounting", "Direct Tax I", "Business Statistics"],
+          "semester_4": ["Auditing", "Corporate Accounting II", "Management Accounting", "Research Methodology"],
+          "semester_5": ["Financial Reporting", "Fundamentals of Financial Management", "Indian Economy", "Professional Ethics"],
+          "semester_6": ["Corporate Tax Planning", "International Financial Management", "Investment Analysis", "Major Project"],
+          "semester_7": ["Managerial Economics", "Statistics for Management", "Marketing Management", "Accounting for Managers"],
+          "semester_8": ["Strategic Management", "Business Research Methods", "HR Management", "Financial Management"],
+          "semester_9": ["Major Project", "Digital Marketing", "Management in Action", "Specialization Electives"]
+        },
+        "curriculum_highlight": "Combines B.Com foundation (Accounting, Finance, Tax, Audit) with MBA management modules (Strategy, Marketing, HR, Operations)",
+        "eligibility": {
+          "indian_students": "Graduation in any discipline with at least 40% marks. Applicants below 40% must qualify through an admission test. Good English communication required.",
+          "foreign_students": "Bachelor's degree from a recognised institution. AIU Equivalence Certificate required."
+        },
+        "entrance_exam": "None",
+        "ideal_for": [
+          "Fresh graduates and working professionals wanting both commerce and management credentials",
+          "Entrepreneurs aiming to enhance business and financial management capabilities",
+          "Aspirants seeking global career opportunities in Finance, Management, Marketing, and Operations"
+        ],
+        "careers": [
+          "Management Trainee", "Business Analyst", "Marketing Associate",
+          "Financial Analyst", "Operations Executive", "Human Resource Executive",
+          "Marketing Manager", "Human Resource Manager", "Project Manager",
+          "Finance Manager", "Operations Manager", "Product Manager"
+        ],
+        "highlights": [
+          "Earn both B.Com and MBA from Amity in 4.5 years — finance plus management expertise",
+          "No entrance exam — direct admission",
+          "Total fee ₹3,23,000 — one-time payment at ₹2,97,160",
+          "0% interest EMI at ₹12,785/month — most affordable integrated program",
+          "UGC-entitled dual degree — strong for finance and management careers"
+        ]
+      },
+
+      {
+        "name": "BCA + MCA Degree Program",
+        "type": "Integrated UG + PG",
+        "duration": "4.5 years (9 semesters)",
+        "fee_total": "₹3,55,300",
+        "fee_one_time_payment": "₹3,26,870",
+        "fee_annual": "₹3,37,530",
+        "fee_per_sem": "₹59,300 per semester",
+        "emi_available": true,
+        "emi_options": "₹14,064/month with 0% interest",
+        "curriculum": {
+          "semester_1": ["Computer and Information Technology", "Basic Mathematics I", "Programming in C", "Business Communication", "Human Computer Interaction"],
+          "semester_2": ["Data Structure using C", "Operating System Concepts", "Software Engineering and Modeling", "Environmental Studies"],
+          "semester_3": ["Database Management Systems", "Network Basics", "Object Oriented Programming Using Java", "Computational Statistics"],
+          "semester_4": ["Unix Programming", "Python Programming", "Cyber and Information Security", "Cloud Computing"],
+          "semester_5": ["Artificial Intelligence", "Data Warehousing and Mining", "Internet of Things", "ERP Fundamentals"],
+          "semester_6": ["Blockchain Technologies", "Data Science", "Major Project", "Professional Ethics"],
+          "semester_7": ["Core Java", "Advanced DBMS", "Advanced Software Engineering", "Graph Theory"],
+          "semester_8": ["Research Methodology", "Network Security and Cryptography", "Cloud Infrastructure and Services"],
+          "semester_9": ["Machine Learning", "Augmented Reality and Virtual Reality", "Major Project", "Elective Courses"]
+        },
+        "eligibility": {
+          "indian_students": "Graduation in any discipline with at least 40% marks. Applicants below 40% must qualify through an admission test. Good English communication required.",
+          "foreign_students": "Bachelor's degree from a recognised institution. AIU Equivalence Certificate required."
+        },
+        "entrance_exam": "None",
+        "ideal_for": [
+          "Students and professionals aspiring to build careers in Software Development, Data Science, AI/ML, Cybersecurity, and Cloud Computing",
+          "Individuals looking to gain strong technical expertise or launch tech-driven ventures"
+        ],
+        "careers": [
+          "Software Engineer", "Database Administrator", "IT Project Manager",
+          "IT Consultant", "Quality Assurance Analyst",
+          "Senior Solutions Architect", "IT Director",
+          "Chief Technology Officer (CTO)", "Information Systems Manager"
+        ],
+        "highlights": [
+          "Earn both BCA and MCA from Amity in 4.5 years — complete tech qualification pathway",
+          "No entrance exam — direct admission",
+          "Total fee ₹3,55,300 — one-time payment at ₹3,26,870",
+          "0% interest EMI at ₹14,064/month",
+          "Covers full tech stack: C, Java, Python, AI, ML, Cybersecurity, Cloud, Blockchain"
+        ]
+      }
+
+    ]
+
+  },
+
+  "offline_courses_brief": {
+    "note": "Offline courses are available for comparison only. We strongly recommend online for working professionals — saves ₹5-15 lakhs with no relocation or entrance exams required.",
+    "MBA_offline":  "₹3,00,000 – ₹5,00,000/year | 2 years | Requires CAT/MAT score + GD/PI | Noida, Mumbai, Jaipur",
+    "MCA_offline":  "₹1,00,000 – ₹3,00,000/year | 2 years | English proficiency test + Personal Interview | Noida, Jaipur",
+    "MCom_offline": "₹69,000 – ₹1,50,000 | 2 years | Requires CUCT PG score | Noida, Mumbai, Jaipur",
+    "MA_offline":   "₹79,000 – ₹2,00,000 | 2 years | Graduation marks + English Essay Test + Interview | Noida, Mumbai, Jaipur",
+    "BBA_offline":  "₹1,80,000 – ₹2,50,000/year | 3 years | 10+2 with 60% + entrance test | Multiple campuses",
+    "BCA_offline":  "₹1,26,000 – ₹2,00,000 | 3 years | 10+2 with 55% | Multiple campuses",
+    "BCom_offline": "₹1,32,000 – ₹2,00,000/year | 3 years | 10+2 with 70% | Multiple campuses",
+    "BA_offline":   "₹84,000 – ₹2,00,000/year | 3 years | 10+2 with 60% | Multiple campuses"
+  },
+
+  "online_vs_offline_comparison": {
+    "online_clear_advantages": [
+      "Save ₹5 – ₹15 lakhs vs offline (no hostel, no relocation costs)",
+      "No entrance exam — direct admission with your existing marks",
+      "Keep your job and salary while studying — zero career break",
+      "Study from home — no relocation needed",
+      "Same Amity University degree certificate as offline — no 'online' mention",
+      "UGC-DEB approved — valid for government jobs, PSUs, UPSC",
+      "WES recognised — valid for Canada/USA immigration and foreign jobs",
+      "Weekend-only live classes — study in your free time",
+      "Complete degree in same 2-3 years as offline"
+    ],
+    "when_offline_might_suit": "Only recommended for freshers (no work experience) who want full-time campus life, hostel experience, and can afford the higher fees."
+  },
+
+  "placement_support": {
+    "online_placement": "Amity Online Career Services: AI-powered resume builder, relevant job mapping via AI, mock video interview, skill analysis, personalised career coaching and counselling, LinkedIn profile building, job portal access, alumni network (250,000+)",
+    "job_readiness_initiatives": ["Industry visits", "Workshops", "Masterclasses", "ACCR — Amity Career Connect and Referral"],
+    "avg_salary_after_online_mba": "₹4 – ₹9 LPA (varies by prior experience and specialisation)",
+    "top_recruiters": [
+      "Infosys", "TCS", "Wipro", "HDFC Bank", "ICICI Bank",
+      "Amazon India", "Flipkart", "Deloitte", "EY", "Accenture",
+      "Cognizant", "HCL", "Dell Technologies"
+    ]
+  },
+
+  "recognition_validity": {
+    "ugc_entitled_program": true,
+    "valid_for_government_jobs": true,
+    "valid_for_upsc_civil_services": true,
+    "valid_for_psu_jobs": true,
+    "wes_recognised_canada_usa": true,
+    "equivalent_to_regular_degree": true,
+    "naac_grade": "A+"
+  },
+
+  "learning_experience": {
+    "platform": "Amity Online LMS (Learning Management System) — accessible on mobile and desktop",
+    "app": "Amigo learning app for mobile learning",
+    "ai_tutor": "AMI — AI-powered personal tutor available 24/7 for doubt-clearing and study support",
+    "class_schedule": "Live sessions on weekends (Saturday and Sunday, 2-3 hours per day) + all lectures recorded",
+    "study_material": "E-books, video lectures, case studies, assignments all provided digitally",
+    "interaction": "Live doubt-clearing sessions, discussion forums, one-on-one faculty connect",
+    "exams": "Online proctored exams from home — no need to travel to exam centre",
+    "exam_centres": "200+ proctored exam centres across India if student prefers in-person"
+  },
+
+  "admission_process_online": [
+    "Step 1: Select your program that suits your goals",
+    "Step 2: Complete your application by providing all required information",
+    "Step 3: Make your program payment quickly and securely",
+    "Step 4: Submit your application to complete your registration",
+    "Step 5: Pay admission fee — full payment or EMI option",
+    "Step 6: Wait for your enrollment details and further instructions"
+  ],
+
+  "scholarships": [
+    "Merit scholarship: 15-25% fee waiver for 85%+ marks in qualifying exam",
+    "Defence/Ex-servicemen ward concession: 15% off for defence personnel and their wards",
+    "Girl child scholarship: 10% off for female students",
+    "Early bird discount: ₹5,000 – ₹10,000 off for limited seats per batch",
+    "Alumni scholarship: Fee discount for students who previously completed a degree at Amity",
+    "Working professional in Defence services: 2+ years in Defence Forces or Police Services",
+    "Sports scholarship: 30-100% fee waiver for state, national, or international sports achievers",
+    "Referral discount: ₹3,000 off for each enrolled referral",
+    "ISAT (Instant Scholarship Admission Test): Conducted by Amity University Online for students not qualifying under other scholarship categories"
+  ],
+
+  "emi_and_loan": {
+    "emi_available": true,
+    "monthly_range": "₹2,500 – ₹10,885/month depending on program",
+    "zero_interest": "0% interest with 24-month no-cost EMI plans through partner institutions",
+    "loan_partners": ["Propelld", "Eduvanz", "HDFC Credila", "Avanse Financial Services"],
+    "no_collateral": "Education loans up to ₹1,50,000 without collateral for online programs"
+  },
+
+  "target_profiles": [
+    "Working professional (any experience level) wanting an MBA or Master's degree without career break",
+    "Fresh graduate from a Tier 2 or Tier 3 city wanting a premium brand-name degree",
+    "Homemaker or woman returning to the workforce needing updated qualifications",
+    "Government employee wanting a degree for promotion or pay scale upgrade",
+    "Entrepreneur or business owner wanting formal business education",
+    "CA/CS student wanting a parallel management or commerce degree",
+    "IT professional wanting MCA or M.Sc Data Science for career growth"
+  ],
+
+  "cities_served": "Pan India — students from all states and cities including metro, Tier 2, and Tier 3 cities enroll. No relocation required.",
+
+  "faqs_college_specific": [
+    {
+      "q": "Is the Amity Online degree the same as a regular Amity degree?",
+      "a": "Yes. The degree certificate issued for Amity Online programs is identical to the one issued for on-campus programs. There is no mention of 'online' or 'distance' on the certificate. It carries the same Amity University brand and is UGC-entitled."
+    },
+    {
+      "q": "Is Amity Online degree valid for government jobs and UPSC?",
+      "a": "Yes. Amity Online programs are UGC-entitled, which means the degree is fully valid for government jobs, PSU recruitment, UPSC civil services, and state public service commission exams. The certificate does not say 'online', so there is no disadvantage in government job applications."
+    },
+    {
+      "q": "Is Amity Online degree recognised in Canada or abroad?",
+      "a": "Yes. Amity University is WES (World Education Services) recognised. This makes the degree valid for immigration applications to Canada and the USA, international job applications, and higher studies abroad."
+    },
+    {
+      "q": "What is the total fee for Amity Online MBA?",
+      "a": "The standard MBA fee is ₹2,25,000 (most specialisations), payable as ₹56,300 per semester. One-time payment is ₹2,07,000 (saving ₹18,000). EMI is ₹8,906/month with 0% interest. Dual specialisation is ₹3,29,200 total. Special higher fees apply for ACCA (₹3,29,000), Healthcare Management (₹3,29,000), and Construction Project Management (₹4,49,000)."
+    },
+    {
+      "q": "Can I do Amity Online MBA while working full time?",
+      "a": "Yes. Amity Online programs are designed for working professionals. Live classes are only on Saturday and Sunday (2–3 hours per day), and all sessions are recorded for replay at your convenience. There are no weekday classes, so you can continue your job without any interruption."
+    },
+    {
+      "q": "What is dual specialisation in Amity MBA and what does it cost?",
+      "a": "Amity MBA offers dual specialisation where you can study two management specialisations simultaneously. Available combinations include Finance, Marketing, HR, Business Analytics, Operations, and Digital Marketing. The dual specialisation fee is ₹3,29,200 total, payable as ₹82,300 per semester or ₹13,023/month EMI with 0% interest."
+    },
+    {
+      "q": "Does Amity Online have any industry collaboration programs?",
+      "a": "Yes. Amity Online has industry-collaborated programs with HCL Tech (MCA Cybersecurity, Software Engineering, BCA Data Engineering, Software Engineering), TCS ION (MCA AI/ML, BCA Data Analytics, Cloud Security), PayTm (BCA Fintech and AI), KPMG (BBA Business Analytics), and Medaversity (MBA Healthcare Management)."
+    },
+    {
+      "q": "What scholarships are available at Amity Online?",
+      "a": "Amity Online offers: (1) Merit scholarship — 15-25% waiver for 85%+ marks. (2) Defence/ex-servicemen — 15% off. (3) Girl child scholarship — 10% off. (4) Early bird discount — ₹5,000–₹10,000 off. (5) Sports scholarship — 30-100% waiver for sports achievers. (6) Alumni discount. (7) Referral discount — ₹3,000 per enrolled referral. (8) ISAT — scholarship test for others."
+    },
+    {
+      "q": "What are the EMI options for Amity Online programs?",
+      "a": "All Amity Online programs offer 0% interest EMI. MBA: ₹8,906/month. Dual MBA: ₹13,023/month. MCA: ₹7,877/month. M.Com: ₹5,938/month. MA: ₹7,521/month. M.Sc Data Science: ₹10,885/month. BBA: ₹7,877/month. B.Com: ₹4,552/month. BCA: ₹6,927/month. BA: ₹4,552/month. BA JMC: ₹7,521/month. Education loans available through Propelld, Eduvanz, HDFC Credila, and Avanse."
+    },
+    {
+      "q": "What is the eligibility for Amity Online MBA?",
+      "a": "Graduation in any discipline with at least 40% marks from a recognised university. Candidates with less than 40% must qualify through an Amity admission test. No entrance exam like CAT or MAT is required. English proficiency is mandatory. Foreign students need an AIU equivalence certificate."
+    },
+    {
+      "q": "How does the Amity Online admission process work?",
+      "a": "The admission process has 6 steps: (1) Select your program. (2) Complete the online application form. (3) Make the program payment. (4) Submit the application. (5) Pay admission fee — full or EMI. (6) Receive enrollment details and LMS access. No campus visit required at any stage."
+    },
+    {
+      "q": "What is AMI — Amity's AI tutor?",
+      "a": "AMI is Amity Online's AI-powered personal tutor that is available 24/7 for doubt-clearing and study support. It is part of the Amigo learning app and helps students understand concepts, clear doubts instantly, and stay on track with their coursework — even outside live class hours."
+    },
+    {
+      "q": "Which companies recruit from Amity Online?",
+      "a": "Top recruiters from Amity Online include Infosys, TCS, Wipro, HDFC Bank, ICICI Bank, Amazon India, Flipkart, Deloitte, EY, Accenture, Cognizant, HCL, and Dell Technologies."
+    },
+    {
+      "q": "What integrated programs does Amity Online offer?",
+      "a": "Amity Online offers three integrated dual-degree programs: (1) BBA + MBA — 4.5 years at ₹4,02,800. (2) B.Com + MBA — 4.5 years at ₹3,23,000. (3) BCA + MCA — 4.5 years at ₹3,55,300. All offer 0% EMI and are available without an entrance exam."
+    },
+    {
+      "q": "Is the Amity BCA + MCA integrated program worth it?",
+      "a": "Yes, for technology aspirants it is highly valuable. You earn both BCA and MCA from Amity University in 4.5 years, covering the full tech stack from C and Java to Python, AI, ML, Cybersecurity, and Cloud Computing. Total fee is ₹3,55,300 with 0% EMI at ₹14,064/month. No entrance exam required."
+    },
+    {
+      "q": "Can I do Amity Online BA in a regional language?",
+      "a": "Yes. Amity Online BA is available in 5 regional language mediums — Kannada, Malayalam, Hindi, Telugu, and Tamil — at a reduced fee of ₹90,000 (vs ₹1,15,000 for English medium). Non-English medium applicants must have completed at least 3 years of education in English medium."
+    },
+    {
+      "q": "What specialisations does Amity Online MBA offer?",
+      "a": "Amity Online MBA offers 14 specialisations: Business Analytics, Data Science, Digital Marketing Management, Entrepreneurship and Leadership Management, Finance and Accounting Management, Human Resource Management, Information Technology Management, International Business Management, International Finance (ACCA), Marketing and Sales Management, Production and Operations Management, Hospital and Healthcare Management, Construction Project Management, and General Management."
+    },
+    {
+      "q": "What is the fee for Amity Online MCA?",
+      "a": "The standard Amity Online MCA fee is ₹1,99,000, payable as ₹49,800 per semester. One-time payment is ₹1,83,080. EMI is ₹7,877/month with 0% interest. Specialisations in Fintech and AI, Machine Learning and AI, Cybersecurity, and Software Engineering cost ₹2,75,000. Blockchain Technology and Management is ₹1,99,000."
+    },
+    {
+      "q": "Is Amity Online accredited and recognised by UGC?",
+      "a": "Yes. Amity University Online is UGC-entitled, meaning all online degrees are approved and recognised by the University Grants Commission. Amity University is also NAAC A+ accredited and WES Canada recognised. All degrees are equivalent to regular on-campus degrees by law."
+    },
+    {
+      "q": "What documents are required for Amity Online admission?",
+      "a": "Required documents include: Class 10 and 12 mark sheets and certificates, graduation mark sheets (all semesters/years), graduation degree or provisional certificate, government-issued photo ID (Aadhaar/PAN/Passport/Voter ID), passport-size photograph. Additional documents may be required for scholarship claims (category certificate, disability certificate, service ID, sports certificate) or for international students (AIU equivalence certificate)."
+    }
+  ],
+
+  "contact": {
+    "website": "amityonline.com",
+    "phone_toll_free": "1800-102-4646",
+    "phone_admissions": "1800-102-3434",
+    "phone_student_support": "+91-88-263-34455",
+    "email": "online@amity.edu"
+  }
+}

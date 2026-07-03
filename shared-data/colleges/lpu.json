@@ -1,0 +1,953 @@
+{
+  "college": "LPU Online",
+  "short_name": "lpuonline",
+  "brand": "Lovely Professional University",
+  "mode_focus": "online",
+  "established": 2005,
+  "type": "Private University — NAAC A++ Accredited Online Programs",
+  "accreditation": [
+    "NAAC A++",
+    "UGC Entitled",
+    "WES Recognised",
+    "QS Ranked",
+    "AICTE Approved"
+  ],
+  "description": "LPU Online is the digital learning platform of Lovely Professional University (LPU), one of India's leading private universities with NAAC A++ accreditation. It offers UGC-entitled and AICTE-approved undergraduate, postgraduate, and diploma programs designed for working professionals, fresh graduates, entrepreneurs, and lifelong learners. Students benefit from live weekend classes, recorded lectures, online proctored examinations, dedicated mobile and web-based LMS access, placement support services, industry masterclasses, webinars by eminent speakers, and flexible learning schedules. LPU Online degrees are equivalent to regular degrees, recognized by WES, and valid for higher education, government jobs, and international opportunities.",
+
+  "campuses": [
+    "Lovely Professional University Main Campus — Phagwara, Punjab"
+  ],
+
+  "unique_selling_points": [
+    "NAAC A++ accredited university with strong national and international recognition",
+    "UGC-entitled online degrees equivalent to regular campus degrees",
+    "Degree certificate does not mention online mode",
+    "WES recognised degrees for international education and immigration pathways",
+    "No entrance examination for online programs",
+    "Weekend live classes with recorded lecture access",
+    "Dedicated mobile app and LMS for flexible learning",
+    "Industry masterclasses and webinars from leading professionals",
+    "Placement support, career services, and interview preparation assistance",
+    "20% Student Grant available with No-Cost EMI options",
+    "Online proctored examinations from home",
+    "Students can learn without leaving jobs or relocating",
+    "Pan-India accessibility with no geographic limitations"
+  ],
+
+  "documents_required": [
+    "Class 10 mark sheet and certificate",
+    "Class 12 mark sheet and certificate",
+    "Graduation mark sheets (for postgraduate programs)",
+    "Graduation degree certificate or provisional certificate (for postgraduate programs)",
+    "Government-issued photo identity proof (Aadhaar Card, PAN Card, Passport, Voter ID, Driving License)",
+    "Recent passport-size photograph",
+    "Signature scan",
+    "Category certificate (if applicable)",
+    "Work experience documents (if applicable)",
+    "Passport copy and visa-related documents (for international students)"
+  ],
+
+  "online_courses": {
+    "masters": [
+      {
+        "name": "MBA (Master of Business Administration)",
+        "duration": "2 years (4 semesters)",
+        "fee_total": "₹2,00,000",
+        "fee_per_sem": "₹50,000 per semester",
+        "international_fees": {
+          "african_countries": {
+            "fee_total": "$2,500",
+            "fee_per_sem": "$625"
+          },
+          "other_countries": {
+            "fee_total": "$6,600",
+            "fee_per_sem": "$1,650"
+          }
+        },
+        "emi_options": "Avail 20% Student Grant with No-Cost EMI options",
+        "emi_available": true,
+        "specialisations": [
+          "Marketing",
+          "Finance",
+          "Data Science",
+          "Operations Management",
+          "Business Analytics",
+          "Digital Marketing",
+          "Information Technology",
+          "International Business",
+          "Banking & Financial Services",
+          "Hospital & Healthcare Management",
+          "Logistics & Supply Chain Management",
+          "Human Resource Management"
+        ],
+        "specialisation_wise_fees": {
+          "Marketing": {
+            "fee_total": "₹2,00,000",
+            "fee_per_sem": "₹50,000 per semester"
+          },
+          "Finance": {
+            "fee_total": "₹2,00,000",
+            "fee_per_sem": "₹50,000 per semester"
+          },
+          "Data Science": {
+            "fee_total": "₹2,00,000",
+            "fee_per_sem": "₹50,000 per semester"
+          },
+          "Operations Management": {
+            "fee_total": "₹2,00,000",
+            "fee_per_sem": "₹50,000 per semester"
+          },
+          "Business Analytics": {
+            "fee_total": "₹2,00,000",
+            "fee_per_sem": "₹50,000 per semester"
+          },
+          "Digital Marketing": {
+            "fee_total": "₹2,00,000",
+            "fee_per_sem": "₹50,000 per semester"
+          },
+          "Information Technology": {
+            "fee_total": "₹2,00,000",
+            "fee_per_sem": "₹50,000 per semester"
+          },
+          "International Business": {
+            "fee_total": "₹2,00,000",
+            "fee_per_sem": "₹50,000 per semester"
+          },
+          "Banking & Financial Services": {
+            "fee_total": "₹2,00,000",
+            "fee_per_sem": "₹50,000 per semester"
+          },
+          "Hospital & Healthcare Management": {
+            "fee_total": "₹2,00,000",
+            "fee_per_sem": "₹50,000 per semester"
+          },
+          "Logistics & Supply Chain Management": {
+            "fee_total": "₹2,00,000",
+            "fee_per_sem": "₹50,000 per semester"
+          },
+          "Human Resource Management": {
+            "fee_total": "₹2,00,000",
+            "fee_per_sem": "₹50,000 per semester"
+          }
+        },
+        "collaborated_programs": [
+          "MBA Data Science — business-focused analytics and data-driven decision making",
+          "MBA Business Analytics — practical exposure to analytical tools and business intelligence",
+          "MBA Digital Marketing — hands-on learning in SEO, SEM, social media marketing, and digital campaigns",
+          "MBA Healthcare Management — management skills tailored for hospitals and healthcare organizations"
+        ],
+        "eligibility": {
+          "indian_students": "Bachelor's degree in any discipline or equivalent qualification. Candidates who have successfully completed Chartered Accountancy (CA) from ICAI or Cost and Management Accountancy (CMA) from ICMAI are also eligible.",
+          "foreign_students": "Bachelor's degree or equivalent qualification from a recognized institution. International applicants must provide valid academic records and identity documents as per university requirements."
+        },
+        "entrance_exam": "None — Direct admission based on graduation qualification",
+        "ideal_for": [
+          "Working professionals seeking career advancement",
+          "Managers aiming for leadership positions",
+          "Entrepreneurs and business owners",
+          "Remote learners seeking flexible education",
+          "Career switchers entering management roles",
+          "Professionals looking for specialization-focused MBA programs"
+        ],
+        "highlights": [
+          "No entrance examination",
+          "Weekend live classes (Saturday and Sunday)",
+          "Same degree value as regular MBA",
+          "Industry mentorship opportunities",
+          "Masterclasses from industry experts",
+          "Webinars by eminent speakers",
+          "Placement support and career services",
+          "Online proctored examinations",
+          "No career break required",
+          "WES recognised qualification"
+        ],
+        "careers": [
+          "SEO Manager",
+          "Digital Marketing Manager",
+          "Trade Specialist",
+          "Data Scientist",
+          "Financial Analyst",
+          "HR Manager",
+          "Business Consultant",
+          "Operations Manager",
+          "Supply Chain Manager",
+          "Marketing Manager"
+        ]
+      },
+
+      {
+        "name": "MCA (Master of Computer Applications)",
+        "duration": "2 years (4 semesters)",
+        "fee_total": "₹1,60,000",
+        "fee_per_sem": "₹40,000 per semester",
+        "international_fees": {
+          "african_countries": {
+            "fee_total": "$2,100",
+            "fee_per_sem": "$525"
+          },
+          "other_countries": {
+            "fee_total": "$8,200",
+            "fee_per_sem": "$2,050"
+          }
+        },
+        "emi_options": "Get 20% Student Grant with No-Cost EMI",
+        "emi_available": true,
+        "specialisations": [
+          "Data Science",
+          "Cybersecurity",
+          "Full Stack Web Development",
+          "AR/VR (Game Development)",
+          "Machine Learning & AI"
+        ],
+        "specialisation_wise_fees": {
+          "Data Science": {
+            "fee_total": "₹1,60,000",
+            "fee_per_sem": "₹40,000 per semester"
+          },
+          "Cybersecurity": {
+            "fee_total": "₹1,60,000",
+            "fee_per_sem": "₹40,000 per semester"
+          },
+          "Full Stack Web Development": {
+            "fee_total": "₹1,60,000",
+            "fee_per_sem": "₹40,000 per semester"
+          },
+          "AR/VR (Game Development)": {
+            "fee_total": "₹1,60,000",
+            "fee_per_sem": "₹40,000 per semester"
+          },
+          "Machine Learning & AI": {
+            "fee_total": "₹1,60,000",
+            "fee_per_sem": "₹40,000 per semester"
+          }
+        },
+        "collaborated_programs": [
+          "MCA Data Science — practical exposure to data analysis and visualization",
+          "MCA Cybersecurity — security operations, ethical hacking, and cyber defense",
+          "MCA Full Stack Development — modern web development technologies",
+          "MCA Machine Learning & AI — artificial intelligence and predictive analytics",
+          "MCA AR/VR — immersive technologies and game development"
+        ],
+        "eligibility": {
+          "indian_students": "Candidates must hold a bachelor's degree in any discipline such as B.E., B.Tech., B.Sc., B.Com., B.A., B.Voc., BCA, or equivalent qualification, with Mathematics studied either at 10+2 level or during graduation.",
+          "bridge_course_requirements": {
+            "no_mathematics_background": "1 Mathematics bridge course",
+            "no_computer_background": "1 Computer bridge course",
+            "neither_mathematics_nor_computer_background": "1 Mathematics bridge course and 1 Computer bridge course"
+          },
+          "foreign_students": "Bachelor's degree or equivalent qualification from a recognized institution. International students must satisfy academic eligibility and documentation requirements."
+        },
+        "entrance_exam": "None",
+        "ideal_for": [
+          "Working professionals in IT",
+          "Recent IT graduates",
+          "Career changers entering technology fields",
+          "Learners seeking placement support",
+          "Software developers seeking postgraduate qualifications",
+          "Professionals interested in AI, ML, Data Science, and Cybersecurity"
+        ],
+        "highlights": [
+          "No entrance examination",
+          "Industry-oriented technology specializations",
+          "Bridge courses available for eligible students",
+          "Flexible online learning",
+          "Weekend live classes",
+          "Recorded lectures",
+          "Placement support services",
+          "Online proctored examinations"
+        ],
+        "careers": [
+          "Cyber Security Analyst",
+          "Security Consultant",
+          "Ethical Hacker",
+          "Full Stack Developer",
+          "Software Engineer",
+          "Data Scientist",
+          "Machine Learning Engineer",
+          "Cloud Developer",
+          "Application Developer",
+          "Technology Consultant"
+        ]
+      },
+
+      {
+        "name": "M.Sc (Master of Science)",
+        "duration": "2 years (4 semesters)",
+        "fee_total": "₹1,00,000",
+        "fee_per_sem": "₹25,000 per semester",
+        "international_fees": {
+          "african_countries": {
+            "fee_total": "$1,700",
+            "fee_per_sem": "$425"
+          },
+          "other_countries": {
+            "fee_total": "$6,200",
+            "fee_per_sem": "$1,550"
+          }
+        },
+        "emi_options": "Get 20% Student Grant with No-Cost EMI",
+        "emi_available": true,
+        "specialisations": [
+          "Mathematics",
+          "Economics"
+        ],
+        "specialisation_wise_fees": {
+          "Mathematics": {
+            "fee_total": "₹1,00,000",
+            "fee_per_sem": "₹25,000 per semester"
+          },
+          "Economics": {
+            "fee_total": "₹1,00,000",
+            "fee_per_sem": "₹25,000 per semester"
+          }
+        },
+        "collaborated_programs": [
+          "M.Sc Mathematics — advanced quantitative analysis and applied mathematics",
+          "M.Sc Economics — economic research, policy analysis, and business economics"
+        ],
+        "eligibility": {
+          "indian_students": "Bachelor's degree (any discipline) with Mathematics as a subject OR B.Tech., B.E., B.Sc. (Engineering), or equivalent qualification.",
+          "foreign_students": "Bachelor's degree or equivalent qualification from a recognized institution with required academic background."
+        },
+        "entrance_exam": "None",
+        "ideal_for": [
+          "Working professionals seeking specialization",
+          "Recent graduates",
+          "Distance learners",
+          "Career changers",
+          "Students preparing for research and higher studies",
+          "Individuals interested in analytics and quantitative careers"
+        ],
+        "highlights": [
+          "No entrance examination",
+          "Weekend live classes",
+          "Recorded lectures available",
+          "Online proctored examinations",
+          "Flexible learning schedule",
+          "Affordable postgraduate science degree"
+        ],
+        "careers": [
+          "Data Scientist",
+          "Teacher",
+          "Lecturer",
+          "Financial Analyst",
+          "Statistician",
+          "Market Research Analyst",
+          "Research Associate",
+          "Economic Analyst"
+        ]
+      },
+
+      {
+        "name": "MA (Master of Arts)",
+        "duration": "2 years (4 semesters)",
+        "fee_total": "₹80,000",
+        "fee_per_sem": "₹20,000 per semester",
+        "international_fees": {
+          "african_countries": {
+            "fee_total": "$1,500",
+            "fee_per_sem": "$375"
+          },
+          "other_countries": {
+            "fee_total": "$6,200",
+            "fee_per_sem": "$1,550"
+          }
+        },
+        "emi_options": "Get 20% Student Grant with No-Cost EMI",
+        "emi_available": true,
+        "specialisations": [
+          "English",
+          "Sociology",
+          "History"
+        ],
+        "specialisation_wise_fees": {
+          "English": {
+            "fee_total": "₹80,000",
+            "fee_per_sem": "₹20,000 per semester"
+          },
+          "Sociology": {
+            "fee_total": "₹80,000",
+            "fee_per_sem": "₹20,000 per semester"
+          },
+          "History": {
+            "fee_total": "₹80,000",
+            "fee_per_sem": "₹20,000 per semester"
+          }
+        },
+        "collaborated_programs": [
+          "MA English — communication, literature, and content development",
+          "MA Sociology — social research and community development",
+          "MA History — historical analysis and cultural studies"
+        ],
+        "eligibility": {
+          "indian_students": "Bachelor's degree in any discipline or equivalent qualification.",
+          "foreign_students": "Bachelor's degree or equivalent qualification from a recognized institution."
+        },
+        "entrance_exam": "None",
+        "ideal_for": [
+          "Working professionals",
+          "Recent graduates",
+          "Distance-learning students",
+          "Government exam aspirants",
+          "Writers and content professionals",
+          "Individuals pursuing academic careers"
+        ],
+        "highlights": [
+          "No entrance examination",
+          "Flexible online learning",
+          "Weekend classes",
+          "Recorded lecture access",
+          "Online examinations",
+          "Affordable master's degree"
+        ],
+        "careers": [
+          "Trade Analyst",
+          "Market Research Analyst",
+          "Policy Analyst",
+          "Linguistic Expert",
+          "Content Marketing Strategist",
+          "Soft Skills Trainer",
+          "Blogger",
+          "News Editor",
+          "Social Worker",
+          "Community Development Officer"
+        ]
+      },
+
+      {
+        "name": "M.Com (Master of Commerce)",
+        "duration": "2 years (4 semesters)",
+        "fee_total": "₹1,00,000",
+        "fee_per_sem": "₹25,000 per semester",
+        "international_fees": {
+          "african_countries": {
+            "fee_total": "$1,700",
+            "fee_per_sem": "$425"
+          },
+          "other_countries": {
+            "fee_total": "$6,200",
+            "fee_per_sem": "$1,550"
+          }
+        },
+        "emi_options": "Get 20% Student Grant with No-Cost EMI",
+        "emi_available": true,
+        "specialisations": [
+          "Commerce"
+        ],
+        "specialisation_wise_fees": {
+          "Commerce": {
+            "fee_total": "₹1,00,000",
+            "fee_per_sem": "₹25,000 per semester"
+          }
+        },
+        "collaborated_programs": [
+          "M.Com Professional Track — advanced finance, taxation, auditing, and business management"
+        ],
+        "eligibility": {
+          "indian_students": "Bachelor's degree in Commerce, Management, Economics, Accounting, Mathematics, or equivalent qualification.",
+          "foreign_students": "Bachelor's degree or equivalent qualification from a recognized institution."
+        },
+        "entrance_exam": "None",
+        "ideal_for": [
+          "Working professionals",
+          "Distance learners",
+          "Recent B.Com graduates",
+          "Finance professionals",
+          "Accounting professionals",
+          "Banking sector employees"
+        ],
+        "highlights": [
+          "No entrance examination",
+          "Weekend live classes",
+          "Recorded lectures",
+          "Online proctored examinations",
+          "Industry-relevant curriculum",
+          "Career advancement opportunities"
+        ],
+        "careers": [
+          "Tax Consultant",
+          "Finance Analyst",
+          "Auditor",
+          "Wealth Manager",
+          "Investment Banker",
+          "Credit Analyst",
+          "Accounting Manager",
+          "Financial Consultant"
+        ]
+      }
+    ],
+
+    "bachelors": [
+      {
+        "name": "BBA (Bachelor of Business Administration)",
+        "duration": "3 years (6 semesters)",
+        "fee_total": "₹1,50,000",
+        "fee_per_sem": "₹25,000 per semester",
+        "international_fees": {
+          "african_countries": {
+            "fee_total": "$2,250",
+            "fee_per_sem": "$375"
+          },
+          "other_countries": {
+            "fee_total": "$9,300",
+            "fee_per_sem": "$1,550"
+          }
+        },
+        "emi_options": "Get 20% Student Grant with No-Cost EMI",
+        "emi_available": true,
+        "specialisations": [
+          "Business Administration"
+        ],
+        "specialisation_wise_fees": {
+          "Business Administration": {
+            "fee_total": "₹1,50,000",
+            "fee_per_sem": "₹25,000 per semester"
+          }
+        },
+        "collaborated_programs": [
+          "Industry-focused BBA with business fundamentals, management skills, and leadership development"
+        ],
+        "eligibility": {
+          "indian_students": "Completion of 10+2 in any stream from a recognized board or equivalent qualification.",
+          "foreign_students": "Equivalent higher secondary qualification from a recognized institution."
+        },
+        "entrance_exam": "None — Direct admission",
+        "ideal_for": [
+          "Fresh 12th pass students",
+          "Working professionals",
+          "Remote learners",
+          "Future entrepreneurs",
+          "Students seeking management careers"
+        ],
+        "highlights": [
+          "Direct admission",
+          "No entrance exam",
+          "Flexible online learning",
+          "Weekend live classes",
+          "Recorded lectures",
+          "Placement support",
+          "Industry-oriented curriculum"
+        ],
+        "careers": [
+          "Marketing Manager",
+          "Process Analyst",
+          "Finance Executive",
+          "Business Administrator",
+          "Sales Executive",
+          "Operations Executive",
+          "Management Trainee"
+        ]
+      },
+
+      {
+        "name": "BCA (Bachelor of Computer Applications)",
+        "duration": "3 years (6 semesters)",
+        "fee_total": "₹1,50,000",
+        "fee_per_sem": "₹25,000 per semester",
+        "international_fees": {
+          "african_countries": {
+            "fee_total": "$2,250",
+            "fee_per_sem": "$375"
+          },
+          "other_countries": {
+            "fee_total": "$9,300",
+            "fee_per_sem": "$1,550"
+          }
+        },
+        "emi_options": "Get 20% Student Grant with No-Cost EMI",
+        "emi_available": true,
+        "specialisations": [
+          "Computer Applications"
+        ],
+        "specialisation_wise_fees": {
+          "Computer Applications": {
+            "fee_total": "₹1,50,000",
+            "fee_per_sem": "₹25,000 per semester"
+          }
+        },
+        "collaborated_programs": [
+          "Industry-oriented BCA curriculum covering programming, databases, web technologies, software development, and emerging technologies"
+        ],
+        "eligibility": {
+          "indian_students": "Successful completion of higher secondary education (10+2) in any stream from a recognized board or equivalent qualification.",
+          "foreign_students": "Equivalent higher secondary qualification from a recognized institution."
+        },
+        "entrance_exam": "None",
+        "ideal_for": [
+          "Working professionals",
+          "IT support professionals",
+          "Fresh 12th pass students",
+          "Technology enthusiasts",
+          "Students planning careers in software and IT"
+        ],
+        "highlights": [
+          "No entrance examination",
+          "Flexible online learning",
+          "Weekend live classes",
+          "Recorded lectures available",
+          "Online proctored examinations",
+          "Placement support services",
+          "Industry-relevant curriculum"
+        ],
+        "careers": [
+          "Database Administrator",
+          "System Analyst",
+          "Technical Support Specialist",
+          "Web Designer",
+          "Software Developer",
+          "Application Support Engineer",
+          "IT Executive",
+          "Junior Programmer"
+        ]
+      },
+
+      {
+        "name": "BA (Bachelor of Arts)",
+        "duration": "3 years (6 semesters)",
+        "fee_total": "₹1,20,000",
+        "fee_per_sem": "₹20,000 per semester",
+        "international_fees": {
+          "african_countries": {
+            "fee_total": "$1,950",
+            "fee_per_sem": "$325"
+          },
+          "other_countries": {
+            "fee_total": "$9,300",
+            "fee_per_sem": "$1,550"
+          }
+        },
+        "emi_options": "Get 20% Student Grant with No-Cost EMI",
+        "emi_available": true,
+        "specialisations": [
+          "Arts and Humanities"
+        ],
+        "specialisation_wise_fees": {
+          "Arts and Humanities": {
+            "fee_total": "₹1,20,000",
+            "fee_per_sem": "₹20,000 per semester"
+          }
+        },
+        "collaborated_programs": [
+          "Comprehensive humanities curriculum focused on communication, social sciences, critical thinking, and public administration"
+        ],
+        "eligibility": {
+          "indian_students": "Completion of 10+2 in any stream from a recognized board or equivalent qualification.",
+          "foreign_students": "Equivalent higher secondary qualification from a recognized institution."
+        },
+        "entrance_exam": "None",
+        "ideal_for": [
+          "Humanities students",
+          "Government job aspirants",
+          "Working professionals",
+          "Homemakers",
+          "Remote learners",
+          "Students preparing for competitive examinations"
+        ],
+        "highlights": [
+          "No entrance examination",
+          "Flexible study schedule",
+          "Weekend live classes",
+          "Recorded lectures available",
+          "Affordable degree program",
+          "Online proctored examinations"
+        ],
+        "careers": [
+          "Lecturer",
+          "Relationship Manager",
+          "System Analyst",
+          "Administrative Assistant",
+          "Content Writer",
+          "Civil Services Aspirant",
+          "Public Relations Executive",
+          "Social Sector Professional"
+        ]
+      }
+    ],
+
+    "diploma_programs": [
+      {
+        "name": "DBA (Diploma in Business Administration)",
+        "duration": "1 year (2 semesters)",
+        "fee_total": "₹50,000",
+        "fee_per_sem": "₹25,000 per semester",
+        "international_fees": {
+          "african_countries": {
+            "fee_total": "$750",
+            "fee_per_sem": "$375"
+          },
+          "other_countries": {
+            "fee_total": "$3,100",
+            "fee_per_sem": "$1,550"
+          }
+        },
+        "emi_options": "Get 20% Student Grant with No-Cost EMI",
+        "emi_available": true,
+        "eligibility": {
+          "indian_students": "10+2 or equivalent qualification from a recognized institution.",
+          "foreign_students": "Equivalent higher secondary qualification from a recognized institution."
+        },
+        "entrance_exam": "None",
+        "ideal_for": [
+          "Working professionals",
+          "Remote learners",
+          "Entry-level corporate job seekers",
+          "Budget-conscious learners",
+          "Individuals seeking foundational business knowledge"
+        ],
+        "highlights": [
+          "One-year diploma program",
+          "No entrance examination",
+          "Affordable fee structure",
+          "Online learning flexibility",
+          "Weekend live sessions",
+          "Industry-relevant business fundamentals"
+        ],
+        "careers": [
+          "Process Analyst",
+          "Sales Executive",
+          "Office Manager",
+          "Business Development Executive",
+          "Customer Relationship Executive",
+          "Operations Assistant",
+          "Administrative Executive"
+        ]
+      },
+
+      {
+        "name": "DCA (Diploma in Computer Applications)",
+        "duration": "1 year (2 semesters)",
+        "fee_total": "₹50,000",
+        "fee_per_sem": "₹25,000 per semester",
+        "international_fees": {
+          "african_countries": {
+            "fee_total": "$750",
+            "fee_per_sem": "$375"
+          },
+          "other_countries": {
+            "fee_total": "$3,100",
+            "fee_per_sem": "$1,550"
+          }
+        },
+        "emi_options": "Get 20% Student Grant with No-Cost EMI",
+        "emi_available": true,
+        "eligibility": {
+          "indian_students": "10+2 or equivalent qualification from a recognized institution.",
+          "foreign_students": "Equivalent higher secondary qualification from a recognized institution."
+        },
+        "entrance_exam": "None",
+        "ideal_for": [
+          "Working professionals",
+          "Beginners in IT",
+          "Remote learners",
+          "Students seeking entry-level technology skills",
+          "Individuals looking for a quick technology qualification"
+        ],
+        "highlights": [
+          "One-year diploma program",
+          "No entrance examination",
+          "Computer fundamentals and application training",
+          "Flexible online learning",
+          "Weekend live classes",
+          "Online assessments"
+        ],
+        "careers": [
+          "Computer Operator",
+          "Technical Support Executive",
+          "Data Entry Specialist",
+          "Office IT Assistant",
+          "Junior System Support Executive",
+          "Administrative Executive",
+          "Process Analyst"
+        ]
+      }
+    ],
+
+    "offline_courses_brief": {
+    "note": "Offline courses are listed for comparison only. We strongly recommend the online program for working professionals because it saves significant costs, avoids relocation, and allows students to continue earning while studying.",
+    "MBA_offline": "₹8,80,000 – ₹10,00,000/year | 2 years | Requires LPUNEST score and/or university admission process | Campus: Punjab",
+    "MCA_offline": "₹1,20,000 – ₹3,50,000/year | 2 years | Merit-based admission and university criteria | Campus: Punjab",
+    "MSC_offline": "₹80,000 – ₹2,50,000/year | 2 years | Merit-based admission | Campus: Punjab",
+    "MA_offline": "₹60,000 – ₹2,00,000/year | 2 years | Merit-based admission | Campus: Punjab",
+    "MCOM_offline": "₹70,000 – ₹2,50,000/year | 2 years | Merit-based admission | Campus: Punjab",
+    "BBA_offline": "₹4,80,000 – ₹6,40,000/year | 3 years | 10+2 with qualifying marks + entrance process | Campus: Punjab",
+    "BCA_offline": "₹1,20,000 – ₹3,00,000/year | 3 years | Merit-based admission | Campus: Punjab",
+    "BA_offline": "₹60,000 – ₹2,00,000/year | 3 years | Merit-based admission | Campus: Punjab"
+  },
+
+  "online_vs_offline_comparison": {
+    "online_clear_advantages": [
+      "Save ₹5–₹15 lakhs compared to offline programs due to no hostel, relocation, transportation, or living expenses",
+      "No entrance examination required for online programs",
+      "Continue working and earning while studying",
+      "Study from anywhere in India or abroad",
+      "Same LPU degree value as regular programs",
+      "Degree certificate does not mention online mode",
+      "UGC-entitled qualification valid throughout India",
+      "WES recognised degree for international opportunities",
+      "Weekend live classes with recorded lecture access",
+      "Online examinations from home",
+      "Complete degree in the same duration as traditional programs",
+      "Access to placement support and career services",
+      "No need to relocate to Punjab campus"
+    ],
+    "when_offline_might_suit": "Offline programs may be suitable for fresh students seeking a full-time campus experience, hostel life, extracurricular activities, and in-person networking opportunities."
+  },
+
+  "placement_support": {
+    "online_placement": "LPU Online Career Services provide interview preparation, career growth support, placement assistance, virtual placement drives, mock interviews, expert CV building, LinkedIn profile optimization, industry webinars, and career guidance sessions.",
+    "avg_salary_after_online_mba": "₹4 – ₹9 LPA (varies based on prior experience, specialization, industry, and individual performance)",
+    "top_recruiters": [
+      "Intellipaat",
+      "Axis Bank",
+      "Cvent",
+      "Yatra",
+      "Myntra",
+      "Deltax",
+      "Leverage Edu",
+      "Teleperformance",
+      "Magicpin",
+      "Great Learning",
+      "Hero Vired",
+      "Pregrad"
+    ]
+  },
+
+  "recognition_validity": {
+    "ugc_deb_approved": true,
+    "valid_for_government_jobs": true,
+    "valid_for_upsc_civil_services": true,
+    "valid_for_psu_jobs": true,
+    "wes_recognised": true,
+    "equivalent_to_regular_degree": true,
+    "naac_grade": "A++",
+    "international_acceptance": true,
+    "higher_education_eligible": true
+  },
+
+  "learning_experience": {
+    "platform": "LPU Online Learning Management System (LMS) accessible through mobile application and desktop portal",
+    "class_schedule": "Weekend live classes on Saturday and Sunday with all lectures recorded for later viewing",
+    "faculty": "Experienced university faculty members and industry experts",
+    "study_material": "Live classes, recorded lectures, e-books, presentations, assignments, quizzes, case studies, and digital learning resources",
+    "interaction": "Live doubt-clearing sessions, discussion forums, peer collaboration, faculty interaction, and academic mentoring",
+    "exams": "Online proctored examinations from home",
+    "exam_centres": "More than 200 proctored examination centres across India available for students preferring in-person assessment",
+    "attendance_flexibility": "Recorded lectures available for learners unable to attend live sessions",
+    "mobile_learning": true
+  },
+
+  "admission_process_online": [
+    "Step 1: Registration on the LPU Online admission portal",
+    "Step 2: Complete and submit the online application form",
+    "Step 3: Pay applicable program fee and receive provisional registration",
+    "Step 4: Get LMS access and upload required documents",
+    "Step 5: University verifies submitted documents",
+    "Step 6: Admission confirmation after successful verification",
+    "Step 7: Begin learning through the LMS platform"
+  ],
+
+  "scholarships": [
+    "Merit Scholarship: Up to 100% tuition fee waiver under eligible university scholarship schemes",
+    "Student Grant: 20% grant available on eligible online programs",
+    "Special scholarship opportunities may be available under university promotional campaigns",
+    "Merit-based concessions for academically outstanding students",
+    "Program-specific scholarship benefits announced by the university from time to time"
+  ],
+
+  "emi_and_loan": {
+    "emi_available": true,
+    "monthly_range": "Varies according to program fee and tenure selected",
+    "zero_interest": "20% Student Grant with No-Cost EMI available on eligible programs",
+    "education_loan_available": true,
+    "loan_partners": [
+      "University-approved financing partners"
+    ],
+    "no_collateral": "Available as per lender eligibility and applicable terms"
+  },
+
+  "target_profiles": [
+    "Working professionals seeking promotion and career growth",
+    "Fresh graduates wanting recognized degrees from a reputed university",
+    "Students from Tier 2 and Tier 3 cities seeking quality education without relocation",
+    "Entrepreneurs and business owners seeking formal business education",
+    "Homemakers returning to the workforce",
+    "Career switchers entering management or technology domains",
+    "CA, CS, CMA aspirants seeking parallel academic qualifications",
+    "IT professionals pursuing MCA or advanced technology specializations",
+    "Government job aspirants requiring recognized qualifications",
+    "Remote learners and international students",
+    "Learners seeking affordable and flexible higher education"
+  ],
+
+  "cities_served": "Pan India and International. Students from metro cities, Tier 2 cities, Tier 3 cities, rural regions, and international locations can enroll without relocation.",
+
+  "faqs_college_specific": [
+    {
+      "q": "Is LPU Online degree valid?",
+      "a": "Yes. LPU Online degrees are UGC-entitled and recognized for employment, higher education, and competitive examinations."
+    },
+    {
+      "q": "Does the degree certificate mention online mode?",
+      "a": "No. The degree awarded carries the same academic value as a regular university degree."
+    },
+    {
+      "q": "Is LPU Online valid for government jobs?",
+      "a": "Yes. UGC-entitled online degrees are valid for government jobs, subject to applicable recruitment rules."
+    },
+    {
+      "q": "Can I pursue LPU Online while working full-time?",
+      "a": "Yes. Programs are designed specifically for working professionals with weekend classes and recorded content."
+    },
+    {
+      "q": "Are classes conducted live?",
+      "a": "Yes. Live weekend classes are conducted, and recordings are also provided."
+    },
+    {
+      "q": "Are examinations online?",
+      "a": "Yes. Online proctored examinations can be taken from home."
+    },
+    {
+      "q": "Is there any entrance examination for online programs?",
+      "a": "No. Most online programs offer direct admission based on eligibility criteria."
+    },
+    {
+      "q": "What is the fee of LPU Online MBA?",
+      "a": "The total fee for LPU Online MBA is ₹2,00,000, payable over four semesters."
+    },
+    {
+      "q": "Is EMI available?",
+      "a": "Yes. Students can avail No-Cost EMI options along with eligible student grants."
+    },
+    {
+      "q": "Does LPU Online provide placement assistance?",
+      "a": "Yes. Placement support includes interview preparation, virtual drives, CV building, and career guidance."
+    },
+    {
+      "q": "Is LPU Online recognised internationally?",
+      "a": "Yes. LPU Online degrees are WES recognised, helping students pursue opportunities abroad."
+    },
+    {
+      "q": "Can international students apply?",
+      "a": "Yes. International students can enroll by fulfilling the university's eligibility requirements."
+    },
+    {
+      "q": "Who should choose LPU Online MBA?",
+      "a": "Working professionals, managers, entrepreneurs, and career switchers seeking flexible management education."
+    },
+    {
+      "q": "Does MCA require a computer science background?",
+      "a": "Not necessarily. Students without required Mathematics or Computer background may complete bridge courses."
+    },
+    {
+      "q": "Can I access lectures after class?",
+      "a": "Yes. Recorded lectures remain available through the LMS for future reference."
+    }
+  ],
+
+  "contact": {
+    "phone": "01824-520001",
+    "website": "https://www.lpuonline.com",
+    "email": "admissions@lpuonline.com"
+  }
+  }
+}

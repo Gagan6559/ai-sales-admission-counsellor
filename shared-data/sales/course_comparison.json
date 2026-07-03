@@ -1,0 +1,205 @@
+{
+  "category": "Online Course Comparison & Career Outcomes",
+  "description": "Comprehensive online course data optimised for sales conversations. Offline mentioned only for price comparison.",
+
+  "mba_online": {
+    "course": "MBA (Master of Business Administration) — Online",
+    "duration": "2 years (4 semesters)",
+    "ideal_for": "Working professionals at any experience level wanting career growth, salary hike, or industry switch",
+    "why_online_mba": [
+      "No CAT/MAT/NMAT required — direct admission today",
+      "No career break — keep job and salary during study",
+      "Same degree certificate as campus MBA",
+      "2-3 hours of classes on weekends only",
+      "UGC-DEB approved — valid for government jobs and promotions",
+      "Costs 5-10x less than offline campus MBA"
+    ],
+    "offline_comparison_brief": "Offline MBA costs ₹3-25 lakhs, needs CAT/NMAT entrance exam, requires 2-year full-time commitment and relocation. Online gives the same degree without any of these barriers.",
+    "college_options": [
+      {
+        "college": "NMIMS Global Access",
+        "short_name": "nmims",
+        "best_specialisations": ["Finance", "Marketing", "Pharma Management", "Business Analytics", "Executive MBA"],
+        "usp": "AACSB Accredited — global gold standard. No CAT needed. Mumbai financial ecosystem access.",
+        "placement_avg": "₹5 – ₹12 LPA post-degree",
+        "ideal_candidate": "Finance/marketing professionals, pharma sector workers, ambitious professionals wanting top brand"
+      },
+      {
+        "college": "Manipal Online",
+        "short_name": "manipal",
+        "best_specialisations": ["Healthcare Management", "IT & Systems", "International Business", "Operations"],
+        "usp": "NAAC A++ — highest grade in India. Institute of Eminence status. Best for IT and healthcare professionals.",
+        "placement_avg": "₹5 – ₹10 LPA post-degree",
+        "ideal_candidate": "IT professionals, engineers, healthcare workers wanting management credentials"
+      },
+      {
+        "college": "Amity University Online",
+        "short_name": "amity",
+        "best_specialisations": ["Marketing", "HR", "Finance", "Digital Marketing", "International Business"],
+        "usp": "2,00,000+ alumni — largest private university network. NAAC A+. Most flexible program.",
+        "placement_avg": "₹4 – ₹9 LPA post-degree",
+        "ideal_candidate": "Working professionals wanting strong alumni network and brand recognition"
+      },
+      {
+        "college": "DPU Online Pune",
+        "short_name": "dpu",
+        "fee_total": "₹95,000 – ₹1,25,000",
+        "emi_per_month": "₹2,000 – ₹3,000",
+        "best_specialisations": ["Healthcare Administration", "Pharmaceutical Management", "Finance", "Marketing"],
+        "usp": "Only online MBA with specialised Healthcare and Pharma tracks. NAAC A+. Pune ecosystem.",
+        "placement_avg": "₹4 – ₹8 LPA",
+        "ideal_candidate": "Healthcare workers, hospital staff, medical representatives, pharma professionals, Pune-based students"
+      },
+      {
+        "college": "LPU Online",
+        "short_name": "lpu",
+        "fee_total": "₹80,000 – ₹1,10,000",
+        "emi_per_month": "₹1,200 – ₹2,500",
+        "best_specialisations": ["Entrepreneurship", "Marketing", "Finance", "Operations", "Business Analytics"],
+        "usp": "Most affordable NAAC A+ online MBA in India. 100% scholarship available via free LPUNEST test. QS ranked.",
+        "placement_avg": "₹4 – ₹7 LPA",
+        "scholarship_special": "FREE LPUNEST test → up to 100% fee waiver. Everyone should attempt this.",
+        "ideal_candidate": "Budget-conscious students, first-generation learners, entrepreneurs, students in smaller cities"
+      }
+    ]
+  },
+
+  "pgdm_online": {
+    "course": "PGDM (Post Graduate Diploma in Management) — Online",
+    "provider": "Symbiosis SCDL only",
+    "duration": "2 years",
+    "fee_total": "₹75,000 – ₹1,00,000",
+    "emi_per_month": "₹1,800 – ₹2,500",
+    "approval": "AICTE Approved — considered equivalent to MBA by most private sector employers",
+    "ideal_for": "Working professionals at any level wanting affordable, industry-recognised management diploma",
+    "pgdm_vs_mba": "PGDM is AICTE approved (diploma), MBA is UGC approved (degree). Both are respected by private sector. For government jobs, MBA/UGC degree is more universally accepted. For private sector growth, PGDM is equally valued.",
+    "best_specialisations": ["Marketing", "HR", "Finance", "Operations", "IT Management", "Healthcare Administration"],
+    "usp": "3,00,000+ alumni — largest PGDM alumni base in India. Most affordable. Complete flexibility for working professionals.",
+    "alumni_strength": "With 3 lakh alumni, the Symbiosis SCDL network is one of the most powerful for mid-career professionals",
+    "offline_comparison_brief": "Regular Symbiosis campus MBA (SIBM/SCMHRD) costs ₹9-10 lakhs and needs SNAP exam. SCDL PGDM is ₹75,000-1 lakh with no entrance exam."
+  },
+
+  "bba_online": {
+    "course": "BBA (Bachelor of Business Administration) — Online",
+    "duration": "3 years (6 semesters)",
+    "ideal_for": "Fresh 12th pass students, young workers wanting bachelor's degree, students in cities without quality colleges",
+    "why_online_bba": [
+      "No entrance exam — direct admission with 10+2",
+      "Study while working a part-time job",
+      "Same degree as campus BBA",
+      "3-5x cheaper than campus fees",
+      "Valid for government jobs after completion"
+    ],
+    "offline_comparison_brief": "Offline BBA costs ₹1.5-5 lakhs per year. Online BBA total cost is ₹55,000-1,10,000 — for the entire 3 years.",
+    "college_options": [
+      {
+        "college": "NMIMS Global Access",
+        "short_name": "nmims",
+        "fee_total": "₹1,05,000 – ₹1,30,000 (3 years)",
+        "emi_per_month": "₹2,500 – ₹3,500",
+        "usp": "NMIMS brand — massive value in Mumbai and national job market. AACSB accredited university.",
+        "ideal_candidate": "Students wanting premium brand for entry-level corporate jobs"
+      },
+      {
+        "college": "Manipal Online",
+        "short_name": "manipal",
+        "fee_total": "₹1,00,000 – ₹1,20,000 (3 years)",
+        "emi_per_month": "₹2,500 – ₹3,500",
+        "usp": "NAAC A++ — highest grade. Manipal brand recognised nationally and globally.",
+        "ideal_candidate": "Students wanting internationally recognised brand"
+      },
+      {
+        "college": "Amity University Online",
+        "short_name": "amity",
+        "fee_total": "₹90,000 – ₹1,10,000 (3 years)",
+        "emi_per_month": "₹2,000 – ₹3,000",
+        "usp": "Most alumni network. Multiple specialisations. Flexible learning.",
+        "ideal_candidate": "Students wanting variety of specialisations and strong alumni"
+      },
+      {
+        "college": "LPU Online",
+        "short_name": "lpu",
+        "fee_total": "₹55,000 – ₹75,000 (3 years)",
+        "emi_per_month": "₹1,200 – ₹2,000",
+        "usp": "Most affordable NAAC A+ BBA. LPUNEST scholarship can make it nearly free. QS ranked.",
+        "ideal_candidate": "Budget-conscious students, those in smaller cities wanting degree at minimal cost"
+      }
+    ]
+  },
+
+  "bcom_online": {
+    "course": "B.Com (Bachelor of Commerce) — Online",
+    "duration": "3 years (6 semesters)",
+    "ideal_for": "Commerce students, accountants and finance staff wanting formal degree, CA/CMA aspirants needing parallel degree",
+    "career_outcomes": ["Accountant", "Finance Executive", "Bank Officer", "Tax Consultant", "CA (with additional exams)", "Govt Finance Jobs"],
+    "fee_range_across_colleges": "₹45,000 – ₹1,05,000 total (3 years)",
+    "most_affordable": "LPU Online B.Com at ₹45,000-65,000 total",
+    "most_prestigious": "NMIMS B.Com at ₹85,000-1,05,000 total",
+    "offline_comparison_brief": "Campus B.Com costs ₹30,000-1,50,000 per year. Online total is often less than one year of offline fees."
+  },
+
+  "bca_online": {
+    "course": "BCA (Bachelor of Computer Applications) — Online",
+    "duration": "3 years (6 semesters)",
+    "ideal_for": "Tech-interested students, IT support staff wanting formal degree, students in cities without engineering colleges",
+    "career_outcomes": ["Software Developer", "Web Developer", "IT Support Manager", "Data Analyst (junior)", "Systems Administrator", "MCA (next step)"],
+    "fee_range": "₹55,000 – ₹1,10,000 total (3 years)",
+    "offline_comparison_brief": "Campus BCA costs ₹40,000-1,50,000 per year. Online BCA total cost equals roughly one year of campus fees.",
+    "key_advantage": "No Mathematics mandatory in 12th for most online BCA programs — unlike offline engineering programs"
+  },
+
+  "btech_online": {
+    "course": "B.Tech (CSE) — Online",
+    "provider": "LPU Online only among our portfolio",
+    "duration": "4 years (8 semesters)",
+    "fee_total": "₹1,20,000 – ₹1,50,000 (4 years total)",
+    "emi_per_month": "₹1,500 – ₹2,000",
+    "eligibility": "10+2 with PCM minimum 50%",
+    "ideal_for": "Diploma holders wanting degree upgrade, working IT professionals wanting formal B.Tech, students who missed offline engineering cutoffs",
+    "usp": "One of very few NAAC A+ universities offering B.Tech online. Lateral entry available for diploma holders (2 years instead of 4).",
+    "career_outcomes": ["Software Engineer", "Cloud Engineer", "Cybersecurity Analyst", "AI/ML Engineer", "DevOps Engineer"],
+    "offline_comparison_brief": "Campus B.Tech costs ₹1-4 lakhs per year. Online B.Tech total cost is less than one year of most offline engineering colleges."
+  },
+
+  "mca_online": {
+    "course": "MCA (Master of Computer Applications) — Online",
+    "duration": "2 years (4 semesters)",
+    "ideal_for": "IT professionals wanting PG degree, BCA/B.Sc graduates, non-CS graduates moving into tech",
+    "career_outcomes": ["Senior Software Developer", "Tech Lead", "Cloud Architect", "Data Scientist", "DevOps Engineer", "Product Manager (Tech)"],
+    "fee_range": "₹75,000 – ₹1,45,000 total",
+    "most_affordable": "LPU Online MCA at ₹75,000-1,00,000",
+    "most_prestigious": "Manipal Online MCA at ₹1,20,000-1,45,000",
+    "offline_comparison_brief": "Campus MCA costs ₹1-3 lakhs per year. Online MCA total cost often equals one semester of campus fees.",
+    "key_selling_point": "MCA is the fastest way for a working IT professional to get a PG degree without quitting their job"
+  },
+
+  "course_recommendation_guide": {
+    "for_fresh_graduates": {
+      "if_commerce_background": "B.Com or BBA — B.Com for accounting/finance careers, BBA for management/MBA pathway",
+      "if_science_background": "BCA for tech careers, B.Sc continuation for science careers",
+      "if_arts_background": "BA or BBA — BA for government jobs/civil services, BBA for corporate careers",
+      "if_want_management": "BBA now, then online MBA in 3 years — powerful combination"
+    },
+    "for_working_professionals": {
+      "0_2_years_exp": "MBA or MCA (depending on background) — early enough to reposition career",
+      "2_5_years_exp": "MBA is most impactful — management qualification at the right seniority level",
+      "5_10_years_exp": "MBA from NMIMS or Manipal for brand value — or Symbiosis PGDM for affordability",
+      "10_plus_years_exp": "Executive-focused MBA from NMIMS or Manipal — their alumni network matters most at this stage"
+    },
+    "by_industry": {
+      "IT_tech": "MCA (for technical) or MBA in IT Management/Business Analytics (for managerial)",
+      "banking_finance": "MBA Finance from NMIMS (best for finance) or M.Com",
+      "healthcare": "MBA Healthcare from DPU (unique specialisation) or Manipal",
+      "pharma": "MBA Pharma from NMIMS or DPU — only ones with this specialisation",
+      "marketing_sales": "MBA Marketing from Amity or NMIMS",
+      "hr_operations": "MBA HR or Symbiosis PGDM — both strong for HR careers",
+      "entrepreneurship": "MBA Entrepreneurship from LPU (strongest entrepreneurship culture) or Amity"
+    },
+    "by_budget": {
+      "under_1_lakh": "LPU MBA (₹80K-1.1L) or Symbiosis PGDM (₹75K-1L) or LPU BBA (₹55K-75K)",
+      "1_to_1_5_lakhs": "Amity MBA (₹1.25L-1.5L) or DPU MBA (₹95K-1.25L) or Manipal BBA",
+      "above_1_5_lakhs": "Manipal MBA (₹1.35L-1.65L) or NMIMS MBA (₹1.4L-1.75L)",
+      "scholarship_seeker": "LPU — LPUNEST test gives up to 100% scholarship free of cost"
+    }
+  }
+}
